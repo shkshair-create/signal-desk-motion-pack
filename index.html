@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#03101A">
+  <meta name="description" content="Live preview of the Signal Desk Motion Pack: watch every graphic, play every sound, search and download.">
+  <title>Signal Desk Motion Pack - Live Preview</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-bg="dark">
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="brand">
+        <span class="brand-name">Signal Desk</span>
+        <span class="brand-tag">Verified Update</span>
+      </div>
+      <a class="repo-link" href="https://github.com/shkshair-create/signal-desk-motion-pack" target="_blank" rel="noopener">Repo on GitHub</a>
+    </div>
+    <p class="howto">How to use: tap a picture to play or pause it, tap a card's sound bar to listen, and tap <strong>Download</strong> to save the file.</p>
+  </header>
+
+  <section class="intro">
+    <h1>Motion pack, live preview</h1>
+    <p class="stats" id="stats" aria-live="polite">Loading the list...</p>
+  </section>
+
+  <section class="controls" aria-label="Search and filters">
+    <label class="search">
+      <span class="sr-only">Search the files</span>
+      <input id="q" type="search" placeholder="Search name, tag or theme" autocomplete="off" enterkeyhint="search">
+    </label>
+
+    <div class="bg-toggle" role="group" aria-label="Backdrop behind transparent clips">
+      <span class="bg-label">Backdrop</span>
+      <button type="button" data-bg-choice="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-bg-choice="checker" aria-pressed="false">Checker</button>
+      <button type="button" data-bg-choice="light" aria-pressed="false">Light</button>
+    </div>
+
+    <div class="chip-row" id="cat-chips" role="group" aria-label="Filter by category"></div>
+    <div class="chip-row" id="theme-chips" role="group" aria-label="Filter by theme"></div>
+    <div class="chip-row" id="tag-chips" role="group" aria-label="Filter by tag"></div>
+  </section>
+
+  <main id="sections">
+    <p class="notice" id="notice">Loading the gallery...</p>
+  </main>
+
+  <p class="notice hidden" id="empty">
+    Nothing matches that search. <button type="button" class="link-btn" id="clear">Clear search and filters</button>
+  </p>
+
+  <footer class="footer">
+    <p id="source-line">Gallery built from the main branch of the repo.</p>
+    <p>Files are the originals from the repo, MIT licensed. Videos play muted; audio files have sound.</p>
+    <p class="tiny">Maintainers: after each new batch, run <code>python3 tools/build_site.py --publish</code> in this branch (see README.md here).</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
