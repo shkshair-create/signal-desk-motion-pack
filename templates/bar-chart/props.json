@@ -1,0 +1,23 @@
+{
+  "title": "Share of total, by quarter",
+  "unit": "%",
+  "bars": [
+    {
+      "label": "Q1",
+      "value": 34
+    },
+    {
+      "label": "Q2",
+      "value": 48
+    },
+    {
+      "label": "Q3",
+      "value": 61
+    },
+    {
+      "label": "Q4",
+      "value": 77
+    }
+  ],
+  "seed": 9
+}

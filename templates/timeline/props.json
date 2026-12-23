@@ -1,0 +1,22 @@
+{
+  "title": "How the week unfolded",
+  "events": [
+    {
+      "date": "MON",
+      "text": "Notice published"
+    },
+    {
+      "date": "TUE",
+      "text": "Comment period opens"
+    },
+    {
+      "date": "WED",
+      "text": "First update issued"
+    },
+    {
+      "date": "FRI",
+      "text": "Final rule confirmed"
+    }
+  ],
+  "seed": 10
+}

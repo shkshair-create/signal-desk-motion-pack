@@ -1,0 +1,51 @@
+{
+  "brand": "Signal Desk",
+  "tagline": "Verified Update",
+  "defaultTheme": "signal-teal",
+  "canvas": { "portrait": [1080, 1920], "landscape": [1920, 1080] },
+  "safeZone": { "portrait": { "left": 80, "right": 80, "top": 170, "bottom": 300 } },
+  "fonts": {
+    "display": "SD Inter",
+    "condensed": "SD Barlow",
+    "mono": "SD Mono",
+    "poster": "SD Anton",
+    "bebas": "SD Bebas",
+    "oswald": "SD Oswald",
+    "grotesk": "SD Grotesk",
+    "archivo": "SD Archivo"
+  },
+  "sizes": { "headlineXL": 128, "headlineL": 96, "headlineM": 72, "body": 40, "label": 28, "tag": 26, "caption": 24 },
+  "themes": {
+    "signal-teal": {
+      "bg0": "#03101A", "bg1": "#0A2C39", "bg2": "#041722",
+      "accent": "#2DE2D0", "accent2": "#3BA7FF", "text": "#F5FBFC",
+      "muted": "#8DA4B1", "danger": "#FF4D5E", "ok": "#3EE08F", "warn": "#FFC24B",
+      "ink": "#03101A", "card": "#0B2330", "lineSoft": "rgba(45,226,208,0.22)"
+    },
+    "breaking-red": {
+      "bg0": "#12040A", "bg1": "#3A0B17", "bg2": "#1A0610",
+      "accent": "#FF3B4E", "accent2": "#FF9A6B", "text": "#FFF8F8",
+      "muted": "#C09AA2", "danger": "#FF3B4E", "ok": "#6EE7A8", "warn": "#FFC24B",
+      "ink": "#12040A", "card": "#2A0A14", "lineSoft": "rgba(255,59,78,0.25)"
+    },
+    "finance-green": {
+      "bg0": "#03120B", "bg1": "#0B3323", "bg2": "#041C12",
+      "accent": "#3CF0A0", "accent2": "#D4F34E", "text": "#F3FFF9",
+      "muted": "#8FB5A2", "danger": "#FF6B6B", "ok": "#3CF0A0", "warn": "#FFD166",
+      "ink": "#03120B", "card": "#0C2A1E", "lineSoft": "rgba(60,240,160,0.22)"
+    },
+    "night-gold": {
+      "bg0": "#0A0907", "bg1": "#2B2212", "bg2": "#15110A",
+      "accent": "#F2C14E", "accent2": "#FFE7A3", "text": "#FFF9EA",
+      "muted": "#A99C80", "danger": "#FF6B4A", "ok": "#9BE37A", "warn": "#F2C14E",
+      "ink": "#0A0907", "card": "#1E1809", "lineSoft": "rgba(242,193,78,0.25)"
+    },
+    "paper-light": {
+      "bg0": "#F4F1EA", "bg1": "#E6E0D2", "bg2": "#EFEBE1",
+      "accent": "#0B6E73", "accent2": "#C2410C", "text": "#111827",
+      "muted": "#5B6470", "danger": "#B42318", "ok": "#15803D", "warn": "#B45309",
+      "ink": "#F4F1EA", "card": "#FFFFFF", "lineSoft": "rgba(11,110,115,0.22)"
+    }
+  },
+  "safeNote": "Shorts and reels cover the bottom ~300 px and the right edge; keep text inside the safe zone."
+}
