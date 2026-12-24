@@ -1,0 +1,1403 @@
+{
+ "sample_rate": 48000,
+ "files": [
+  {
+   "file": "sfx5-glass-01.wav",
+   "family": "glass",
+   "params": {
+    "f": 1320,
+    "d": 0.5,
+    "dec": 0.35,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.32,
+      0.5
+     ],
+     [
+      4.25,
+      0.2
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-02.wav",
+   "family": "glass",
+   "params": {
+    "f": 990,
+    "d": 0.6,
+    "dec": 0.45,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.76,
+      0.45
+     ],
+     [
+      5.4,
+      0.18
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-03.wav",
+   "family": "glass",
+   "params": {
+    "f": 1568,
+    "d": 0.45,
+    "dec": 0.22,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.0,
+      0.6
+     ],
+     [
+      3.0,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-04.wav",
+   "family": "glass",
+   "params": {
+    "f": 1175,
+    "d": 0.7,
+    "dec": 0.5,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      1.5,
+      0.4
+     ],
+     [
+      4.0,
+      0.2
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-05.wav",
+   "family": "glass",
+   "params": {
+    "f": 784,
+    "d": 0.9,
+    "dec": 0.6,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.4,
+      0.5
+     ],
+     [
+      4.8,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-06.wav",
+   "family": "glass",
+   "params": {
+    "f": 1046,
+    "d": 0.5,
+    "dec": 0.3,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      3.1,
+      0.35
+     ],
+     [
+      6.2,
+      0.1
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-07.wav",
+   "family": "glass",
+   "params": {
+    "f": 1397,
+    "d": 0.4,
+    "dec": 0.18,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.5,
+      0.4
+     ],
+     [
+      5.0,
+      0.15
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-08.wav",
+   "family": "glass",
+   "params": {
+    "f": 880,
+    "d": 0.8,
+    "dec": 0.55,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.0,
+      0.35
+     ],
+     [
+      2.76,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-09.wav",
+   "family": "glass",
+   "params": {
+    "f": 1480,
+    "d": 0.6,
+    "dec": 0.4,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      1.6,
+      0.3
+     ],
+     [
+      3.9,
+      0.2
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-10.wav",
+   "family": "glass",
+   "params": {
+    "f": 932,
+    "d": 0.55,
+    "dec": 0.33,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.2,
+      0.5
+     ],
+     [
+      4.6,
+      0.2
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-11.wav",
+   "family": "glass",
+   "params": {
+    "f": 1245,
+    "d": 0.35,
+    "dec": 0.16,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.9,
+      0.3
+     ],
+     [
+      5.7,
+      0.12
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-12.wav",
+   "family": "glass",
+   "params": {
+    "f": 660,
+    "d": 1.0,
+    "dec": 0.7,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.0,
+      0.25
+     ],
+     [
+      3.0,
+      0.15
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-13.wav",
+   "family": "glass",
+   "params": {
+    "f": 1108,
+    "d": 0.5,
+    "dec": 0.26,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.76,
+      0.4
+     ],
+     [
+      5.4,
+      0.15
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-glass-14.wav",
+   "family": "glass",
+   "params": {
+    "f": 1760,
+    "d": 0.3,
+    "dec": 0.12,
+    "ratios": [
+     [
+      1,
+      1
+     ],
+     [
+      2.0,
+      0.5
+     ],
+     [
+      4.0,
+      0.25
+     ]
+    ]
+   }
+  },
+  {
+   "file": "sfx5-ping-01.wav",
+   "family": "ping",
+   "params": {
+    "f": 1400,
+    "d": 0.5,
+    "dec": 0.25
+   }
+  },
+  {
+   "file": "sfx5-ping-02.wav",
+   "family": "ping",
+   "params": {
+    "f": 1000,
+    "d": 0.6,
+    "dec": 0.35
+   }
+  },
+  {
+   "file": "sfx5-ping-03.wav",
+   "family": "ping",
+   "params": {
+    "f": 1700,
+    "d": 0.35,
+    "dec": 0.12
+   }
+  },
+  {
+   "file": "sfx5-ping-04.wav",
+   "family": "ping",
+   "params": {
+    "f": 700,
+    "d": 0.9,
+    "dec": 0.5
+   }
+  },
+  {
+   "file": "sfx5-ping-05.wav",
+   "family": "ping",
+   "params": {
+    "f": 1200,
+    "d": 0.45,
+    "dec": 0.2
+   }
+  },
+  {
+   "file": "sfx5-ping-06.wav",
+   "family": "ping",
+   "params": {
+    "f": 880,
+    "d": 0.7,
+    "dec": 0.4
+   }
+  },
+  {
+   "file": "sfx5-swipe-01.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.35,
+    "f0": 400,
+    "f1": 4200,
+    "hp": 220,
+    "pow": 1.6,
+    "dir": 1
+   }
+  },
+  {
+   "file": "sfx5-swipe-02.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.45,
+    "f0": 3200,
+    "f1": 300,
+    "hp": 180,
+    "pow": 1.4,
+    "dir": -1
+   }
+  },
+  {
+   "file": "sfx5-swipe-03.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.3,
+    "f0": 600,
+    "f1": 5000,
+    "hp": 300,
+    "pow": 2.0,
+    "dir": 1
+   }
+  },
+  {
+   "file": "sfx5-swipe-04.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.5,
+    "f0": 2800,
+    "f1": 400,
+    "hp": 260,
+    "pow": 1.8,
+    "dir": -1
+   }
+  },
+  {
+   "file": "sfx5-swipe-05.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.25,
+    "f0": 900,
+    "f1": 6200,
+    "hp": 420,
+    "pow": 1.2,
+    "dir": 1
+   }
+  },
+  {
+   "file": "sfx5-swipe-06.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.4,
+    "f0": 1800,
+    "f1": 250,
+    "hp": 150,
+    "pow": 1.5,
+    "dir": -1
+   }
+  },
+  {
+   "file": "sfx5-swipe-07.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.33,
+    "f0": 500,
+    "f1": 3800,
+    "hp": 240,
+    "pow": 2.2,
+    "dir": 1
+   }
+  },
+  {
+   "file": "sfx5-swipe-08.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.42,
+    "f0": 2400,
+    "f1": 500,
+    "hp": 200,
+    "pow": 1.7,
+    "dir": -1
+   }
+  },
+  {
+   "file": "sfx5-swipe-09.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.28,
+    "f0": 1100,
+    "f1": 5600,
+    "hp": 380,
+    "pow": 1.3,
+    "dir": 1
+   }
+  },
+  {
+   "file": "sfx5-swipe-10.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.38,
+    "f0": 3600,
+    "f1": 700,
+    "hp": 280,
+    "pow": 1.9,
+    "dir": -1
+   }
+  },
+  {
+   "file": "sfx5-swipe-11.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.31,
+    "f0": 700,
+    "f1": 4800,
+    "hp": 330,
+    "pow": 1.5,
+    "dir": 1
+   }
+  },
+  {
+   "file": "sfx5-swipe-12.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.47,
+    "f0": 2000,
+    "f1": 350,
+    "hp": 170,
+    "pow": 1.6,
+    "dir": -1
+   }
+  },
+  {
+   "file": "sfx5-swipe-13.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.36,
+    "f0": 1300,
+    "f1": 4400,
+    "hp": 260,
+    "pow": 1.7,
+    "dir": 1
+   }
+  },
+  {
+   "file": "sfx5-swipe-14.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.44,
+    "f0": 3000,
+    "f1": 600,
+    "hp": 210,
+    "pow": 1.5,
+    "dir": -1
+   }
+  },
+  {
+   "file": "sfx5-swipe-15.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.27,
+    "f0": 450,
+    "f1": 5400,
+    "hp": 360,
+    "pow": 2.1,
+    "dir": 1
+   }
+  },
+  {
+   "file": "sfx5-swipe-16.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.41,
+    "f0": 2200,
+    "f1": 320,
+    "hp": 190,
+    "pow": 1.9,
+    "dir": -1
+   }
+  },
+  {
+   "file": "sfx5-swipe-17.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.34,
+    "f0": 800,
+    "f1": 3000,
+    "hp": 300,
+    "pow": 1.4,
+    "dir": 1
+   }
+  },
+  {
+   "file": "sfx5-swipe-18.wav",
+   "family": "swipe",
+   "params": {
+    "d": 0.39,
+    "f0": 2600,
+    "f1": 450,
+    "hp": 230,
+    "pow": 1.6,
+    "dir": -1
+   }
+  },
+  {
+   "file": "sfx5-tap-01.wav",
+   "family": "tap",
+   "params": {
+    "f": 240,
+    "d": 0.05,
+    "dec": 0.02,
+    "click": 0.3
+   }
+  },
+  {
+   "file": "sfx5-tap-02.wav",
+   "family": "tap",
+   "params": {
+    "f": 320,
+    "d": 0.04,
+    "dec": 0.018,
+    "click": 0.25
+   }
+  },
+  {
+   "file": "sfx5-tap-03.wav",
+   "family": "tap",
+   "params": {
+    "f": 180,
+    "d": 0.07,
+    "dec": 0.03,
+    "click": 0.35
+   }
+  },
+  {
+   "file": "sfx5-tap-04.wav",
+   "family": "tap",
+   "params": {
+    "f": 420,
+    "d": 0.03,
+    "dec": 0.012,
+    "click": 0.2
+   }
+  },
+  {
+   "file": "sfx5-tap-05.wav",
+   "family": "tap",
+   "params": {
+    "f": 280,
+    "d": 0.06,
+    "dec": 0.025,
+    "click": 0.3
+   }
+  },
+  {
+   "file": "sfx5-tap-06.wav",
+   "family": "tap",
+   "params": {
+    "f": 200,
+    "d": 0.05,
+    "dec": 0.022,
+    "click": 0.4
+   }
+  },
+  {
+   "file": "sfx5-tap-07.wav",
+   "family": "tap",
+   "params": {
+    "f": 360,
+    "d": 0.04,
+    "dec": 0.015,
+    "click": 0.22
+   }
+  },
+  {
+   "file": "sfx5-tap-08.wav",
+   "family": "tap",
+   "params": {
+    "f": 260,
+    "d": 0.06,
+    "dec": 0.02,
+    "click": 0.28
+   }
+  },
+  {
+   "file": "sfx5-tap-09.wav",
+   "family": "tap",
+   "params": {
+    "f": 300,
+    "d": 0.05,
+    "dec": 0.02,
+    "click": 0.32
+   }
+  },
+  {
+   "file": "sfx5-tap-10.wav",
+   "family": "tap",
+   "params": {
+    "f": 220,
+    "d": 0.06,
+    "dec": 0.028,
+    "click": 0.26
+   }
+  },
+  {
+   "file": "sfx5-tap-11.wav",
+   "family": "tap",
+   "params": {
+    "f": 390,
+    "d": 0.035,
+    "dec": 0.014,
+    "click": 0.18
+   }
+  },
+  {
+   "file": "sfx5-tap-12.wav",
+   "family": "tap",
+   "params": {
+    "f": 170,
+    "d": 0.08,
+    "dec": 0.035,
+    "click": 0.36
+   }
+  },
+  {
+   "file": "sfx5-tap-13.wav",
+   "family": "tap",
+   "params": {
+    "f": 340,
+    "d": 0.045,
+    "dec": 0.016,
+    "click": 0.24
+   }
+  },
+  {
+   "file": "sfx5-tap-14.wav",
+   "family": "tap",
+   "params": {
+    "f": 240,
+    "d": 0.07,
+    "dec": 0.03,
+    "click": 0.3
+   }
+  },
+  {
+   "file": "sfx5-notify-01.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     784,
+     988
+    ],
+    "step": 0.11,
+    "dec": 0.25
+   }
+  },
+  {
+   "file": "sfx5-notify-02.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     659,
+     880,
+     1046
+    ],
+    "step": 0.09,
+    "dec": 0.22
+   }
+  },
+  {
+   "file": "sfx5-notify-03.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     880,
+     698
+    ],
+    "step": 0.12,
+    "dec": 0.3
+   }
+  },
+  {
+   "file": "sfx5-notify-04.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     523,
+     659
+    ],
+    "step": 0.13,
+    "dec": 0.28
+   }
+  },
+  {
+   "file": "sfx5-notify-05.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     1046,
+     880
+    ],
+    "step": 0.1,
+    "dec": 0.24
+   }
+  },
+  {
+   "file": "sfx5-notify-06.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     587,
+     740,
+     880
+    ],
+    "step": 0.08,
+    "dec": 0.26
+   }
+  },
+  {
+   "file": "sfx5-notify-07.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     698,
+     932
+    ],
+    "step": 0.12,
+    "dec": 0.27
+   }
+  },
+  {
+   "file": "sfx5-notify-08.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     440,
+     554,
+     659
+    ],
+    "step": 0.1,
+    "dec": 0.23
+   }
+  },
+  {
+   "file": "sfx5-notify-09.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     698,
+     880,
+     1046
+    ],
+    "step": 0.1,
+    "dec": 0.25
+   }
+  },
+  {
+   "file": "sfx5-notify-10.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     392,
+     587
+    ],
+    "step": 0.14,
+    "dec": 0.3
+   }
+  },
+  {
+   "file": "sfx5-notify-11.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     932,
+     740
+    ],
+    "step": 0.11,
+    "dec": 0.26
+   }
+  },
+  {
+   "file": "sfx5-notify-12.wav",
+   "family": "notify",
+   "params": {
+    "notes": [
+     523,
+     698,
+     880
+    ],
+    "step": 0.09,
+    "dec": 0.24
+   }
+  },
+  {
+   "file": "sfx5-bubble-01.wav",
+   "family": "bubble",
+   "params": {
+    "f0": 300,
+    "f1": 900,
+    "d": 0.22,
+    "dec": 0.09
+   }
+  },
+  {
+   "file": "sfx5-bubble-02.wav",
+   "family": "bubble",
+   "params": {
+    "f0": 400,
+    "f1": 1100,
+    "d": 0.18,
+    "dec": 0.08
+   }
+  },
+  {
+   "file": "sfx5-bubble-03.wav",
+   "family": "bubble",
+   "params": {
+    "f0": 250,
+    "f1": 700,
+    "d": 0.26,
+    "dec": 0.1
+   }
+  },
+  {
+   "file": "sfx5-bubble-04.wav",
+   "family": "bubble",
+   "params": {
+    "f0": 500,
+    "f1": 1300,
+    "d": 0.15,
+    "dec": 0.07
+   }
+  },
+  {
+   "file": "sfx5-bubble-05.wav",
+   "family": "bubble",
+   "params": {
+    "f0": 350,
+    "f1": 1000,
+    "d": 0.2,
+    "dec": 0.09
+   }
+  },
+  {
+   "file": "sfx5-bubble-06.wav",
+   "family": "bubble",
+   "params": {
+    "f0": 280,
+    "f1": 800,
+    "d": 0.24,
+    "dec": 0.1
+   }
+  },
+  {
+   "file": "sfx5-bubble-07.wav",
+   "family": "bubble",
+   "params": {
+    "f0": 600,
+    "f1": 1400,
+    "d": 0.14,
+    "dec": 0.07
+   }
+  },
+  {
+   "file": "sfx5-bubble-08.wav",
+   "family": "bubble",
+   "params": {
+    "f0": 320,
+    "f1": 640,
+    "d": 0.3,
+    "dec": 0.11
+   }
+  },
+  {
+   "file": "sfx5-bubble-09.wav",
+   "family": "bubble",
+   "params": {
+    "f0": 450,
+    "f1": 900,
+    "d": 0.19,
+    "dec": 0.08
+   }
+  },
+  {
+   "file": "sfx5-bubble-10.wav",
+   "family": "bubble",
+   "params": {
+    "f0": 220,
+    "f1": 1000,
+    "d": 0.21,
+    "dec": 0.09
+   }
+  },
+  {
+   "file": "sfx5-sting-01.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     523,
+     659,
+     784,
+     1046
+    ],
+    "step": 0.11,
+    "dec": 0.5,
+    "bass": 0.25
+   }
+  },
+  {
+   "file": "sfx5-sting-02.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     392,
+     494,
+     587,
+     784
+    ],
+    "step": 0.13,
+    "dec": 0.55,
+    "bass": 0.2
+   }
+  },
+  {
+   "file": "sfx5-sting-03.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     440,
+     554,
+     659,
+     880
+    ],
+    "step": 0.1,
+    "dec": 0.45,
+    "bass": 0.3
+   }
+  },
+  {
+   "file": "sfx5-sting-04.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     587,
+     740,
+     880,
+     1175
+    ],
+    "step": 0.09,
+    "dec": 0.4,
+    "bass": 0.22
+   }
+  },
+  {
+   "file": "sfx5-sting-05.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     330,
+     415,
+     494,
+     659
+    ],
+    "step": 0.14,
+    "dec": 0.6,
+    "bass": 0.25
+   }
+  },
+  {
+   "file": "sfx5-sting-06.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     523,
+     784,
+     1046
+    ],
+    "step": 0.16,
+    "dec": 0.6,
+    "bass": 0.2
+   }
+  },
+  {
+   "file": "sfx5-sting-07.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     659,
+     523,
+     784
+    ],
+    "step": 0.12,
+    "dec": 0.5,
+    "bass": 0.28
+   }
+  },
+  {
+   "file": "sfx5-sting-08.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     494,
+     622,
+     740,
+     988
+    ],
+    "step": 0.11,
+    "dec": 0.5,
+    "bass": 0.24
+   }
+  },
+  {
+   "file": "sfx5-sting-09.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     349,
+     440,
+     523,
+     698
+    ],
+    "step": 0.12,
+    "dec": 0.55,
+    "bass": 0.22
+   }
+  },
+  {
+   "file": "sfx5-sting-10.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     622,
+     784,
+     932,
+     1245
+    ],
+    "step": 0.1,
+    "dec": 0.45,
+    "bass": 0.26
+   }
+  },
+  {
+   "file": "sfx5-sting-11.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     466,
+     587,
+     698
+    ],
+    "step": 0.15,
+    "dec": 0.6,
+    "bass": 0.2
+   }
+  },
+  {
+   "file": "sfx5-sting-12.wav",
+   "family": "sting",
+   "params": {
+    "notes": [
+     415,
+     523,
+     622,
+     831
+    ],
+    "step": 0.11,
+    "dec": 0.5,
+    "bass": 0.25
+   }
+  },
+  {
+   "file": "bed5-tension-01.wav",
+   "family": "bed-tension",
+   "params": {
+    "root": 73.4,
+    "bpm": 84,
+    "bars": 4,
+    "grit": 0.08
+   }
+  },
+  {
+   "file": "bed5-tension-02.wav",
+   "family": "bed-tension",
+   "params": {
+    "root": 61.7,
+    "bpm": 92,
+    "bars": 4,
+    "grit": 0.12
+   }
+  },
+  {
+   "file": "bed5-tension-03.wav",
+   "family": "bed-tension",
+   "params": {
+    "root": 87.3,
+    "bpm": 76,
+    "bars": 8,
+    "grit": 0.05
+   }
+  },
+  {
+   "file": "bed5-tension-04.wav",
+   "family": "bed-tension",
+   "params": {
+    "root": 55,
+    "bpm": 100,
+    "bars": 4,
+    "grit": 0.15
+   }
+  },
+  {
+   "file": "bed5-tension-05.wav",
+   "family": "bed-tension",
+   "params": {
+    "root": 65.4,
+    "bpm": 68,
+    "bars": 8,
+    "grit": 0.1
+   }
+  },
+  {
+   "file": "bed5-tension-06.wav",
+   "family": "bed-tension",
+   "params": {
+    "root": 92.5,
+    "bpm": 108,
+    "bars": 4,
+    "grit": 0.18
+   }
+  },
+  {
+   "file": "bed5-bell-07.wav",
+   "family": "bed-bell",
+   "params": {
+    "root": 329.6,
+    "bpm": 100,
+    "bars": 4,
+    "steps": 8
+   }
+  },
+  {
+   "file": "bed5-bell-08.wav",
+   "family": "bed-bell",
+   "params": {
+    "root": 392,
+    "bpm": 84,
+    "bars": 4,
+    "steps": 12
+   }
+  },
+  {
+   "file": "bed5-bell-09.wav",
+   "family": "bed-bell",
+   "params": {
+    "root": 293.7,
+    "bpm": 112,
+    "bars": 4,
+    "steps": 6
+   }
+  },
+  {
+   "file": "bed5-bell-10.wav",
+   "family": "bed-bell",
+   "params": {
+    "root": 466.2,
+    "bpm": 92,
+    "bars": 8,
+    "steps": 16
+   }
+  },
+  {
+   "file": "bed5-bell-11.wav",
+   "family": "bed-bell",
+   "params": {
+    "root": 349.2,
+    "bpm": 96,
+    "bars": 8,
+    "steps": 12
+   }
+  },
+  {
+   "file": "bed5-bell-12.wav",
+   "family": "bed-bell",
+   "params": {
+    "root": 261.6,
+    "bpm": 120,
+    "bars": 4,
+    "steps": 8
+   }
+  },
+  {
+   "file": "bed5-lofi-13.wav",
+   "family": "bed-lofi",
+   "params": {
+    "bpm": 84,
+    "bars": 4,
+    "root": 174.6,
+    "crackle": 0.05
+   }
+  },
+  {
+   "file": "bed5-lofi-14.wav",
+   "family": "bed-lofi",
+   "params": {
+    "bpm": 92,
+    "bars": 4,
+    "root": 146.8,
+    "crackle": 0.08
+   }
+  },
+  {
+   "file": "bed5-lofi-15.wav",
+   "family": "bed-lofi",
+   "params": {
+    "bpm": 76,
+    "bars": 8,
+    "root": 196,
+    "crackle": 0.04
+   }
+  },
+  {
+   "file": "bed5-lofi-16.wav",
+   "family": "bed-lofi",
+   "params": {
+    "bpm": 100,
+    "bars": 4,
+    "root": 220,
+    "crackle": 0.1
+   }
+  },
+  {
+   "file": "bed5-lofi-17.wav",
+   "family": "bed-lofi",
+   "params": {
+    "bpm": 88,
+    "bars": 8,
+    "root": 164.8,
+    "crackle": 0.06
+   }
+  },
+  {
+   "file": "bed5-lofi-18.wav",
+   "family": "bed-lofi",
+   "params": {
+    "bpm": 96,
+    "bars": 4,
+    "root": 130.8,
+    "crackle": 0.09
+   }
+  },
+  {
+   "file": "bed5-glow-19.wav",
+   "family": "bed-glow",
+   "params": {
+    "root": 130.8,
+    "bpm": 96,
+    "bars": 4,
+    "trem": 0.3
+   }
+  },
+  {
+   "file": "bed5-glow-20.wav",
+   "family": "bed-glow",
+   "params": {
+    "root": 164.8,
+    "bpm": 88,
+    "bars": 4,
+    "trem": 0.5
+   }
+  },
+  {
+   "file": "bed5-glow-21.wav",
+   "family": "bed-glow",
+   "params": {
+    "root": 110,
+    "bpm": 104,
+    "bars": 4,
+    "trem": 0.2
+   }
+  },
+  {
+   "file": "bed5-glow-22.wav",
+   "family": "bed-glow",
+   "params": {
+    "root": 207.7,
+    "bpm": 80,
+    "bars": 8,
+    "trem": 0.4
+   }
+  },
+  {
+   "file": "bed5-glow-23.wav",
+   "family": "bed-glow",
+   "params": {
+    "root": 174.6,
+    "bpm": 96,
+    "bars": 8,
+    "trem": 0.35
+   }
+  },
+  {
+   "file": "bed5-glow-24.wav",
+   "family": "bed-glow",
+   "params": {
+    "root": 246.9,
+    "bpm": 84,
+    "bars": 4,
+    "trem": 0.25
+   }
+  }
+ ]
+}

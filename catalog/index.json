@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-24",
-  "total_files": 732,
+  "total_files": 1086,
   "counts_by_category": {
-    "templates": 83,
-    "typography": 104,
-    "backgrounds": 180,
-    "elements": 172,
-    "audio": 193
+    "templates": 103,
+    "typography": 152,
+    "backgrounds": 260,
+    "elements": 268,
+    "audio": 303
   },
   "items": [
     {
@@ -28,6 +28,28 @@
       "height": 1920,
       "fps": 30.0,
       "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/lower-third-glass--breaking-red.webm",
+      "bytes": 125677,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/lower-third-glass--signal-teal.webm",
+      "bytes": 131494,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -281,6 +303,204 @@
       "height": 1920,
       "fps": 30.0,
       "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/bar-count--breaking-red.mp4",
+      "bytes": 1142030,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/bar-count--signal-teal.mp4",
+      "bytes": 1217552,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/compare-rows--breaking-red.mp4",
+      "bytes": 1050777,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/compare-rows--signal-teal.mp4",
+      "bytes": 1100681,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/donut-share--breaking-red.mp4",
+      "bytes": 1107436,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/donut-share--signal-teal.mp4",
+      "bytes": 1173911,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/headline-orb--breaking-red.mp4",
+      "bytes": 1486179,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/headline-orb--signal-teal.mp4",
+      "bytes": 1576967,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/line-trend--breaking-red.mp4",
+      "bytes": 1099844,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/line-trend--signal-teal.mp4",
+      "bytes": 1199657,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/list-stagger--breaking-red.mp4",
+      "bytes": 1085820,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/list-stagger--signal-teal.mp4",
+      "bytes": 1137311,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/quote-orb--breaking-red.mp4",
+      "bytes": 1535970,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/quote-orb--signal-teal.mp4",
+      "bytes": 1621130,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/rank-bars--breaking-red.mp4",
+      "bytes": 1101301,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/rank-bars--signal-teal.mp4",
+      "bytes": 1189318,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/stat-glass--breaking-red.mp4",
+      "bytes": 962640,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/broadcast-kit/out/stat-glass--signal-teal.mp4",
+      "bytes": 1028405,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 8.0,
       "has_alpha": false,
       "pix_fmt": "yuv420p"
     },
@@ -968,6 +1188,94 @@
     },
     {
       "category": "typography",
+      "file": "typography/blur-resolve/condensed/type5-blur-resolve--condensed--accent.webm",
+      "bytes": 312596,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/blur-resolve/condensed/type5-blur-resolve--condensed--text.webm",
+      "bytes": 307849,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/blur-resolve/display/type5-blur-resolve--display--accent.webm",
+      "bytes": 320088,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/blur-resolve/display/type5-blur-resolve--display--text.webm",
+      "bytes": 309043,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/blur-resolve/mono/type5-blur-resolve--mono--accent.webm",
+      "bytes": 313434,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/blur-resolve/mono/type5-blur-resolve--mono--text.webm",
+      "bytes": 247638,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/blur-resolve/poster/type5-blur-resolve--poster--accent.webm",
+      "bytes": 266281,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/blur-resolve/poster/type5-blur-resolve--poster--text.webm",
+      "bytes": 268214,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
       "file": "typography/bounce-in/condensed/type-bounce-in--condensed--accent2.webm",
       "bytes": 181919,
       "width": 1080,
@@ -1355,6 +1663,94 @@
       "category": "typography",
       "file": "typography/flip-up/poster/type-flip-up--poster.webm",
       "bytes": 228701,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-words/condensed/type5-flip-words--condensed--accent.webm",
+      "bytes": 133167,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-words/condensed/type5-flip-words--condensed--text.webm",
+      "bytes": 143208,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-words/display/type5-flip-words--display--accent.webm",
+      "bytes": 179345,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-words/display/type5-flip-words--display--text.webm",
+      "bytes": 147993,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-words/mono/type5-flip-words--mono--accent.webm",
+      "bytes": 207983,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-words/mono/type5-flip-words--mono--text.webm",
+      "bytes": 174363,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-words/poster/type5-flip-words--poster--accent.webm",
+      "bytes": 140071,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-words/poster/type5-flip-words--poster--text.webm",
+      "bytes": 150902,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
@@ -1980,6 +2376,94 @@
     },
     {
       "category": "typography",
+      "file": "typography/tilt-swing/condensed/type5-tilt-swing--condensed--accent.webm",
+      "bytes": 552818,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tilt-swing/condensed/type5-tilt-swing--condensed--text.webm",
+      "bytes": 372134,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tilt-swing/display/type5-tilt-swing--display--accent.webm",
+      "bytes": 648652,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tilt-swing/display/type5-tilt-swing--display--text.webm",
+      "bytes": 569196,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tilt-swing/mono/type5-tilt-swing--mono--accent.webm",
+      "bytes": 455896,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tilt-swing/mono/type5-tilt-swing--mono--text.webm",
+      "bytes": 500289,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tilt-swing/poster/type5-tilt-swing--poster--accent.webm",
+      "bytes": 587389,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tilt-swing/poster/type5-tilt-swing--poster--text.webm",
+      "bytes": 376612,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
       "file": "typography/tracking-expand/condensed/type-tracking-expand--condensed.webm",
       "bytes": 200030,
       "width": 1080,
@@ -2035,12 +2519,56 @@
     },
     {
       "category": "typography",
+      "file": "typography/typewriter/condensed/type5-typewriter--condensed--accent.webm",
+      "bytes": 107183,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/typewriter/condensed/type5-typewriter--condensed--text.webm",
+      "bytes": 108093,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
       "file": "typography/typewriter/display/type-typewriter--display.webm",
       "bytes": 94494,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
       "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/typewriter/display/type5-typewriter--display--accent.webm",
+      "bytes": 99679,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/typewriter/display/type5-typewriter--display--text.webm",
+      "bytes": 116287,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.8,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -2057,8 +2585,228 @@
     },
     {
       "category": "typography",
+      "file": "typography/typewriter/mono/type5-typewriter--mono--accent.webm",
+      "bytes": 92276,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/typewriter/mono/type5-typewriter--mono--text.webm",
+      "bytes": 83278,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
       "file": "typography/typewriter/poster/type-typewriter--poster.webm",
       "bytes": 54085,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/typewriter/poster/type5-typewriter--poster--accent.webm",
+      "bytes": 107695,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/typewriter/poster/type5-typewriter--poster--text.webm",
+      "bytes": 104931,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.87,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/wipe-reveal/condensed/type5-wipe-reveal--condensed--accent.webm",
+      "bytes": 73990,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/wipe-reveal/condensed/type5-wipe-reveal--condensed--text.webm",
+      "bytes": 52386,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/wipe-reveal/display/type5-wipe-reveal--display--accent.webm",
+      "bytes": 89514,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/wipe-reveal/display/type5-wipe-reveal--display--text.webm",
+      "bytes": 88822,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/wipe-reveal/mono/type5-wipe-reveal--mono--accent.webm",
+      "bytes": 53616,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/wipe-reveal/mono/type5-wipe-reveal--mono--text.webm",
+      "bytes": 57594,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/wipe-reveal/poster/type5-wipe-reveal--poster--accent.webm",
+      "bytes": 67085,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/wipe-reveal/poster/type5-wipe-reveal--poster--text.webm",
+      "bytes": 46347,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/word-stack/condensed/type5-word-stack--condensed--accent.webm",
+      "bytes": 85562,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/word-stack/condensed/type5-word-stack--condensed--text.webm",
+      "bytes": 92887,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/word-stack/display/type5-word-stack--display--accent.webm",
+      "bytes": 122644,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.97,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/word-stack/display/type5-word-stack--display--text.webm",
+      "bytes": 96218,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/word-stack/mono/type5-word-stack--mono--accent.webm",
+      "bytes": 128644,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.53,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/word-stack/mono/type5-word-stack--mono--text.webm",
+      "bytes": 114754,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/word-stack/poster/type5-word-stack--poster--accent.webm",
+      "bytes": 79134,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/word-stack/poster/type5-word-stack--poster--text.webm",
+      "bytes": 82083,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
@@ -2261,6 +3009,732 @@
       "height": 1920,
       "fps": 30.0,
       "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ember-mint/bg-bokeh-orb--ember-mint-v1.mp4",
+      "bytes": 2752225,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ember-mint/bg-bokeh-orb--ember-mint-v2.mp4",
+      "bytes": 1715456,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ember-mint/bg-bokeh-orb--ember-mint-v3.mp4",
+      "bytes": 2245494,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ember-mint/bg-bokeh-orb--ember-mint-v4.mp4",
+      "bytes": 2442452,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ember-mint/bg-bokeh-orb--ember-mint-v5.mp4",
+      "bytes": 1680602,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/emerald-lime/bg-bokeh-orb--emerald-lime-v1.mp4",
+      "bytes": 2476356,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/emerald-lime/bg-bokeh-orb--emerald-lime-v2.mp4",
+      "bytes": 1486180,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/emerald-lime/bg-bokeh-orb--emerald-lime-v3.mp4",
+      "bytes": 2297753,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/emerald-lime/bg-bokeh-orb--emerald-lime-v4.mp4",
+      "bytes": 2203944,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/emerald-lime/bg-bokeh-orb--emerald-lime-v5.mp4",
+      "bytes": 1561810,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/forest-jade/bg-bokeh-orb--forest-jade-v1.mp4",
+      "bytes": 2077142,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/forest-jade/bg-bokeh-orb--forest-jade-v2.mp4",
+      "bytes": 1306381,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/forest-jade/bg-bokeh-orb--forest-jade-v3.mp4",
+      "bytes": 1955367,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/forest-jade/bg-bokeh-orb--forest-jade-v4.mp4",
+      "bytes": 1813886,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/forest-jade/bg-bokeh-orb--forest-jade-v5.mp4",
+      "bytes": 1326538,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/gold-amber/bg-bokeh-orb--gold-amber-v1.mp4",
+      "bytes": 2717101,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/gold-amber/bg-bokeh-orb--gold-amber-v2.mp4",
+      "bytes": 1582856,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/gold-amber/bg-bokeh-orb--gold-amber-v3.mp4",
+      "bytes": 2142799,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/gold-amber/bg-bokeh-orb--gold-amber-v4.mp4",
+      "bytes": 2246770,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/gold-amber/bg-bokeh-orb--gold-amber-v5.mp4",
+      "bytes": 1414841,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ice-blue/bg-bokeh-orb--ice-blue-v1.mp4",
+      "bytes": 2551541,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ice-blue/bg-bokeh-orb--ice-blue-v2.mp4",
+      "bytes": 1438835,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ice-blue/bg-bokeh-orb--ice-blue-v3.mp4",
+      "bytes": 2257705,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ice-blue/bg-bokeh-orb--ice-blue-v4.mp4",
+      "bytes": 2130802,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ice-blue/bg-bokeh-orb--ice-blue-v5.mp4",
+      "bytes": 1358152,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/landscape/bg-bokeh-orb--ember-mint-landscape.mp4",
+      "bytes": 2875750,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/landscape/bg-bokeh-orb--gold-amber-landscape.mp4",
+      "bytes": 2848512,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/landscape/bg-bokeh-orb--ocean-cyan-landscape.mp4",
+      "bytes": 2605426,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/landscape/bg-bokeh-orb--sunset-landscape.mp4",
+      "bytes": 2680519,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/landscape/bg-bokeh-orb--teal-blue-landscape.mp4",
+      "bytes": 2476383,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/landscape/bg-bokeh-orb--violet-magenta-landscape.mp4",
+      "bytes": 2479625,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ocean-cyan/bg-bokeh-orb--ocean-cyan-v1.mp4",
+      "bytes": 2604623,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ocean-cyan/bg-bokeh-orb--ocean-cyan-v2.mp4",
+      "bytes": 1566870,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ocean-cyan/bg-bokeh-orb--ocean-cyan-v3.mp4",
+      "bytes": 2248274,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ocean-cyan/bg-bokeh-orb--ocean-cyan-v4.mp4",
+      "bytes": 2412247,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ocean-cyan/bg-bokeh-orb--ocean-cyan-v5.mp4",
+      "bytes": 1361510,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/rose-gold/bg-bokeh-orb--rose-gold-v1.mp4",
+      "bytes": 2343064,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/rose-gold/bg-bokeh-orb--rose-gold-v2.mp4",
+      "bytes": 1317838,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/rose-gold/bg-bokeh-orb--rose-gold-v3.mp4",
+      "bytes": 2178121,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/rose-gold/bg-bokeh-orb--rose-gold-v4.mp4",
+      "bytes": 1971517,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/rose-gold/bg-bokeh-orb--rose-gold-v5.mp4",
+      "bytes": 1463174,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ruby-violet/bg-bokeh-orb--ruby-violet-v1.mp4",
+      "bytes": 2365353,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ruby-violet/bg-bokeh-orb--ruby-violet-v2.mp4",
+      "bytes": 1852858,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ruby-violet/bg-bokeh-orb--ruby-violet-v3.mp4",
+      "bytes": 2483230,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ruby-violet/bg-bokeh-orb--ruby-violet-v4.mp4",
+      "bytes": 2260516,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/ruby-violet/bg-bokeh-orb--ruby-violet-v5.mp4",
+      "bytes": 1421086,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/signal-teal-mix/bg-bokeh-orb--signal-teal-mix-v1.mp4",
+      "bytes": 3027816,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/signal-teal-mix/bg-bokeh-orb--signal-teal-mix-v2.mp4",
+      "bytes": 1864268,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/signal-teal-mix/bg-bokeh-orb--signal-teal-mix-v3.mp4",
+      "bytes": 2269959,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/signal-teal-mix/bg-bokeh-orb--signal-teal-mix-v4.mp4",
+      "bytes": 2664003,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/signal-teal-mix/bg-bokeh-orb--signal-teal-mix-v5.mp4",
+      "bytes": 2164078,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/sunset/bg-bokeh-orb--sunset-v1.mp4",
+      "bytes": 2717098,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/sunset/bg-bokeh-orb--sunset-v2.mp4",
+      "bytes": 1547973,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/sunset/bg-bokeh-orb--sunset-v3.mp4",
+      "bytes": 2309270,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/sunset/bg-bokeh-orb--sunset-v4.mp4",
+      "bytes": 2369115,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/sunset/bg-bokeh-orb--sunset-v5.mp4",
+      "bytes": 1548962,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/teal-blue/bg-bokeh-orb--teal-blue-v1.mp4",
+      "bytes": 2645708,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/teal-blue/bg-bokeh-orb--teal-blue-v2.mp4",
+      "bytes": 1736558,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/teal-blue/bg-bokeh-orb--teal-blue-v3.mp4",
+      "bytes": 2236109,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/teal-blue/bg-bokeh-orb--teal-blue-v4.mp4",
+      "bytes": 1182116,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 4.97,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/teal-blue/bg-bokeh-orb--teal-blue-v5.mp4",
+      "bytes": 1366667,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/violet-magenta/bg-bokeh-orb--violet-magenta-v1.mp4",
+      "bytes": 2495805,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/violet-magenta/bg-bokeh-orb--violet-magenta-v2.mp4",
+      "bytes": 1553453,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/violet-magenta/bg-bokeh-orb--violet-magenta-v3.mp4",
+      "bytes": 2188045,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/violet-magenta/bg-bokeh-orb--violet-magenta-v4.mp4",
+      "bytes": 2158697,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/bokeh-orb/violet-magenta/bg-bokeh-orb--violet-magenta-v5.mp4",
+      "bytes": 1534850,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 12.0,
       "has_alpha": false,
       "pix_fmt": "yuv420p"
     },
@@ -2552,6 +4026,50 @@
     },
     {
       "category": "backgrounds",
+      "file": "backgrounds/diagonal-shimmer/breaking-red/bg-diagonal-shimmer--breaking-red.mp4",
+      "bytes": 533447,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/diagonal-shimmer/finance-green/bg-diagonal-shimmer--finance-green.mp4",
+      "bytes": 562956,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/diagonal-shimmer/landscape/bg-diagonal-shimmer--signal-teal-landscape.mp4",
+      "bytes": 438359,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/diagonal-shimmer/paper-light/bg-diagonal-shimmer--paper-light.mp4",
+      "bytes": 574836,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
       "file": "backgrounds/diagonal-stripes/breaking-red/bg-diagonal-stripes--breaking-red.mp4",
       "bytes": 65680,
       "width": 1080,
@@ -2631,6 +4149,83 @@
       "category": "backgrounds",
       "file": "backgrounds/dot-field/signal-teal/bg-dot-field--signal-teal.mp4",
       "bytes": 417232,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/dot-matrix-wave/breaking-red/bg-dot-matrix-wave--breaking-red.mp4",
+      "bytes": 544137,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/dot-matrix-wave/finance-green/bg-dot-matrix-wave--finance-green.mp4",
+      "bytes": 609822,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/dot-matrix-wave/landscape/bg-dot-matrix-wave--signal-teal-landscape.mp4",
+      "bytes": 595490,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/dot-matrix-wave/night-gold/bg-dot-matrix-wave--night-gold.mp4",
+      "bytes": 621139,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/dot-matrix-wave/paper-light/bg-dot-matrix-wave--paper-light.mp4",
+      "bytes": 582736,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/dot-matrix-wave/signal-teal/bg-dot-matrix-wave--signal-teal.mp4",
+      "bytes": 569681,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/equalizer-bars/signal-teal/bg-equalizer-bars--signal-teal.mp4",
+      "bytes": 587731,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
@@ -3476,6 +5071,39 @@
     },
     {
       "category": "backgrounds",
+      "file": "backgrounds/ring-pulse-halo/breaking-red/bg-ring-pulse-halo--breaking-red.mp4",
+      "bytes": 1659929,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/ring-pulse-halo/landscape/bg-ring-pulse-halo--signal-teal-landscape.mp4",
+      "bytes": 1650925,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/ring-pulse-halo/paper-light/bg-ring-pulse-halo--paper-light.mp4",
+      "bytes": 1736806,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
       "file": "backgrounds/rings-expand/breaking-red/bg-rings-expand--breaking-red.mp4",
       "bytes": 845707,
       "width": 1080,
@@ -4136,6 +5764,72 @@
     },
     {
       "category": "elements",
+      "file": "elements/arrow-straight/element-arrow-straight--accent.webm",
+      "bytes": 25252,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/arrow-straight/element-arrow-straight--accent2.webm",
+      "bytes": 25322,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/arrow-straight/element-arrow-straight--danger.webm",
+      "bytes": 24922,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/arrow-straight/element-arrow-straight--ok.webm",
+      "bytes": 25338,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/arrow-straight/element-arrow-straight--text.webm",
+      "bytes": 25527,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/arrow-straight/element-arrow-straight--warn.webm",
+      "bytes": 25858,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
       "file": "elements/arrow-up-right/element-arrow-up-right.webm",
       "bytes": 57207,
       "width": 1080,
@@ -4219,6 +5913,72 @@
       "height": 1920,
       "fps": 30.0,
       "seconds": 2.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/bell-ring/element-bell-ring--accent.webm",
+      "bytes": 206721,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/bell-ring/element-bell-ring--accent2.webm",
+      "bytes": 202607,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/bell-ring/element-bell-ring--danger.webm",
+      "bytes": 190082,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/bell-ring/element-bell-ring--ok.webm",
+      "bytes": 204930,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/bell-ring/element-bell-ring--text.webm",
+      "bytes": 200081,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/bell-ring/element-bell-ring--warn.webm",
+      "bytes": 212643,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -4389,6 +6149,72 @@
     },
     {
       "category": "elements",
+      "file": "elements/callout-line/element-callout-line--accent.webm",
+      "bytes": 31085,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/callout-line/element-callout-line--accent2.webm",
+      "bytes": 30513,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/callout-line/element-callout-line--danger.webm",
+      "bytes": 29897,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/callout-line/element-callout-line--ok.webm",
+      "bytes": 31103,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/callout-line/element-callout-line--text.webm",
+      "bytes": 30555,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/callout-line/element-callout-line--warn.webm",
+      "bytes": 31853,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
       "file": "elements/chart-up-arrow/element-chart-up-arrow.webm",
       "bytes": 35539,
       "width": 1080,
@@ -4417,6 +6243,72 @@
       "height": 1920,
       "fps": 30.0,
       "seconds": 1.6,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/check-stamp/element-check-stamp--accent.webm",
+      "bytes": 160108,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/check-stamp/element-check-stamp--accent2.webm",
+      "bytes": 147392,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/check-stamp/element-check-stamp--danger.webm",
+      "bytes": 140359,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/check-stamp/element-check-stamp--ok.webm",
+      "bytes": 155101,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/check-stamp/element-check-stamp--text.webm",
+      "bytes": 192971,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/check-stamp/element-check-stamp--warn.webm",
+      "bytes": 177053,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -4554,12 +6446,276 @@
     },
     {
       "category": "elements",
+      "file": "elements/corner-fold/element-corner-fold--accent.webm",
+      "bytes": 34002,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-fold/element-corner-fold--accent2.webm",
+      "bytes": 32735,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-fold/element-corner-fold--danger.webm",
+      "bytes": 32474,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-fold/element-corner-fold--ok.webm",
+      "bytes": 32371,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-fold/element-corner-fold--text.webm",
+      "bytes": 30147,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-fold/element-corner-fold--warn.webm",
+      "bytes": 34339,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-ribbon/element-corner-ribbon--accent.webm",
+      "bytes": 40899,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-ribbon/element-corner-ribbon--accent2.webm",
+      "bytes": 40907,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-ribbon/element-corner-ribbon--danger.webm",
+      "bytes": 40870,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-ribbon/element-corner-ribbon--ok.webm",
+      "bytes": 40043,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-ribbon/element-corner-ribbon--text.webm",
+      "bytes": 38005,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/corner-ribbon/element-corner-ribbon--warn.webm",
+      "bytes": 41220,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/counter-pill/element-counter-pill--accent.webm",
+      "bytes": 107715,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/counter-pill/element-counter-pill--accent2.webm",
+      "bytes": 101441,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/counter-pill/element-counter-pill--danger.webm",
+      "bytes": 98692,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/counter-pill/element-counter-pill--ok.webm",
+      "bytes": 106526,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/counter-pill/element-counter-pill--text.webm",
+      "bytes": 117191,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/counter-pill/element-counter-pill--warn.webm",
+      "bytes": 119587,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
       "file": "elements/cross-circle/element-cross-circle.webm",
       "bytes": 27516,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
       "seconds": 1.6,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/cross-mark/element-cross-mark--accent.webm",
+      "bytes": 68384,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/cross-mark/element-cross-mark--accent2.webm",
+      "bytes": 67335,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/cross-mark/element-cross-mark--danger.webm",
+      "bytes": 64947,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/cross-mark/element-cross-mark--ok.webm",
+      "bytes": 67198,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/cross-mark/element-cross-mark--text.webm",
+      "bytes": 66461,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/cross-mark/element-cross-mark--warn.webm",
+      "bytes": 70205,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -4582,6 +6738,72 @@
       "height": 1920,
       "fps": 30.0,
       "seconds": 1.8,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/dots-trail/element-dots-trail--accent.webm",
+      "bytes": 93097,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/dots-trail/element-dots-trail--accent2.webm",
+      "bytes": 90931,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/dots-trail/element-dots-trail--danger.webm",
+      "bytes": 84136,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/dots-trail/element-dots-trail--ok.webm",
+      "bytes": 91222,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/dots-trail/element-dots-trail--text.webm",
+      "bytes": 89182,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/dots-trail/element-dots-trail--warn.webm",
+      "bytes": 96994,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -4648,6 +6870,72 @@
       "height": 1920,
       "fps": 30.0,
       "seconds": 1.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/like-thumb/element-like-thumb--accent.webm",
+      "bytes": 75100,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/like-thumb/element-like-thumb--accent2.webm",
+      "bytes": 73533,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/like-thumb/element-like-thumb--danger.webm",
+      "bytes": 70609,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/like-thumb/element-like-thumb--ok.webm",
+      "bytes": 72677,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/like-thumb/element-like-thumb--text.webm",
+      "bytes": 71219,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/like-thumb/element-like-thumb--warn.webm",
+      "bytes": 76384,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -4741,6 +7029,72 @@
     },
     {
       "category": "elements",
+      "file": "elements/lower-third-bar/element-lower-third-bar--accent.webm",
+      "bytes": 22598,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/lower-third-bar/element-lower-third-bar--accent2.webm",
+      "bytes": 22012,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/lower-third-bar/element-lower-third-bar--danger.webm",
+      "bytes": 22136,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/lower-third-bar/element-lower-third-bar--ok.webm",
+      "bytes": 22051,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/lower-third-bar/element-lower-third-bar--text.webm",
+      "bytes": 22374,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/lower-third-bar/element-lower-third-bar--warn.webm",
+      "bytes": 23141,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
       "file": "elements/megaphone/element-megaphone.webm",
       "bytes": 72300,
       "width": 1080,
@@ -4780,6 +7134,72 @@
       "height": 1920,
       "fps": 30.0,
       "seconds": 1.6,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/pin-map/element-pin-map--accent.webm",
+      "bytes": 182236,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/pin-map/element-pin-map--accent2.webm",
+      "bytes": 178940,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/pin-map/element-pin-map--danger.webm",
+      "bytes": 164389,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/pin-map/element-pin-map--ok.webm",
+      "bytes": 178958,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/pin-map/element-pin-map--text.webm",
+      "bytes": 172936,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/pin-map/element-pin-map--warn.webm",
+      "bytes": 190479,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -5192,6 +7612,72 @@
     },
     {
       "category": "elements",
+      "file": "elements/spark-line/element-spark-line--accent.webm",
+      "bytes": 41078,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/spark-line/element-spark-line--accent2.webm",
+      "bytes": 40156,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/spark-line/element-spark-line--danger.webm",
+      "bytes": 38166,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/spark-line/element-spark-line--ok.webm",
+      "bytes": 40413,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/spark-line/element-spark-line--text.webm",
+      "bytes": 41831,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/spark-line/element-spark-line--warn.webm",
+      "bytes": 42573,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
       "file": "elements/sparkle-four/element-sparkle-four--accent.webm",
       "bytes": 176974,
       "width": 1080,
@@ -5533,6 +8019,72 @@
     },
     {
       "category": "elements",
+      "file": "elements/subscribe-button/element-subscribe-button--accent.webm",
+      "bytes": 280287,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/subscribe-button/element-subscribe-button--accent2.webm",
+      "bytes": 272475,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/subscribe-button/element-subscribe-button--danger.webm",
+      "bytes": 245064,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/subscribe-button/element-subscribe-button--ok.webm",
+      "bytes": 274720,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/subscribe-button/element-subscribe-button--text.webm",
+      "bytes": 258907,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/subscribe-button/element-subscribe-button--warn.webm",
+      "bytes": 299439,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
       "file": "elements/tag-slant/element-tag-slant--accent.webm",
       "bytes": 42168,
       "width": 1080,
@@ -5610,12 +8162,144 @@
     },
     {
       "category": "elements",
+      "file": "elements/ticker-bar/element-ticker-bar--accent.webm",
+      "bytes": 29342,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/ticker-bar/element-ticker-bar--accent2.webm",
+      "bytes": 28079,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/ticker-bar/element-ticker-bar--danger.webm",
+      "bytes": 28175,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/ticker-bar/element-ticker-bar--ok.webm",
+      "bytes": 29097,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/ticker-bar/element-ticker-bar--text.webm",
+      "bytes": 29290,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/ticker-bar/element-ticker-bar--warn.webm",
+      "bytes": 30556,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
       "file": "elements/underline-straight/element-underline-straight.webm",
       "bytes": 12891,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
       "seconds": 1.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/underline-swash/element-underline-swash--accent.webm",
+      "bytes": 33714,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/underline-swash/element-underline-swash--accent2.webm",
+      "bytes": 32953,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/underline-swash/element-underline-swash--danger.webm",
+      "bytes": 31510,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/underline-swash/element-underline-swash--ok.webm",
+      "bytes": 32946,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/underline-swash/element-underline-swash--text.webm",
+      "bytes": 32985,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/underline-swash/element-underline-swash--warn.webm",
+      "bytes": 33952,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.4,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -6456,6 +9140,198 @@
       "lufs_integrated": "-23.4",
       "true_peak_dbtp": "-8.9",
       "clipped_samples": "0"
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-bell-07.wav",
+      "bytes": 921644,
+      "seconds": 9.6,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-bell-08.wav",
+      "bytes": 1097186,
+      "seconds": 11.43,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-bell-09.wav",
+      "bytes": 822900,
+      "seconds": 8.57,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-bell-10.wav",
+      "bytes": 2003522,
+      "seconds": 20.87,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-bell-11.wav",
+      "bytes": 1920044,
+      "seconds": 20.0,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-bell-12.wav",
+      "bytes": 768044,
+      "seconds": 8.0,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-glow-19.wav",
+      "bytes": 960044,
+      "seconds": 10.0,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-glow-20.wav",
+      "bytes": 1047316,
+      "seconds": 10.91,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-glow-21.wav",
+      "bytes": 886196,
+      "seconds": 9.23,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-glow-22.wav",
+      "bytes": 2304044,
+      "seconds": 24.0,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-glow-23.wav",
+      "bytes": 1920044,
+      "seconds": 20.0,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-glow-24.wav",
+      "bytes": 1097186,
+      "seconds": 11.43,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-lofi-13.wav",
+      "bytes": 1097186,
+      "seconds": 11.43,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-lofi-14.wav",
+      "bytes": 1001782,
+      "seconds": 10.43,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-lofi-15.wav",
+      "bytes": 2425306,
+      "seconds": 25.26,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-lofi-16.wav",
+      "bytes": 921644,
+      "seconds": 9.6,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-lofi-17.wav",
+      "bytes": 2094588,
+      "seconds": 21.82,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-lofi-18.wav",
+      "bytes": 960044,
+      "seconds": 10.0,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-tension-01.wav",
+      "bytes": 1097186,
+      "seconds": 11.43,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-tension-02.wav",
+      "bytes": 1001782,
+      "seconds": 10.43,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-tension-03.wav",
+      "bytes": 2425306,
+      "seconds": 25.26,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-tension-04.wav",
+      "bytes": 921644,
+      "seconds": 9.6,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-tension-05.wav",
+      "bytes": 2710632,
+      "seconds": 28.24,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed5-tension-06.wav",
+      "bytes": 853376,
+      "seconds": 8.89,
+      "sample_rate": 48000,
+      "channels": 1
     },
     {
       "category": "audio",
@@ -8858,6 +11734,694 @@
       "lufs_integrated": "-14.0",
       "true_peak_dbtp": "-2.7",
       "clipped_samples": "0"
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-bubble-01.wav",
+      "bytes": 21164,
+      "seconds": 0.22,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-bubble-02.wav",
+      "bytes": 17324,
+      "seconds": 0.18,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-bubble-03.wav",
+      "bytes": 25004,
+      "seconds": 0.26,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-bubble-04.wav",
+      "bytes": 14444,
+      "seconds": 0.15,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-bubble-05.wav",
+      "bytes": 19244,
+      "seconds": 0.2,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-bubble-06.wav",
+      "bytes": 23084,
+      "seconds": 0.24,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-bubble-07.wav",
+      "bytes": 13484,
+      "seconds": 0.14,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-bubble-08.wav",
+      "bytes": 28844,
+      "seconds": 0.3,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-bubble-09.wav",
+      "bytes": 18284,
+      "seconds": 0.19,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-bubble-10.wav",
+      "bytes": 20204,
+      "seconds": 0.21,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-01.wav",
+      "bytes": 48044,
+      "seconds": 0.5,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-02.wav",
+      "bytes": 57644,
+      "seconds": 0.6,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-03.wav",
+      "bytes": 43244,
+      "seconds": 0.45,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-04.wav",
+      "bytes": 67244,
+      "seconds": 0.7,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-05.wav",
+      "bytes": 86444,
+      "seconds": 0.9,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-06.wav",
+      "bytes": 48044,
+      "seconds": 0.5,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-07.wav",
+      "bytes": 38444,
+      "seconds": 0.4,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-08.wav",
+      "bytes": 76844,
+      "seconds": 0.8,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-09.wav",
+      "bytes": 57644,
+      "seconds": 0.6,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-10.wav",
+      "bytes": 52844,
+      "seconds": 0.55,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-11.wav",
+      "bytes": 33644,
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-12.wav",
+      "bytes": 96044,
+      "seconds": 1.0,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-13.wav",
+      "bytes": 48044,
+      "seconds": 0.5,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-glass-14.wav",
+      "bytes": 28844,
+      "seconds": 0.3,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-01.wav",
+      "bytes": 69164,
+      "seconds": 0.72,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-02.wav",
+      "bytes": 73964,
+      "seconds": 0.77,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-03.wav",
+      "bytes": 71084,
+      "seconds": 0.74,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-04.wav",
+      "bytes": 73004,
+      "seconds": 0.76,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-05.wav",
+      "bytes": 67244,
+      "seconds": 0.7,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-06.wav",
+      "bytes": 71084,
+      "seconds": 0.74,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-07.wav",
+      "bytes": 71084,
+      "seconds": 0.74,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-08.wav",
+      "bytes": 76844,
+      "seconds": 0.8,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-09.wav",
+      "bytes": 76844,
+      "seconds": 0.8,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-10.wav",
+      "bytes": 74924,
+      "seconds": 0.78,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-11.wav",
+      "bytes": 69164,
+      "seconds": 0.72,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-notify-12.wav",
+      "bytes": 73964,
+      "seconds": 0.77,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-ping-01.wav",
+      "bytes": 48044,
+      "seconds": 0.5,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-ping-02.wav",
+      "bytes": 57644,
+      "seconds": 0.6,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-ping-03.wav",
+      "bytes": 33644,
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-ping-04.wav",
+      "bytes": 86444,
+      "seconds": 0.9,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-ping-05.wav",
+      "bytes": 43244,
+      "seconds": 0.45,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-ping-06.wav",
+      "bytes": 67244,
+      "seconds": 0.7,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-01.wav",
+      "bytes": 99884,
+      "seconds": 1.04,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-02.wav",
+      "bytes": 107564,
+      "seconds": 1.12,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-03.wav",
+      "bytes": 96044,
+      "seconds": 1.0,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-04.wav",
+      "bytes": 92204,
+      "seconds": 0.96,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-05.wav",
+      "bytes": 111404,
+      "seconds": 1.16,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-06.wav",
+      "bytes": 103724,
+      "seconds": 1.08,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-07.wav",
+      "bytes": 92204,
+      "seconds": 0.96,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-08.wav",
+      "bytes": 99884,
+      "seconds": 1.04,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-09.wav",
+      "bytes": 103724,
+      "seconds": 1.08,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-10.wav",
+      "bytes": 96044,
+      "seconds": 1.0,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-11.wav",
+      "bytes": 100842,
+      "seconds": 1.05,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-sting-12.wav",
+      "bytes": 99884,
+      "seconds": 1.04,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-01.wav",
+      "bytes": 33644,
+      "seconds": 0.35,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-02.wav",
+      "bytes": 43244,
+      "seconds": 0.45,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-03.wav",
+      "bytes": 28844,
+      "seconds": 0.3,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-04.wav",
+      "bytes": 48044,
+      "seconds": 0.5,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-05.wav",
+      "bytes": 24044,
+      "seconds": 0.25,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-06.wav",
+      "bytes": 38444,
+      "seconds": 0.4,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-07.wav",
+      "bytes": 31724,
+      "seconds": 0.33,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-08.wav",
+      "bytes": 40364,
+      "seconds": 0.42,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-09.wav",
+      "bytes": 26924,
+      "seconds": 0.28,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-10.wav",
+      "bytes": 36524,
+      "seconds": 0.38,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-11.wav",
+      "bytes": 29804,
+      "seconds": 0.31,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-12.wav",
+      "bytes": 45164,
+      "seconds": 0.47,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-13.wav",
+      "bytes": 34604,
+      "seconds": 0.36,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-14.wav",
+      "bytes": 42284,
+      "seconds": 0.44,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-15.wav",
+      "bytes": 25964,
+      "seconds": 0.27,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-16.wav",
+      "bytes": 39404,
+      "seconds": 0.41,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-17.wav",
+      "bytes": 32684,
+      "seconds": 0.34,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-swipe-18.wav",
+      "bytes": 37484,
+      "seconds": 0.39,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-01.wav",
+      "bytes": 4844,
+      "seconds": 0.05,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-02.wav",
+      "bytes": 3884,
+      "seconds": 0.04,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-03.wav",
+      "bytes": 6764,
+      "seconds": 0.07,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-04.wav",
+      "bytes": 2924,
+      "seconds": 0.03,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-05.wav",
+      "bytes": 5804,
+      "seconds": 0.06,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-06.wav",
+      "bytes": 4844,
+      "seconds": 0.05,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-07.wav",
+      "bytes": 3884,
+      "seconds": 0.04,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-08.wav",
+      "bytes": 5804,
+      "seconds": 0.06,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-09.wav",
+      "bytes": 4844,
+      "seconds": 0.05,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-10.wav",
+      "bytes": 5804,
+      "seconds": 0.06,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-11.wav",
+      "bytes": 3404,
+      "seconds": 0.04,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-12.wav",
+      "bytes": 7724,
+      "seconds": 0.08,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-13.wav",
+      "bytes": 4364,
+      "seconds": 0.04,
+      "sample_rate": 48000,
+      "channels": 1
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx5-tap-14.wav",
+      "bytes": 6764,
+      "seconds": 0.07,
+      "sample_rate": 48000,
+      "channels": 1
     }
   ]
 }

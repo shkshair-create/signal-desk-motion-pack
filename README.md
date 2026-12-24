@@ -25,6 +25,44 @@ Start here: [docs/QUICK-START.md](docs/QUICK-START.md)
 - Formats in the repo today: transparent WebM for the elements, typography and templates (batches 1 to 4); MP4 for backgrounds; ProRes `.mov` masters for some elements (22 files in total, including the stamps and the ribbon banner). Anything else can be made with `tools/render.mjs` and the scene files.
 - `templates/*/scene.js`, `elements/element.js`, `elements/element4.js`, `backgrounds/background.js`, `backgrounds/background4.js`, `typography/typo.js`, `typography/typo4.js` are the editable sources. Each template has a `props.json`.
 - `audio/generate.py` and `audio/generate4.py` synthesize the sounds; `audio/params-batch4.json` holds the batch 4 settings; `audio/qa.sh` measures loudness and clipping.
+- Batch 5: `tools/bokeh_glow.py` draws the bokeh-orb loops with numpy and pipes them to ffmpeg (`python3 -I tools/bokeh_glow.py --out DIR --all --jobs 3`). `templates/broadcast-kit/scene.js` holds the nine broadcast kinds. `audio/generate5.py` makes the batch 5 sounds.
+
+## Counts (batch 5, verified)
+
+Counted from the files on disk by `catalog/build_catalog.py` (1,086 files in the catalog). Every new file was decoded with ffmpeg to check that it is not cut short, and the sizes and dimensions were checked. The bokeh-orb loops and broadcast kits were also checked by eye on stills and in the preview.
+
+| Category | Files |
+| --- | --- |
+| Templates | 103 (83 before + 20 new) |
+| Typography | 152 (104 before + 48 new) |
+| Backgrounds | 260 (180 before + 80 new) |
+| Elements | 268 (172 before + 96 new) |
+| Audio | 303 WAV (193 before + 110 new) |
+| **Total** | **1086** of 3000 |
+
+Batch 5 added 354 files. Earlier flat bokeh-orb files (12) were deleted on purpose, because the new bokeh-orb family replaces them. The total is 1,086 of 3,000, so the 3,000 target is not reached yet.
+
+## Batch 5 (what changed)
+
+- Look: a more professional, broadcast-style direction, built from the two reference images. Deep dark bases, soft out-of-focus colour orbs, glass cards, strong headline hierarchy and eased motion. The look was redesigned, not recoloured.
+- Backgrounds, bokeh-orb: 66 loops of 12 seconds, in 12 palettes (ember-mint, teal-blue, gold-amber, violet-magenta, emerald-lime, sunset, ice-blue, rose-gold, ocean-cyan, forest-jade, ruby-violet, signal-teal-mix). Each palette has five layouts (scatter, arc, column, dense, giant), in 9:16 (1080 x 1920). Six of them are landscape (1920 x 1080). The renderer is `tools/bokeh_glow.py`.
+- Backgrounds, other looks: diagonal-shimmer (4), dot-matrix-wave (6), equalizer-bars (1) and ring-pulse-halo (3), as 6.0 s MP4 loops.
+- Templates, broadcast-kit (new): nine animated kinds with real motion, not just text sliding in: bar-count (bars with count-up numbers), rank-bars, donut-share, line-trend, compare-rows (with arrows and a percent pill), stat-glass (a glass stat card), list-stagger, headline-orb (orb backdrop with a headline) and quote-orb (quote card on the orb look). Each kind is in signal-teal and breaking-red, 8 s, 9:16. Also lower-third-glass in both colourways as transparent WebM (alpha), 6 s.
+- Templates, explainer-kit: the "Then and now" two-stat scene is rebuilt. It has two real bars that grow with an overshoot, count-up numbers, an arrow that draws itself, a "+100%" pill and a glass takeaway card. The old flat version is replaced in `templates/explainer-kit/scene.js`.
+- Typography: 48 new transparent WebM clips, 3 s: six motions (typewriter, wipe-reveal, flip-words, tilt-swing, blur-resolve, word-stack), each in four font styles (condensed, display, mono, poster) and two colours (text and accent).
+- Elements: 96 new transparent clips (16 kinds, six colourways each).
+- Audio: 110 new WAV files at 48 kHz mono, made with `audio/generate5.py` from `audio/params-batch5.json`. Peaks are kept below full scale, with no clipped samples.
+- Previews: `previews/batch5.mp4` (54 s, 9:16, with sound, 6.7 MB) and `previews/batch5-contact.png` (sample frames from the preview).
+
+## Batch 5 weak spots
+
+- Broadcast-kit templates are in two colourways only (signal-teal and breaking-red). finance-green and night-gold were not rendered in this batch.
+- The 66 bokeh-orb loops differ mainly by palette and layout (five layouts). Distinct looks grow more slowly than the file count.
+- Most new items are 9:16 only. The landscape set is small (six bokeh-orb loops).
+- The ProRes `.mov` master for lower-third-glass was left out (about 66 MB each). The transparent WebM with alpha is kept.
+- The rebuilt "Then and now" scene is checked as a still only. An MP4 of it was not rendered in this batch.
+- In bar-count, the takeaway card sits close to the axis labels and its text is tight at the bottom.
+- The batch 5 count is 354 new files, below the 400 target. Quality was put first, so the volume was not pushed further.
 
 ## Counts (batch 4, verified)
 
