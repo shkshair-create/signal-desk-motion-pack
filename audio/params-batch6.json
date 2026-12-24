@@ -1,0 +1,476 @@
+[
+ {
+  "file": "sfx6-wipe-01.wav",
+  "family": "wipe",
+  "params": {
+   "d": 0.55,
+   "f0": 300,
+   "f1": 3600,
+   "hp": 180,
+   "up": true,
+   "pow": 1.8
+  }
+ },
+ {
+  "file": "sfx6-wipe-02.wav",
+  "family": "wipe",
+  "params": {
+   "d": 0.5,
+   "f0": 3400,
+   "f1": 260,
+   "hp": 160,
+   "up": false,
+   "pow": 1.7
+  }
+ },
+ {
+  "file": "sfx6-wipe-03.wav",
+  "family": "wipe",
+  "params": {
+   "d": 0.6,
+   "f0": 500,
+   "f1": 4200,
+   "hp": 240,
+   "up": true,
+   "pow": 2.0
+  }
+ },
+ {
+  "file": "sfx6-wipe-04.wav",
+  "family": "wipe",
+  "params": {
+   "d": 0.48,
+   "f0": 2900,
+   "f1": 380,
+   "hp": 200,
+   "up": false,
+   "pow": 1.6
+  }
+ },
+ {
+  "file": "sfx6-wipe-05.wav",
+  "family": "wipe",
+  "params": {
+   "d": 0.52,
+   "f0": 800,
+   "f1": 5200,
+   "hp": 320,
+   "up": true,
+   "pow": 1.9
+  }
+ },
+ {
+  "file": "sfx6-wipe-06.wav",
+  "family": "wipe",
+  "params": {
+   "d": 0.45,
+   "f0": 2500,
+   "f1": 420,
+   "hp": 190,
+   "up": false,
+   "pow": 1.8
+  }
+ },
+ {
+  "file": "sfx6-rise-01.wav",
+  "family": "rise",
+  "params": {
+   "d": 1.6,
+   "f0": 220,
+   "f1": 1760,
+   "noise": 0.25,
+   "harm": 0.4
+  }
+ },
+ {
+  "file": "sfx6-rise-02.wav",
+  "family": "rise",
+  "params": {
+   "d": 2.0,
+   "f0": 330,
+   "f1": 2640,
+   "noise": 0.3,
+   "harm": 0.35
+  }
+ },
+ {
+  "file": "sfx6-rise-03.wav",
+  "family": "rise",
+  "params": {
+   "d": 1.2,
+   "f0": 180,
+   "f1": 1320,
+   "noise": 0.2,
+   "harm": 0.5
+  }
+ },
+ {
+  "file": "sfx6-rise-04.wav",
+  "family": "rise",
+  "params": {
+   "d": 2.4,
+   "f0": 262,
+   "f1": 2093,
+   "noise": 0.35,
+   "harm": 0.3
+  }
+ },
+ {
+  "file": "sfx6-thud-01.wav",
+  "family": "thud",
+  "params": {
+   "f0": 180,
+   "f1": 60,
+   "d": 0.35,
+   "dec": 0.12,
+   "click": 0.2,
+   "sub": 0.6
+  }
+ },
+ {
+  "file": "sfx6-thud-02.wav",
+  "family": "thud",
+  "params": {
+   "f0": 220,
+   "f1": 70,
+   "d": 0.3,
+   "dec": 0.1,
+   "click": 0.18,
+   "sub": 0.5
+  }
+ },
+ {
+  "file": "sfx6-thud-03.wav",
+  "family": "thud",
+  "params": {
+   "f0": 160,
+   "f1": 52,
+   "d": 0.42,
+   "dec": 0.14,
+   "click": 0.25,
+   "sub": 0.7
+  }
+ },
+ {
+  "file": "sfx6-thud-04.wav",
+  "family": "thud",
+  "params": {
+   "f0": 200,
+   "f1": 64,
+   "d": 0.32,
+   "dec": 0.11,
+   "click": 0.2,
+   "sub": 0.55
+  }
+ },
+ {
+  "file": "sfx6-step-01.wav",
+  "family": "step",
+  "params": {
+   "f": 1200,
+   "d": 0.05,
+   "dec": 0.02,
+   "tap": 0.2
+  }
+ },
+ {
+  "file": "sfx6-step-02.wav",
+  "family": "step",
+  "params": {
+   "f": 1500,
+   "d": 0.05,
+   "dec": 0.018,
+   "tap": 0.22
+  }
+ },
+ {
+  "file": "sfx6-step-03.wav",
+  "family": "step",
+  "params": {
+   "f": 980,
+   "d": 0.06,
+   "dec": 0.025,
+   "tap": 0.18
+  }
+ },
+ {
+  "file": "sfx6-step-04.wav",
+  "family": "step",
+  "params": {
+   "f": 1320,
+   "d": 0.045,
+   "dec": 0.016,
+   "tap": 0.2
+  }
+ },
+ {
+  "file": "sfx6-step-05.wav",
+  "family": "step",
+  "params": {
+   "f": 1100,
+   "d": 0.05,
+   "dec": 0.02,
+   "tap": 0.24
+  }
+ },
+ {
+  "file": "sfx6-step-06.wav",
+  "family": "step",
+  "params": {
+   "f": 1650,
+   "d": 0.04,
+   "dec": 0.014,
+   "tap": 0.18
+  }
+ },
+ {
+  "file": "sfx6-step-07.wav",
+  "family": "step",
+  "params": {
+   "f": 900,
+   "d": 0.07,
+   "dec": 0.028,
+   "tap": 0.2
+  }
+ },
+ {
+  "file": "sfx6-step-08.wav",
+  "family": "step",
+  "params": {
+   "f": 1400,
+   "d": 0.05,
+   "dec": 0.018,
+   "tap": 0.22
+  }
+ },
+ {
+  "file": "sfx6-reveal-01.wav",
+  "family": "reveal",
+  "params": {
+   "f": 784,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.0,
+     0.4
+    ],
+    [
+     3.0,
+     0.2
+    ]
+   ],
+   "dec": 0.9
+  }
+ },
+ {
+  "file": "sfx6-reveal-02.wav",
+  "family": "reveal",
+  "params": {
+   "f": 659,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     1.5,
+     0.35
+    ],
+    [
+     2.0,
+     0.25
+    ]
+   ],
+   "dec": 1.0
+  }
+ },
+ {
+  "file": "sfx6-reveal-03.wav",
+  "family": "reveal",
+  "params": {
+   "f": 988,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.0,
+     0.3
+    ],
+    [
+     4.0,
+     0.15
+    ]
+   ],
+   "dec": 0.8
+  }
+ },
+ {
+  "file": "sfx6-reveal-04.wav",
+  "family": "reveal",
+  "params": {
+   "f": 523,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     1.25,
+     0.4
+    ],
+    [
+     2.0,
+     0.3
+    ]
+   ],
+   "dec": 1.1
+  }
+ },
+ {
+  "file": "sfx6-reveal-05.wav",
+  "family": "reveal",
+  "params": {
+   "f": 880,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.5,
+     0.3
+    ],
+    [
+     3.0,
+     0.2
+    ]
+   ],
+   "dec": 0.85
+  }
+ },
+ {
+  "file": "sfx6-reveal-06.wav",
+  "family": "reveal",
+  "params": {
+   "f": 698,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.0,
+     0.35
+    ],
+    [
+     2.5,
+     0.2
+    ]
+   ],
+   "dec": 0.95
+  }
+ },
+ {
+  "file": "sfx6-pop-01.wav",
+  "family": "pop",
+  "params": {
+   "f0": 420,
+   "f1": 980,
+   "d": 0.12,
+   "dec": 0.05
+  }
+ },
+ {
+  "file": "sfx6-pop-02.wav",
+  "family": "pop",
+  "params": {
+   "f0": 360,
+   "f1": 880,
+   "d": 0.14,
+   "dec": 0.06
+  }
+ },
+ {
+  "file": "sfx6-pop-03.wav",
+  "family": "pop",
+  "params": {
+   "f0": 500,
+   "f1": 1100,
+   "d": 0.1,
+   "dec": 0.045
+  }
+ },
+ {
+  "file": "sfx6-pop-04.wav",
+  "family": "pop",
+  "params": {
+   "f0": 460,
+   "f1": 1040,
+   "d": 0.13,
+   "dec": 0.05
+  }
+ },
+ {
+  "file": "bed6-pad-calm.wav",
+  "family": "bed",
+  "params": {
+   "kind": "pad",
+   "loop_seconds": 10.909,
+   "root": 196.0,
+   "bpm": 88,
+   "bars": 4,
+   "chord_ratios": [
+    1.0,
+    1.25,
+    1.5
+   ],
+   "shimmer": 0.12
+  }
+ },
+ {
+  "file": "bed6-pulse-steady.wav",
+  "family": "bed",
+  "params": {
+   "kind": "pulse",
+   "loop_seconds": 10.0,
+   "bpm": 96,
+   "bars": 4,
+   "f_kick": 58.0,
+   "hat_amt": 0.12
+  }
+ },
+ {
+  "file": "bed6-drone-news.wav",
+  "family": "bed",
+  "params": {
+   "kind": "drone",
+   "loop_seconds": 12.0,
+   "root": 110.0,
+   "bpm": 80,
+   "bars": 4,
+   "fifth": 1.5
+  }
+ },
+ {
+  "file": "bed6-pad-bright.wav",
+  "family": "bed",
+  "params": {
+   "kind": "pad",
+   "loop_seconds": 9.6,
+   "root": 262.0,
+   "bpm": 100,
+   "bars": 4,
+   "chord_ratios": [
+    1.0,
+    1.2599,
+    1.5
+   ],
+   "shimmer": 0.08
+  }
+ }
+]

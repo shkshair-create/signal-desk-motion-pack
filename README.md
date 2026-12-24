@@ -25,7 +25,44 @@ Start here: [docs/QUICK-START.md](docs/QUICK-START.md)
 - Formats in the repo today: transparent WebM for the elements, typography and templates (batches 1 to 4); MP4 for backgrounds; ProRes `.mov` masters for some elements (22 files in total, including the stamps and the ribbon banner). Anything else can be made with `tools/render.mjs` and the scene files.
 - `templates/*/scene.js`, `elements/element.js`, `elements/element4.js`, `backgrounds/background.js`, `backgrounds/background4.js`, `typography/typo.js`, `typography/typo4.js` are the editable sources. Each template has a `props.json`.
 - `audio/generate.py` and `audio/generate4.py` synthesize the sounds; `audio/params-batch4.json` holds the batch 4 settings; `audio/qa.sh` measures loudness and clipping.
+- Batch 6: `templates/explainer-b6/scene.js` (23 explainer layouts), `typography/typo6.js`, `elements/element6.js`, `audio/generate6.py`.
 - Batch 5: `tools/bokeh_glow.py` draws the bokeh-orb loops with numpy and pipes them to ffmpeg (`python3 -I tools/bokeh_glow.py --out DIR --all --jobs 3`). `templates/broadcast-kit/scene.js` holds the nine broadcast kinds. `audio/generate5.py` makes the batch 5 sounds.
+
+## Counts (batch 6, verified)
+
+Counted from the files on disk by `catalog/build_catalog.py` (1,316 files in the catalog). Every new MP4, WebM and WAV was checked with ffprobe: size, dimensions, length, alpha flag (WebM) and sample format (WAV, 48 kHz mono 16-bit). The explainer set was checked by eye on stills and in the preview.
+
+| Category | Files |
+| --- | --- |
+| Templates | 241 (103 before + 138 new) |
+| Typography | 176 (152 before + 24 new) |
+| Backgrounds | 260 (unchanged) |
+| Elements | 300 (268 before + 32 new) |
+| Audio | 339 WAV (303 before + 36 new) |
+| **Total** | **1316** of 3000 |
+
+Batch 6 added 230 files. The 400 target was not reached. The explainer set is the focus of this batch, and the count was kept to work that was checked file by file.
+
+## Batch 6 (what changed)
+
+- Focus: explainer videos. The new `templates/explainer-b6/scene.js` has 23 layouts, chosen by the `kind` prop: definition, steps, timeline-h, cause-effect, pros-cons, comparison-table, process-flow, map-callout, bar-chart, line-trend, donut-share, pictogram, quote-source, summary, question-hook, number-reveal, ranking-top5, glossary, why-matters, source-bar, intro-title, outro-recap and chapter-divider. Each is 8 s, 9:16, 1080 x 1920.
+- Themes: plain looks in four colourways (signal-teal, breaking-red, finance-green, night-gold), 92 files. Orb looks (the soft glowing orb backdrop from the reference) in two colourways (breaking-red, night-gold), 46 files. Total: 138 MP4 files.
+- Typography: 24 new transparent WebM clips, 3 s, in six motions: highlight-sweep, kinetic-key, number-countup, caption-bar (typography item only, never applied to member videos), underline-draw and word-cascade. Each is in four font styles (condensed, display, mono, poster).
+- Elements: 32 new transparent WebM clips, 2.4 s, eight kinds: connector-dash, pin-drop, donut-arc, bar-up-3, check-circle, cross-circle, quote-mark, number-badge. Each is in four colours (accent, accent2, ok, danger).
+- Audio: 36 new WAV files from `audio/generate6.py` (settings in `audio/params-batch6.json`): 32 one-shots (sfx6-wipe, sfx6-rise, sfx6-thud, sfx6-step, sfx6-reveal, sfx6-pop) and 4 seamless beds (bed6-pad-calm, bed6-pulse-steady, bed6-drone-news, bed6-pad-bright).
+- Previews: `previews/batch6.mp4` (68 s, 9:16, with sound, 7.2 MB) and `previews/batch6-contact.png` (34 sample frames from the preview).
+
+## Batch 6 weak spots
+
+- 16:9 and 1:1 versions of the explainers were not made. The layouts are fixed at 9:16, so these are a weak spot until responsive layouts are added.
+- No new orb backgrounds were added in this batch. The orb look uses the existing bokeh-orb loops from batch 5.
+- Orb explainers are in two colourways only (breaking-red and night-gold), not four.
+- Some count-up numbers and bars are still animating in the first second, so a single frame can show a partial value. Each clip ends on its final value.
+- The 400 target was not reached (230 new files). Quality was put first.
+
+## Batches left (estimate)
+
+About 5 more batches at the batch 5 and 6 pace (roughly 230 to 350 files each) to reach 3000. The explainer 16:9 and 1:1 versions and more orb backgrounds would make the most of the next one.
 
 ## Counts (batch 5, verified)
 
