@@ -1,18 +1,18 @@
 # Catalog
 
-Generated 2026-12-25 from the files in this repo. Total files: **1316**.
+Generated 2026-12-25 from the files in this repo. Total files: **1481**.
 
 | Category | Files |
 |---|---|
-| Motion graphics templates | 241 |
+| Motion graphics templates | 340 |
 | Typography | 176 |
-| Backgrounds (looping) | 260 |
+| Backgrounds (looping) | 326 |
 | Elements (transparent clips) | 300 |
 | Audio (sound effects and beds) | 339 |
 
 Every visual file is listed once. Transparent clips say "alpha: yes" and are WebM (VP9 with alpha).
 
-## Motion graphics templates (241)
+## Motion graphics templates (340)
 
 | File | Size | Length | Details |
 |---|---|---|---|
@@ -63,10 +63,11 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `templates/broadcast-kit/out/stat-glass--signal-teal.mp4` | 1004 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/end-card/out/end-card--night-gold.mp4` | 947 KB | 5.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/end-card/out/end-card.mp4` | 965 KB | 5.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-bar-chart--breaking-red.mp4` | 576 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-bar-chart--finance-green.mp4` | 575 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-bar-chart--night-gold.mp4` | 592 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-bar-chart--signal-teal.mp4` | 617 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-bar-chart--breaking-red.mp4` | 588 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-bar-chart--finance-green.mp4` | 586 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-bar-chart--night-gold.mp4` | 604 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-bar-chart--paper-light.mp4` | 673 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-bar-chart--signal-teal.mp4` | 627 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-cause-effect--breaking-red.mp4` | 498 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-cause-effect--finance-green.mp4` | 505 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-cause-effect--night-gold.mp4` | 514 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
@@ -83,10 +84,11 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `templates/explainer-b6/out/explainer-b6-definition--finance-green.mp4` | 599 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-definition--night-gold.mp4` | 627 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-definition--signal-teal.mp4` | 645 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-donut-share--breaking-red.mp4` | 554 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-donut-share--finance-green.mp4` | 554 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-donut-share--night-gold.mp4` | 577 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-donut-share--signal-teal.mp4` | 604 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-donut-share--breaking-red.mp4` | 564 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-donut-share--finance-green.mp4` | 549 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-donut-share--night-gold.mp4` | 580 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-donut-share--paper-light.mp4` | 646 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-donut-share--signal-teal.mp4` | 602 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-glossary--breaking-red.mp4` | 584 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-glossary--finance-green.mp4` | 573 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-glossary--night-gold.mp4` | 596 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
@@ -104,9 +106,10 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `templates/explainer-b6/out/explainer-b6-map-callout--night-gold.mp4` | 664 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-map-callout--signal-teal.mp4` | 676 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-number-reveal--breaking-red.mp4` | 749 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-number-reveal--finance-green.mp4` | 738 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-number-reveal--night-gold.mp4` | 787 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `templates/explainer-b6/out/explainer-b6-number-reveal--signal-teal.mp4` | 804 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-number-reveal--finance-green.mp4` | 740 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-number-reveal--night-gold.mp4` | 773 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-number-reveal--paper-light.mp4` | 814 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b6/out/explainer-b6-number-reveal--signal-teal.mp4` | 802 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-orb-bar-chart--breaking-red.mp4` | 503 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-orb-bar-chart--night-gold.mp4` | 504 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-orb-cause-effect--breaking-red.mp4` | 571 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
@@ -201,6 +204,102 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `templates/explainer-b6/out/explainer-b6-why-matters--finance-green.mp4` | 594 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-why-matters--night-gold.mp4` | 614 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-b6/out/explainer-b6-why-matters--signal-teal.mp4` | 626 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-bar-chart-orb-sq--breaking-red.mp4` | 350 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-bar-chart-plain-land--night-gold.mp4` | 293 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-bar-chart-plain-sq--paper-light.mp4` | 290 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-cause-effect-orb-land--signal-teal.mp4` | 228 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-cause-effect-orb-sq--breaking-red.mp4` | 361 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-cause-effect-plain-sq--paper-light.mp4` | 258 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-chapter-divider-plain-land--paper-light.mp4` | 320 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-chapter-divider-plain-sq--signal-teal.mp4` | 277 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-comparison-table-orb-land--night-gold.mp4` | 630 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-comparison-table-orb-sq--paper-light.mp4` | 154 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-comparison-table-plain-land--breaking-red.mp4` | 247 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-connector-flow-orb-land--night-gold.mp4` | 723 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-connector-flow-orb-port--night-gold.mp4` | 776 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-connector-flow-orb-sq--paper-light.mp4` | 182 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-connector-flow-plain-land--breaking-red.mp4` | 257 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-connector-flow-plain-port--finance-green.mp4` | 574 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-connector-flow-plain-sq--finance-green.mp4` | 256 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-data-table-orb-land--paper-light.mp4` | 269 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-data-table-orb-port--breaking-red.mp4` | 744 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-data-table-orb-sq--signal-teal.mp4` | 420 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-data-table-plain-land--finance-green.mp4` | 246 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-data-table-plain-port--signal-teal.mp4` | 548 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-data-table-plain-sq--night-gold.mp4` | 239 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-definition-orb-land--night-gold.mp4` | 677 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-definition-orb-sq--paper-light.mp4` | 217 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-definition-plain-land--breaking-red.mp4` | 280 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-definition-plain-sq--finance-green.mp4` | 284 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-donut-share-orb-land--night-gold.mp4` | 654 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-donut-share-orb-sq--paper-light.mp4` | 169 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-donut-share-plain-land--breaking-red.mp4` | 115 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-donut-share-plain-sq--finance-green.mp4` | 260 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-faq-orb-land--signal-teal.mp4` | 801 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-faq-orb-port--paper-light.mp4` | 423 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-faq-orb-sq--breaking-red.mp4` | 446 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-faq-plain-land--night-gold.mp4` | 281 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-faq-plain-port--night-gold.mp4` | 574 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-faq-plain-sq--paper-light.mp4` | 282 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-glossary-plain-land--paper-light.mp4` | 309 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-glossary-plain-sq--signal-teal.mp4` | 278 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-intro-title-plain-land--breaking-red.mp4` | 281 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-intro-title-plain-sq--finance-green.mp4` | 285 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-layers-stack-orb-land--breaking-red.mp4` | 731 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-layers-stack-orb-port--finance-green.mp4` | 799 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-layers-stack-orb-sq--finance-green.mp4` | 423 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-layers-stack-plain-land--paper-light.mp4` | 262 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-layers-stack-plain-port--breaking-red.mp4` | 470 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-layers-stack-plain-sq--signal-teal.mp4` | 231 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-line-trend-orb-sq--signal-teal.mp4` | 337 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-line-trend-plain-land--finance-green.mp4` | 267 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-line-trend-plain-sq--night-gold.mp4` | 264 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-map-callout-orb-land--breaking-red.mp4` | 695 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-map-callout-orb-sq--finance-green.mp4` | 298 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-map-callout-plain-sq--signal-teal.mp4` | 284 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-number-reveal-orb-land--night-gold.mp4` | 743 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-number-reveal-orb-sq--paper-light.mp4` | 255 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-number-reveal-plain-land--breaking-red.mp4` | 337 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-number-reveal-plain-sq--finance-green.mp4` | 344 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-outro-recap-plain-land--signal-teal.mp4` | 302 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-outro-recap-plain-sq--breaking-red.mp4` | 255 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-pictogram-orb-land--finance-green.mp4` | 693 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-pictogram-orb-sq--night-gold.mp4` | 366 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-pictogram-plain-land--signal-teal.mp4` | 297 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-pictogram-plain-sq--breaking-red.mp4` | 243 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-process-flow-orb-land--finance-green.mp4` | 670 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-process-flow-orb-sq--night-gold.mp4` | 64 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-pros-cons-orb-sq--signal-teal.mp4` | 394 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-pros-cons-plain-land--finance-green.mp4` | 242 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-pros-cons-plain-sq--night-gold.mp4` | 246 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-question-hook-orb-land--paper-light.mp4` | 269 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-question-hook-orb-sq--signal-teal.mp4` | 374 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-question-hook-plain-land--finance-green.mp4` | 300 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-question-hook-plain-sq--night-gold.mp4` | 298 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-quote-source-orb-land--breaking-red.mp4` | 661 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-quote-source-orb-sq--finance-green.mp4` | 356 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-quote-source-plain-land--paper-light.mp4` | 324 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-quote-source-plain-sq--signal-teal.mp4` | 281 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-ranking-top5-orb-land--finance-green.mp4` | 225 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-ranking-top5-plain-land--signal-teal.mp4` | 275 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-ranking-top5-plain-sq--breaking-red.mp4` | 226 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-source-bar-plain-land--finance-green.mp4` | 297 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-source-bar-plain-sq--night-gold.mp4` | 295 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-steps-orb-sq--night-gold.mp4` | 397 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-steps-plain-land--signal-teal.mp4` | 242 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-summary-orb-land--signal-teal.mp4` | 740 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-summary-orb-sq--breaking-red.mp4` | 385 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-summary-plain-land--night-gold.mp4` | 326 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-summary-plain-sq--paper-light.mp4` | 326 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-timeline-h-orb-land--breaking-red.mp4` | 646 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-venn-overlap-orb-land--finance-green.mp4` | 761 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-venn-overlap-orb-port--signal-teal.mp4` | 809 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-venn-overlap-orb-sq--night-gold.mp4` | 416 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-venn-overlap-plain-land--signal-teal.mp4` | 304 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-venn-overlap-plain-port--paper-light.mp4` | 665 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-venn-overlap-plain-sq--breaking-red.mp4` | 249 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-why-matters-plain-land--night-gold.mp4` | 310 KB | 8.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `templates/explainer-b7/out/explainer-b7-why-matters-plain-sq--paper-light.mp4` | 300 KB | 8.0 s | 1080x1080, 30.0 fps, alpha: no |
 | `templates/explainer-kit/out/explainer-before-after--breaking-red.mp4` | 469 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-kit/out/explainer-before-after--finance-green.mp4` | 478 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/explainer-kit/out/explainer-before-after--night-gold.mp4` | 497 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
@@ -439,7 +538,7 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `typography/word-stack/poster/type5-word-stack--poster--accent.webm` | 77 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/word-stack/poster/type5-word-stack--poster--text.webm` | 80 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 
-## Backgrounds (looping) (260)
+## Backgrounds (looping) (326)
 
 | File | Size | Length | Details |
 |---|---|---|---|
@@ -461,6 +560,72 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `backgrounds/bokeh-drift/night-gold/bg-bokeh-drift--night-gold.mp4` | 541 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/bokeh-drift/paper-light/bg-bokeh-drift--paper-light.mp4` | 405 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/bokeh-drift/signal-teal/bg-bokeh-drift--signal-teal.mp4` | 469 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--copper-teal-v2-12s.mp4` | 2946 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--copper-teal-v5-12s.mp4` | 1534 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--graphite-cyan-v2-12s.mp4` | 2080 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--graphite-cyan-v5-12s.mp4` | 1438 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--indigo-ice-v2-12s.mp4` | 2486 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--indigo-ice-v5-12s.mp4` | 1453 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--lagoon-lime-v2-12s.mp4` | 2702 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--lagoon-lime-v5-12s.mp4` | 1403 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--mint-coral-v2-12s.mp4` | 3050 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--mint-coral-v5-12s.mp4` | 1496 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--plum-peach-v2-12s.mp4` | 2323 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/landscape/bg-bokeh-orb-b7--plum-peach-v5-12s.mp4` | 1530 KB | 12.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--copper-teal-v1-12s.mp4` | 2742 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--copper-teal-v2-12s.mp4` | 1609 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--copper-teal-v2-8s.mp4` | 1226 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--copper-teal-v3-12s.mp4` | 2299 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--copper-teal-v4-12s.mp4` | 2392 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--copper-teal-v4-8s.mp4` | 1850 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--copper-teal-v5-12s.mp4` | 1647 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--graphite-cyan-v1-12s.mp4` | 2164 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--graphite-cyan-v2-12s.mp4` | 1303 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--graphite-cyan-v2-8s.mp4` | 1000 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--graphite-cyan-v3-12s.mp4` | 2010 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--graphite-cyan-v4-12s.mp4` | 1800 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--graphite-cyan-v4-8s.mp4` | 1386 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--graphite-cyan-v5-12s.mp4` | 1305 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--indigo-ice-v1-12s.mp4` | 2384 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--indigo-ice-v2-12s.mp4` | 1592 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--indigo-ice-v2-8s.mp4` | 1237 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--indigo-ice-v3-12s.mp4` | 2031 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--indigo-ice-v4-12s.mp4` | 2060 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--indigo-ice-v4-8s.mp4` | 1600 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--indigo-ice-v5-12s.mp4` | 1666 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--lagoon-lime-v1-12s.mp4` | 2742 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--lagoon-lime-v2-12s.mp4` | 1559 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--lagoon-lime-v2-8s.mp4` | 1214 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--lagoon-lime-v3-12s.mp4` | 2244 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--lagoon-lime-v4-12s.mp4` | 2430 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--lagoon-lime-v4-8s.mp4` | 1894 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--lagoon-lime-v5-12s.mp4` | 1523 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--mint-coral-v1-12s.mp4` | 2877 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--mint-coral-v2-12s.mp4` | 1812 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--mint-coral-v2-8s.mp4` | 1417 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--mint-coral-v3-12s.mp4` | 2319 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--mint-coral-v4-12s.mp4` | 2257 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--mint-coral-v4-8s.mp4` | 1759 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--mint-coral-v5-12s.mp4` | 1541 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--plum-peach-v1-12s.mp4` | 2183 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--plum-peach-v2-12s.mp4` | 1451 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--plum-peach-v2-8s.mp4` | 1110 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--plum-peach-v3-12s.mp4` | 2108 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--plum-peach-v4-12s.mp4` | 2119 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--plum-peach-v4-8s.mp4` | 1641 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/portrait/bg-bokeh-orb-b7--plum-peach-v5-12s.mp4` | 1454 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--copper-teal-v1-12s.mp4` | 1778 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--copper-teal-v3-12s.mp4` | 1608 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--graphite-cyan-v1-12s.mp4` | 1441 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--graphite-cyan-v3-12s.mp4` | 1524 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--indigo-ice-v1-12s.mp4` | 1519 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--indigo-ice-v3-12s.mp4` | 1502 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--lagoon-lime-v1-12s.mp4` | 1451 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--lagoon-lime-v3-12s.mp4` | 1512 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--mint-coral-v1-12s.mp4` | 1707 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--mint-coral-v3-12s.mp4` | 1471 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--plum-peach-v1-12s.mp4` | 1479 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-orb-b7/square/bg-bokeh-orb-b7--plum-peach-v3-12s.mp4` | 1487 KB | 12.0 s | 1080x1080, 30.0 fps, alpha: no |
 | `backgrounds/bokeh-orb/ember-mint/bg-bokeh-orb--ember-mint-v1.mp4` | 2687 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/bokeh-orb/ember-mint/bg-bokeh-orb--ember-mint-v2.mp4` | 1675 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/bokeh-orb/ember-mint/bg-bokeh-orb--ember-mint-v3.mp4` | 2192 KB | 12.0 s | 1080x1920, 30.0 fps, alpha: no |

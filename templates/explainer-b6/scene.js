@@ -268,7 +268,7 @@ export default {
         return { bar, num, v, s: 0.3 + i * 0.25 };
       });
       el('div', { position: 'absolute', left: '0', top: (BASE + 90) + 'px', font: `400 30px ${F.mono}`, color: C.muted }, body, d.unit || '');
-      upd = (t) => bars.forEach(b => { b.bar.style.transform = `scaleY(${P(t, b.s, 1.3, 'outBack').toFixed(4)})`; b.num.textContent = Math.round(b.v * P(t, b.s + 0.2, 1.2, 'outExpo')).toLocaleString('en-US'); });
+      upd = (t) => bars.forEach(b => { b.bar.style.transform = `scaleY(${P(t, b.s, 1.3, 'outBack').toFixed(4)})`; b.num.textContent = Math.round(b.v * P(t, b.s + 0.7, 1.2, 'outExpo')).toLocaleString('en-US'); });
     } else if (k === 'line-trend') {
       const SW = W2, SH = 560, OY = 260, n = d.values.length;
       const mn = 30, mx = 80;
@@ -309,7 +309,7 @@ export default {
       const v1 = row(50, C.accent, d.label, '0%');
       const v2 = row(190, C.lineSoft, d.rest, '0%');
       upd = (t) => {
-        const pr = P(t, 0.2, 1.8, 'inOutCubic');
+        const pr = P(t, 1.0, 1.8, 'inOutCubic');
         arc.setAttribute('stroke-dashoffset', (CIRC * (1 - pr * d.pct / 100)).toFixed(2));
         num.textContent = Math.round(d.pct * pr) + '%';
         v1.textContent = Math.round(d.pct * pr) + '%'; v2.textContent = Math.round((100 - d.pct) * pr) + '%';
@@ -385,7 +385,7 @@ export default {
       el('div', { position: 'absolute', left: '44px', top: '50px', width: (W2 - 88) + 'px', font: `500 40px/1.3 ${F.mono}`, color: C.muted }, nt, d.note);
       upd = (t) => {
         rings.forEach((r, i) => { const s = 0.2 + i * 0.5; const e = P(t, s, 1.8, 'outCubic'); r.style.opacity = (1 - e) * 0.7; r.style.transform = `scale(${(0.6 + e * 1.6).toFixed(3)})`; });
-        big.textContent = Math.round(n0 * P(t, 0.3, 1.8, 'outExpo')).toLocaleString('en-US');
+        big.textContent = Math.round(n0 * P(t, 1.0, 1.8, 'outExpo')).toLocaleString('en-US');
         nt.style.opacity = P(t, 2.8, 0.6); nt.style.transform = `translateY(${((1 - P(t, 2.8, 0.8, 'outExpo')) * 40).toFixed(1)}px)`;
       };
     } else if (k === 'ranking-top5') {

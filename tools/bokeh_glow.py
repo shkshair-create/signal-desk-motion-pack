@@ -177,6 +177,41 @@ def render(out_path, palette, variant, W, H, duration, seed=None):
     return out_path
 
 
+# Batch 7: six new palettes, 8 s loops as well as 12 s, plus square and landscape sizes.
+B7_PALETTES = {
+    'mint-coral':    [(120, 255, 200), (255, 130, 120), (90, 220, 255), (255, 210, 170)],
+    'indigo-ice':    [(90, 80, 255), (160, 220, 255), (60, 160, 255), (200, 230, 255)],
+    'copper-teal':   [(220, 120, 60), (40, 180, 170), (255, 190, 120), (30, 120, 130)],
+    'plum-peach':    [(160, 50, 140), (255, 160, 130), (255, 110, 170), (255, 215, 180)],
+    'lagoon-lime':   [(20, 200, 180), (190, 255, 90), (40, 120, 200), (150, 255, 220)],
+    'graphite-cyan': [(70, 90, 110), (90, 230, 255), (180, 200, 220), (40, 160, 200)],
+}
+
+
+def b7_jobs(base):
+    jobs = []
+    for pal in B7_PALETTES:
+        for var in (1, 2, 3, 4, 5):
+            jobs.append((os.path.join(base, 'portrait', f'bg-bokeh-orb-b7--{pal}-v{var}-12s.mp4'), pal, var, 1080, 1920, 12.0))
+        for var in (2, 4):
+            jobs.append((os.path.join(base, 'portrait', f'bg-bokeh-orb-b7--{pal}-v{var}-8s.mp4'), pal, var, 1080, 1920, 8.0))
+        for var in (1, 3):
+            jobs.append((os.path.join(base, 'square', f'bg-bokeh-orb-b7--{pal}-v{var}-12s.mp4'), pal, var, 1080, 1080, 12.0))
+        for var in (2, 5):
+            jobs.append((os.path.join(base, 'landscape', f'bg-bokeh-orb-b7--{pal}-v{var}-12s.mp4'), pal, var, 1920, 1080, 12.0))
+    return jobs
+
+
+def _job7(args):
+    global LOOP
+    out, pal, var, W, H, dur = args
+    LOOP = dur  # the motion cycle matches the clip length, so every loop closes
+    PALETTES.update(B7_PALETTES)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    render(out, pal, var, W, H, dur)
+    return out
+
+
 def _job(args):
     out, pal, var, W, H, dur = args
     render(out, pal, var, W, H, dur)
@@ -193,7 +228,15 @@ def main():
     ap.add_argument('--all', action='store_true')
     ap.add_argument('--landscape', action='store_true')
     ap.add_argument('--jobs', type=int, default=3)
+    ap.add_argument('--batch7', action='store_true')
     a = ap.parse_args()
+    if a.batch7:
+        todo = [j for j in b7_jobs(os.path.join(a.out, 'backgrounds', 'bokeh-orb-b7')) if not os.path.exists(j[0])]
+        print('todo', len(todo), flush=True)
+        with ProcessPoolExecutor(max_workers=a.jobs) as ex:
+            for done in ex.map(_job7, todo):
+                print('done', done, flush=True)
+        return 0
     W, H = (int(x) for x in a.size.split('x'))
     if a.all or a.landscape:
         os.makedirs(a.out, exist_ok=True)

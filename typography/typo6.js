@@ -60,7 +60,7 @@ export default {
       const out = el('span', { fontVariantNumeric: 'tabular-nums', color: acc }, box, fmt(0));
       if (suf) el('span', { color: col }, box, suf);
       if (pre) box.insertBefore(el('span', { color: col }, box, pre), out);
-      return (t) => { out.textContent = fmt(target * P(t, 0.2, 2.0, 'outCubic')); box.style.transform = `scale(${(0.96 + 0.04 * P(t, 0.1, 0.6, 'outBack')).toFixed(4)})`; };
+      return (t) => { out.textContent = fmt(target * P(t, 1.0, 1.6, 'outCubic')); box.style.transform = `scale(${(0.96 + 0.04 * P(t, 0.1, 0.6, 'outBack')).toFixed(4)})`; };
     }
     if (eff === 'caption-bar') {
       // A solid bar slides up under the text, then the text pops in on top. Typography item only.

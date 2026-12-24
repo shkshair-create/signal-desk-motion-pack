@@ -28,6 +28,40 @@ Start here: [docs/QUICK-START.md](docs/QUICK-START.md)
 - Batch 6: `templates/explainer-b6/scene.js` (23 explainer layouts), `typography/typo6.js`, `elements/element6.js`, `audio/generate6.py`.
 - Batch 5: `tools/bokeh_glow.py` draws the bokeh-orb loops with numpy and pipes them to ffmpeg (`python3 -I tools/bokeh_glow.py --out DIR --all --jobs 3`). `templates/broadcast-kit/scene.js` holds the nine broadcast kinds. `audio/generate5.py` makes the batch 5 sounds.
 
+## Counts (batch 7, verified)
+
+Counted from the files on disk by `catalog/build_catalog.py` (1,481 files in the catalog). Every new MP4 was checked with ffprobe (dimensions, length of 8 s, and no truncated files). Batch 7 added 165 files. The 400 target was not reached.
+
+| Category | Files |
+| --- | --- |
+| Templates | 340 (241 before + 99 new) |
+| Typography | 176 (unchanged) |
+| Backgrounds | 326 (260 before + 66 new) |
+| Elements | 300 (unchanged) |
+| Audio | 339 WAV (unchanged) |
+| **Total** | **1481** of 3000 |
+
+The 99 new templates are 96 explainer-b7 MP4s and 3 explainer-b6 paper-light count-up files that were not in the repo before. The 15 explainer-b6 count-up fixes replaced existing files and are not counted as new.
+
+## Batch 7 (what changed)
+
+- Orb backgrounds: `backgrounds/bokeh-orb-b7/` has 66 new loops in six palettes (mint-coral, indigo-ice, copper-teal, plum-peach, lagoon-lime, graphite-cyan). 42 are portrait 1080 x 1920 (30 at 12 s, 12 at 8 s), 12 are square 1080 x 1080 and 12 are landscape 1920 x 1080. Drawn by `tools/bokeh_glow.py --batch7`.
+- 16:9 and 1:1 explainers: `templates/explainer-b7/scene.js` adds five new layouts (faq, data-table, connector-flow, venn-overlap, layers-stack) and delegates the 23 batch 6 layouts to `templates/explainer-b6/scene.js`. Any aspect ratio is supported: the 9:16 canvas is centred on a full-frame background at landscape and square sizes.
+- 96 new explainer MP4s in `templates/explainer-b7/out/`: plain and orb looks, in landscape (24 plain, 18 orb), square (24 plain, 20 orb) and portrait (5 plain, 5 orb) sizes, 8 s each, with the five brand colourways spread across them.
+- Count-up fix: bar-chart, donut-share and number-reveal in `templates/explainer-b6/scene.js` now start counting at 1.0 s, so the first second shows the zero value. The 15 explainer-b6 files in `templates/explainer-b6/out/` were re-rendered (5 themes each). The same fix is in `typography/typo6.js` (number-countup) and `templates/broadcast-kit/scene.js` (bar-count, rank-bars and the donut lead figure), but those existing clips were not re-rendered.
+- Preview: `previews/preview-batch7.mp4` (128 s, 9:16 at 720 x 1280, 2.8 MB, no sound) and `previews/contact-sheet-batch7.png` (14 sample frames).
+
+## Batch 7 weak spots
+
+- 26 of the 122 planned explainer-b7 renders are missing. Most are orb looks at landscape or square size, and a few plain ones (steps square, timeline-h, cause-effect, process-flow, map-callout, comparison-table). The renders were too slow when run in parallel, and the time ran out. Missing: steps (plain sq, orb land), timeline-h (plain land, plain sq, orb sq), cause-effect (plain land), pros-cons (orb land), comparison-table (plain sq), process-flow (plain land, plain sq), map-callout (plain land), bar-chart (orb land), line-trend (orb land), ranking-top5 (orb sq), glossary (orb land, orb sq), why-matters (orb land, orb sq), source-bar (orb land, orb sq), intro-title (orb land, orb sq), outro-recap (orb land, orb sq), chapter-divider (orb land, orb sq).
+- Typography and broadcast-kit clips were not re-rendered after the count-up fix, so their existing files still animate in the first second.
+- No typography or sound sets were made in this batch.
+- The 400 target was not reached (165 new files). Quality was checked on stills and by ffprobe, not by eye on every clip.
+
+## Batches left (estimate)
+
+About 4 more batches to reach 3000 at the current pace. The next batch should finish the 26 missing explainer renders first, then re-render the typography and broadcast-kit count-ups, then add typography and sound sets.
+
 ## Counts (batch 6, verified)
 
 Counted from the files on disk by `catalog/build_catalog.py` (1,316 files in the catalog). Every new MP4, WebM and WAV was checked with ffprobe: size, dimensions, length, alpha flag (WebM) and sample format (WAV, 48 kHz mono 16-bit). The explainer set was checked by eye on stills and in the preview.

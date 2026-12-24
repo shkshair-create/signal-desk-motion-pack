@@ -81,7 +81,7 @@ export default {
       upd = (t) => {
         bars.forEach(b => {
           b.bar.style.transform = `scaleY(${P(t, b.s, 1.2, 'outBack').toFixed(4)})`;
-          b.val.textContent = fmt(b.it.v * P(t, b.s, 1.5, 'outExpo'));
+          b.val.textContent = fmt(b.it.v * P(t, b.s + 0.7, 1.5, 'outExpo'));
           b.lab.style.opacity = P(t, b.s + 0.2, 0.5);
         });
         nt(t);
@@ -101,7 +101,7 @@ export default {
         rows.forEach(r => {
           const pr = P(t, r.s, 1.4, 'outExpo');
           r.fill.style.transform = `scaleX(${pr.toFixed(4)})`;
-          r.val.textContent = fmt(r.it.v * P(t, r.s, 1.4, 'outExpo')) + (r.it.s || '');
+          r.val.textContent = fmt(r.it.v * P(t, r.s + 0.7, 1.4, 'outExpo')) + (r.it.s || '');
           r.lab.style.opacity = P(t, r.s, 0.4);
         });
         nt(t);
@@ -138,7 +138,7 @@ export default {
           sgs[i].setAttribute('stroke-dasharray', `${(s.frac * Cc * pr).toFixed(2)} ${Cc.toFixed(2)}`);
         });
         const lead = segs[0];
-        big.textContent = Math.round(lead.frac * 100 * P(t, 0.6, 1.4, 'outExpo')) + '%';
+        big.textContent = Math.round(lead.frac * 100 * P(t, 1.0, 1.4, 'outExpo')) + '%';
         bigLab.textContent = (lead.it.l || '').toUpperCase();
         legend.forEach(l => { l.row.style.opacity = P(t, l.s.s + 0.3, 0.5); l.row.style.transform = `translateX(${((1 - P(t, l.s.s + 0.3, 0.7, 'outExpo')) * 50).toFixed(1)}px)`; l.v.textContent = Math.round(l.pc * P(t, l.s.s + 0.4, 1.1, 'outExpo')) + '%'; });
       };
