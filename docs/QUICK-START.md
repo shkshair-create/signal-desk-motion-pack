@@ -28,7 +28,7 @@ The file list in `catalog/CATALOG.md` shows "alpha: yes" for every transparent c
 
 First, test one file. Drop a transparent .webm on a track above some footage and check that the background is see-through. Editors differ: some show WebM transparency, some show a solid background.
 
-If your editor shows a solid background, use the full-picture .mp4 version of the same clip, or ask for ProRes versions (planned for a later batch). The shared rule for every editor: put overlays on a track above your footage.
+If your editor shows a solid background, use the full-picture .mp4 version of the same clip, or use the ProRes `.mov` version where one exists (currently the four stamps, the ribbon banner and the location pin). The shared rule for every editor: put overlays on a track above your footage.
 
 - **DaVinci Resolve, Premiere Pro, After Effects, CapCut**: import the file, place it on a track above your video, and check the transparency as described above.
 - **Native project files** (.aep for After Effects, .mogrt for Premiere) are NOT included in this pack.

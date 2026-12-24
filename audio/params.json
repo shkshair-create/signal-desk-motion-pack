@@ -363,5 +363,550 @@
     "kind": "bed",
     "sample_rate": 48000,
     "channels": 1
+  },
+  {
+    "file": "files/sfx-whoosh-cinema-long.wav",
+    "generator": "whoosh",
+    "params": {
+      "dur": 2.2,
+      "f0": 200,
+      "f1": 3000,
+      "hp": 80,
+      "shape": 1.8
+    },
+    "seconds": 2.2,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-whoosh-micro.wav",
+    "generator": "whoosh",
+    "params": {
+      "dur": 0.25,
+      "f0": 3000,
+      "f1": 8000,
+      "hp": 900,
+      "shape": 2.6
+    },
+    "seconds": 0.25,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-whoosh-down-deep.wav",
+    "generator": "whoosh",
+    "params": {
+      "dur": 1.4,
+      "f0": 2500,
+      "f1": 90,
+      "hp": 40,
+      "shape": 1.2
+    },
+    "seconds": 1.4,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-whoosh-left.wav",
+    "generator": "whoosh",
+    "params": {
+      "dur": 0.5,
+      "f0": 1200,
+      "f1": 4200,
+      "hp": 400,
+      "shape": 2.2
+    },
+    "seconds": 0.5,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-riser-4s.wav",
+    "generator": "riser",
+    "params": {
+      "dur": 4.0,
+      "f0": 60,
+      "f1": 1200
+    },
+    "seconds": 4.0,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-riser-short-1s.wav",
+    "generator": "riser",
+    "params": {
+      "dur": 1.0,
+      "f0": 400,
+      "f1": 1600
+    },
+    "seconds": 1.0,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-riser-down-1s5.wav",
+    "generator": "riser",
+    "params": {
+      "dur": 1.5,
+      "f0": 1400,
+      "f1": 200
+    },
+    "seconds": 1.5,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-impact-light.wav",
+    "generator": "impact",
+    "params": {
+      "dur": 0.9,
+      "f0": 160,
+      "drop": 1.6,
+      "decay": 0.25
+    },
+    "seconds": 0.9,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-impact-news-hit.wav",
+    "generator": "impact",
+    "params": {
+      "dur": 1.2,
+      "f0": 95,
+      "drop": 2.6,
+      "decay": 0.35
+    },
+    "seconds": 1.2,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-thud-soft.wav",
+    "generator": "thud",
+    "params": {
+      "dur": 0.6,
+      "f0": 120,
+      "decay": 0.14
+    },
+    "seconds": 0.6,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-thud-stamp-heavy.wav",
+    "generator": "thud",
+    "params": {
+      "dur": 0.35,
+      "f0": 220,
+      "decay": 0.06
+    },
+    "seconds": 0.35,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-click-soft.wav",
+    "generator": "click",
+    "params": {
+      "dur": 0.18,
+      "decay": 0.02,
+      "hp": 600
+    },
+    "seconds": 0.18,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-click-mechanical.wav",
+    "generator": "click",
+    "params": {
+      "dur": 0.12,
+      "decay": 0.006,
+      "hp": 1800
+    },
+    "seconds": 0.12,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-tap-lower.wav",
+    "generator": "tap",
+    "params": {
+      "dur": 0.07,
+      "f": 900
+    },
+    "seconds": 0.07,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-tap-tick-fast.wav",
+    "generator": "tap",
+    "params": {
+      "dur": 0.035,
+      "f": 3400
+    },
+    "seconds": 0.035,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-chime-bright.wav",
+    "generator": "chime",
+    "params": {
+      "dur": 2.0,
+      "freqs": [
+        1046,
+        1318,
+        1568
+      ],
+      "decay": 0.6
+    },
+    "seconds": 2.0,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-chime-warm.wav",
+    "generator": "chime",
+    "params": {
+      "dur": 1.4,
+      "freqs": [
+        523,
+        659,
+        784
+      ],
+      "decay": 0.45
+    },
+    "seconds": 1.4,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-chime-two-note.wav",
+    "generator": "chime",
+    "params": {
+      "dur": 0.9,
+      "freqs": [
+        660,
+        990
+      ],
+      "decay": 0.35
+    },
+    "seconds": 0.9,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-blip-triple.wav",
+    "generator": "blip",
+    "params": {
+      "freqs": [
+        1318,
+        1318,
+        1760
+      ],
+      "step": 0.07
+    },
+    "seconds": 0.21,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-blip-rising.wav",
+    "generator": "blip",
+    "params": {
+      "freqs": [
+        784,
+        988,
+        1174,
+        1568
+      ],
+      "step": 0.06
+    },
+    "seconds": 0.24,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-glitch-short.wav",
+    "generator": "glitch",
+    "params": {
+      "dur": 0.3,
+      "rate": 7400,
+      "steps": 4
+    },
+    "seconds": 0.3,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-glitch-long.wav",
+    "generator": "glitch",
+    "params": {
+      "dur": 1.2,
+      "rate": 3600,
+      "steps": 8
+    },
+    "seconds": 1.2,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-ping-soft.wav",
+    "generator": "ping",
+    "params": {
+      "dur": 0.9,
+      "f": 660,
+      "decay": 0.3
+    },
+    "seconds": 0.9,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-ping-high.wav",
+    "generator": "ping",
+    "params": {
+      "dur": 0.7,
+      "f": 1760,
+      "decay": 0.22
+    },
+    "seconds": 0.7,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-bass-hit-short.wav",
+    "generator": "cinematic_bass",
+    "params": {
+      "dur": 1.1,
+      "f0": 140,
+      "f1": 50,
+      "decay": 0.6
+    },
+    "seconds": 1.1,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-bass-drop-long.wav",
+    "generator": "cinematic_bass",
+    "params": {
+      "dur": 3.2,
+      "f0": 160,
+      "f1": 30,
+      "decay": 1.0
+    },
+    "seconds": 3.2,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-logo-sting-short.wav",
+    "generator": "logo_sting",
+    "params": {
+      "dur": 1.4,
+      "freqs": [
+        523,
+        659,
+        784
+      ]
+    },
+    "seconds": 1.4,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-logo-sting-deep.wav",
+    "generator": "logo_sting",
+    "params": {
+      "dur": 3.2,
+      "freqs": [
+        196,
+        294,
+        392,
+        587
+      ]
+    },
+    "seconds": 3.2,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-tap-double.wav",
+    "generator": "tap",
+    "params": {
+      "dur": 0.12,
+      "f": 1500
+    },
+    "seconds": 0.12,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/sfx-pop-soft.wav",
+    "generator": "riser",
+    "params": {
+      "dur": 0.15,
+      "f0": 500,
+      "f1": 1100
+    },
+    "seconds": 0.15,
+    "kind": "sfx",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/bed-news-pulse-90.wav",
+    "generator": "bed_pulse",
+    "params": {
+      "len": 16,
+      "bpm": 90,
+      "kick_f": 60,
+      "pad": [
+        98,
+        147,
+        196
+      ]
+    },
+    "seconds": 16.0,
+    "kind": "bed",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/bed-news-pulse-140.wav",
+    "generator": "bed_pulse",
+    "params": {
+      "len": 16,
+      "bpm": 140,
+      "kick_f": 80,
+      "pad": [
+        123,
+        185,
+        247
+      ]
+    },
+    "seconds": 16.0,
+    "kind": "bed",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/bed-calm-pad-minor-16s.wav",
+    "generator": "bed_pad",
+    "params": {
+      "len": 16,
+      "chords": [
+        [
+          220,
+          262,
+          330
+        ],
+        [
+          175,
+          220,
+          262
+        ],
+        [
+          165,
+          196,
+          247
+        ]
+      ]
+    },
+    "seconds": 16.0,
+    "kind": "bed",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/bed-tense-drone-low-16s.wav",
+    "generator": "bed_drone",
+    "params": {
+      "len": 16,
+      "freqs": [
+        41.2,
+        61.7,
+        82.4
+      ],
+      "pulse_hz": 2
+    },
+    "seconds": 16.0,
+    "kind": "bed",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/bed-bright-arp-fast-16s.wav",
+    "generator": "bed_arp",
+    "params": {
+      "len": 16,
+      "step": 0.125,
+      "notes": [
+        659,
+        784,
+        988,
+        784,
+        740,
+        880,
+        1046,
+        880
+      ]
+    },
+    "seconds": 16.0,
+    "kind": "bed",
+    "sample_rate": 48000,
+    "channels": 1
+  },
+  {
+    "file": "files/bed-bright-arp-slow-16s.wav",
+    "generator": "bed_arp",
+    "params": {
+      "len": 16,
+      "step": 0.5,
+      "notes": [
+        392,
+        494,
+        587,
+        494
+      ]
+    },
+    "seconds": 16.0,
+    "kind": "bed",
+    "sample_rate": 48000,
+    "channels": 1
   }
 ]

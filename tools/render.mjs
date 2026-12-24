@@ -109,7 +109,7 @@ function ffArgs(job, outs) {
 const OUTS = {
   mov: { kind: 'alpha', pix: 'yuva444p10le', codec: ['-c:v', 'prores_ks', '-profile:v', '4444', '-vendor', 'apl0', '-bits_per_mb', '8000'], ext: 'mov' },
   webm: { kind: 'alpha', pix: 'yuva420p', codec: ['-c:v', 'libvpx-vp9', '-b:v', '0', '-crf', '32', '-auto-alt-ref', '0', '-row-mt', '1', '-deadline', 'realtime', '-cpu-used', '6'], ext: 'webm' },
-  mp4: { kind: 'mp4', codec: ['-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart'], ext: 'mp4' },
+  mp4: { kind: 'mp4', codec: ['-c:v', 'libx264', '-preset', 'medium', '-crf', String(process.env.SD_MP4_CRF || '18'), '-pix_fmt', 'yuv420p', '-movflags', '+faststart'], ext: 'mp4' },
 };
 
 async function renderJob(browser, srv, job) {
