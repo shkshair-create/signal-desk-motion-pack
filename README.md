@@ -22,9 +22,44 @@ Start here: [docs/QUICK-START.md](docs/QUICK-START.md)
 
 - `engine/` draws each scene in headless Chromium, one frame at a time, at 30 fps.
 - `tools/render.mjs` captures the frames and encodes them with ffmpeg. Formats: transparent WebM (VP9 with alpha), MP4 (H.264, no alpha), and ProRes 4444 `.mov` (with alpha, editing master, large files). Set `SD_MP4_CRF` to change MP4 quality (default 18; batch 2 backgrounds used 22 to keep the repo small, except the four noise-field files noted below).
-- Formats in the repo today: transparent WebM for the elements, typography and templates (batches 1 to 3); MP4 for backgrounds; ProRes `.mov` for the four stamps, the ribbon banner, the location pin and six batch 2 elements (not for the rest, to keep the repo small). Anything else can be made with `tools/render.mjs` and the scene files.
-- `templates/*/scene.js`, `elements/element.js`, `backgrounds/background.js`, `typography/typo.js` are the editable sources. Each template has a `props.json`.
-- `audio/generate.py` synthesizes the sounds; `audio/qa.sh` measures loudness and clipping.
+- Formats in the repo today: transparent WebM for the elements, typography and templates (batches 1 to 4); MP4 for backgrounds; ProRes `.mov` masters for some elements (22 files in total, including the stamps and the ribbon banner). Anything else can be made with `tools/render.mjs` and the scene files.
+- `templates/*/scene.js`, `elements/element.js`, `elements/element4.js`, `backgrounds/background.js`, `backgrounds/background4.js`, `typography/typo.js`, `typography/typo4.js` are the editable sources. Each template has a `props.json`.
+- `audio/generate.py` and `audio/generate4.py` synthesize the sounds; `audio/params-batch4.json` holds the batch 4 settings; `audio/qa.sh` measures loudness and clipping.
+
+## Counts (batch 4, verified)
+
+Counted from the files on disk by `catalog/build_catalog.py`. Every new file was decoded with ffprobe and checked for size and duration. Audio was checked for clipping and loudness.
+
+| Category | Files |
+| --- | --- |
+| Templates | 83 (33 before + 50 new) |
+| Typography | 104 (40 before + 64 new) |
+| Backgrounds | 180 (100 before + 80 new) |
+| Elements | 172 (60 before + 112 new) |
+| Audio | 193 WAV (99 before + 94 new) |
+| **Total** | **732** of 3000 |
+
+Batch 4 added 400 files. Seven earlier background files were re-rendered brighter, so they were replaced rather than added.
+
+## Batch 4 (what changed)
+
+- Typography: eight new kinetic motions (letter-drop, slide-mask, glitch-type, bounce-in, rotate-in, outline-fill, caption-pop, caption-karaoke), transparent WebM, 3 s. The caption styles are typography items only and are never applied to a member video.
+- Backgrounds: sixteen new looks (aurora-bands, sun-burst, prism-stripes, bokeh-drift, wave-lines, diagonal-bars, halftone-pulse, orbit-dots, soft-blobs, beam-sweep, checker-slide, plasma-glow, confetti-drift, spark-field, pinwheel, mesh-gradient) in the brand colourways, as 6.0 s MP4 loops. They are brighter than batch 3, with a soft accent glow over the gradient.
+- Templates: one new explainer kit with ten editable scene kinds (quote-card, two-stat, timeline-steps, checklist, myth-fact, key-facts-grid, source-stack, question-answer, poll-bars, before-after). Each has editable props in `scene.js`.
+- Elements: sixteen new transparent clips (burst-star, ring-pulse, arrow-curve, wave-divider, tag-slant, badge-round, scribble-circle, bracket-round, sparkle-four, speech-bubble, shield-check, lock-open, star-rating, chevron-stack, progress-ring, signal-bars), with ProRes masters for some.
+- Audio: 94 new WAV files at 48 kHz mono: whooshes, risers, hits, ticks, UI pops, toggles, chimes, error and success sounds, and four music beds (pad, pulse, drone, arpeggio). Peaks sit at -3 dBFS, with no clipped samples. Loudness is in `audio/qa/report.tsv`.
+- Previews: `previews/batch4.mp4` (62 s, 9:16, with sound, under 14 MB) and `previews/batch4-contact.png` (sample frames).
+
+## Batch 4 weak spots
+
+- Many files are colour variants of the same design, so the number of distinct looks grows more slowly than the file count.
+- ProRes `.mov` masters duplicate some WebM designs; they are there for editing, not as new looks.
+- Most new items are 9:16 (1080 x 1920) only. Landscape versions are few.
+- The audio count (94 new) is below the 100 to 140 that was planned.
+- Eight background files were cut short during the first render. They were re-rendered and checked to 6.0 s each.
+- The explainer checklist had its first row overlapping the title. Fixed and re-rendered.
+
+## Counts (batch 3, earlier)
 
 ## Rebuild the catalog
 

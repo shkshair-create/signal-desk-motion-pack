@@ -1,18 +1,18 @@
 # Catalog
 
-Generated 2026-12-24 from the files in this repo. Total files: **332**.
+Generated 2026-12-24 from the files in this repo. Total files: **732**.
 
 | Category | Files |
 |---|---|
-| Motion graphics templates | 33 |
-| Typography | 40 |
-| Backgrounds (looping) | 100 |
-| Elements (transparent clips) | 60 |
-| Audio (sound effects and beds) | 99 |
+| Motion graphics templates | 83 |
+| Typography | 104 |
+| Backgrounds (looping) | 180 |
+| Elements (transparent clips) | 172 |
+| Audio (sound effects and beds) | 193 |
 
 Every visual file is listed once. Transparent clips say "alpha: yes" and are WebM (VP9 with alpha).
 
-## Motion graphics templates (33)
+## Motion graphics templates (83)
 
 | File | Size | Length | Details |
 |---|---|---|---|
@@ -43,6 +43,56 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `templates/bar-chart/out/bar-chart.mp4` | 871 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/end-card/out/end-card--night-gold.mp4` | 947 KB | 5.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/end-card/out/end-card.mp4` | 965 KB | 5.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-before-after--breaking-red.mp4` | 469 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-before-after--finance-green.mp4` | 478 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-before-after--night-gold.mp4` | 497 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-before-after--paper-light.mp4` | 544 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-before-after--signal-teal.mp4` | 508 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-checklist--breaking-red.mp4` | 571 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-checklist--finance-green.mp4` | 567 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-checklist--night-gold.mp4` | 604 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-checklist--paper-light.mp4` | 672 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-checklist--signal-teal.mp4` | 621 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-key-facts-grid--breaking-red.mp4` | 503 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-key-facts-grid--finance-green.mp4` | 507 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-key-facts-grid--night-gold.mp4` | 523 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-key-facts-grid--paper-light.mp4` | 570 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-key-facts-grid--signal-teal.mp4` | 524 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-myth-fact--breaking-red.mp4` | 497 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-myth-fact--finance-green.mp4` | 481 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-myth-fact--night-gold.mp4` | 504 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-myth-fact--paper-light.mp4` | 550 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-myth-fact--signal-teal.mp4` | 517 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-poll-bars--breaking-red.mp4` | 487 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-poll-bars--finance-green.mp4` | 496 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-poll-bars--night-gold.mp4` | 527 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-poll-bars--paper-light.mp4` | 562 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-poll-bars--signal-teal.mp4` | 528 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-question-answer--breaking-red.mp4` | 584 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-question-answer--finance-green.mp4` | 584 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-question-answer--night-gold.mp4` | 618 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-question-answer--paper-light.mp4` | 679 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-question-answer--signal-teal.mp4` | 622 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-quote-card--breaking-red.mp4` | 604 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-quote-card--finance-green.mp4` | 591 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-quote-card--night-gold.mp4` | 609 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-quote-card--paper-light.mp4` | 684 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-quote-card--signal-teal.mp4` | 633 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-source-stack--breaking-red.mp4` | 545 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-source-stack--finance-green.mp4` | 550 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-source-stack--night-gold.mp4` | 569 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-source-stack--paper-light.mp4` | 627 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-source-stack--signal-teal.mp4` | 578 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-timeline-steps--breaking-red.mp4` | 625 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-timeline-steps--finance-green.mp4` | 622 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-timeline-steps--night-gold.mp4` | 647 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-timeline-steps--paper-light.mp4` | 709 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-timeline-steps--signal-teal.mp4` | 684 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-two-stat--breaking-red.mp4` | 506 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-two-stat--finance-green.mp4` | 491 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-two-stat--night-gold.mp4` | 514 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-two-stat--paper-light.mp4` | 578 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `templates/explainer-kit/out/explainer-two-stat--signal-teal.mp4` | 552 KB | 8.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/headline-card/out/headline-card--paper-light.mp4` | 1221 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/headline-card/out/headline-card.mp4` | 1176 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/intro-logo/out/intro-logo.mp4` | 906 KB | 4.0 s | 1080x1920, 30.0 fps, alpha: no |
@@ -50,7 +100,7 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `templates/quote-card/out/quote-card.mp4` | 826 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `templates/timeline/out/timeline.mp4` | 995 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 
-## Typography (40)
+## Typography (104)
 
 | File | Size | Length | Details |
 |---|---|---|---|
@@ -58,6 +108,30 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `typography/blur-in/display/type-blur-in--display.webm` | 247 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/blur-in/mono/type-blur-in--mono.webm` | 229 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/blur-in/poster/type-blur-in--poster.webm` | 222 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/bounce-in/condensed/type-bounce-in--condensed--accent2.webm` | 177 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/bounce-in/condensed/type-bounce-in--condensed.webm` | 177 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/bounce-in/display/type-bounce-in--display--accent2.webm` | 170 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/bounce-in/display/type-bounce-in--display.webm` | 170 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/bounce-in/mono/type-bounce-in--mono--accent2.webm` | 150 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/bounce-in/mono/type-bounce-in--mono.webm` | 150 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/bounce-in/poster/type-bounce-in--poster--accent2.webm` | 152 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/bounce-in/poster/type-bounce-in--poster.webm` | 152 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-karaoke/condensed/type-caption-karaoke--condensed--accent2.webm` | 51 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-karaoke/condensed/type-caption-karaoke--condensed.webm` | 50 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-karaoke/display/type-caption-karaoke--display--accent2.webm` | 52 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-karaoke/display/type-caption-karaoke--display.webm` | 50 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-karaoke/mono/type-caption-karaoke--mono--accent2.webm` | 48 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-karaoke/mono/type-caption-karaoke--mono.webm` | 46 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-karaoke/poster/type-caption-karaoke--poster--accent2.webm` | 50 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-karaoke/poster/type-caption-karaoke--poster.webm` | 48 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-pop/condensed/type-caption-pop--condensed--accent2.webm` | 53 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-pop/condensed/type-caption-pop--condensed.webm` | 55 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-pop/display/type-caption-pop--display--accent2.webm` | 52 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-pop/display/type-caption-pop--display.webm` | 53 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-pop/mono/type-caption-pop--mono--accent2.webm` | 48 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-pop/mono/type-caption-pop--mono.webm` | 49 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-pop/poster/type-caption-pop--poster--accent2.webm` | 53 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/caption-pop/poster/type-caption-pop--poster.webm` | 54 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/char-wave/condensed/type-char-wave--condensed.webm` | 70 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/char-wave/display/type-char-wave--display.webm` | 89 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/char-wave/mono/type-char-wave--mono.webm` | 77 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
@@ -70,14 +144,54 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `typography/flip-up/display/type-flip-up--display.webm` | 187 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/flip-up/mono/type-flip-up--mono.webm` | 172 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/flip-up/poster/type-flip-up--poster.webm` | 223 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/glitch-type/condensed/type-glitch-type--condensed--accent2.webm` | 401 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/glitch-type/condensed/type-glitch-type--condensed.webm` | 401 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/glitch-type/display/type-glitch-type--display--accent2.webm` | 390 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/glitch-type/display/type-glitch-type--display.webm` | 390 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/glitch-type/mono/type-glitch-type--mono--accent2.webm` | 364 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/glitch-type/mono/type-glitch-type--mono.webm` | 364 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/glitch-type/poster/type-glitch-type--poster--accent2.webm` | 324 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/glitch-type/poster/type-glitch-type--poster.webm` | 324 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/letter-drop/condensed/type-letter-drop--condensed--accent2.webm` | 79 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/letter-drop/condensed/type-letter-drop--condensed.webm` | 79 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/letter-drop/display/type-letter-drop--display--accent2.webm` | 70 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/letter-drop/display/type-letter-drop--display.webm` | 70 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/letter-drop/mono/type-letter-drop--mono--accent2.webm` | 54 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/letter-drop/mono/type-letter-drop--mono.webm` | 54 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/letter-drop/poster/type-letter-drop--poster--accent2.webm` | 66 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/letter-drop/poster/type-letter-drop--poster.webm` | 66 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/mask-reveal/condensed/type-mask-reveal--condensed.webm` | 50 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/mask-reveal/display/type-mask-reveal--display.webm` | 49 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/mask-reveal/mono/type-mask-reveal--mono.webm` | 41 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/mask-reveal/poster/type-mask-reveal--poster.webm` | 48 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/outline-fill/condensed/type-outline-fill--condensed--accent2.webm` | 163 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/outline-fill/condensed/type-outline-fill--condensed.webm` | 158 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/outline-fill/display/type-outline-fill--display--accent2.webm` | 162 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/outline-fill/display/type-outline-fill--display.webm` | 157 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/outline-fill/mono/type-outline-fill--mono--accent2.webm` | 146 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/outline-fill/mono/type-outline-fill--mono.webm` | 140 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/outline-fill/poster/type-outline-fill--poster--accent2.webm` | 162 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/outline-fill/poster/type-outline-fill--poster.webm` | 156 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/rotate-in/condensed/type-rotate-in--condensed--accent2.webm` | 459 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/rotate-in/condensed/type-rotate-in--condensed.webm` | 459 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/rotate-in/display/type-rotate-in--display--accent2.webm` | 401 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/rotate-in/display/type-rotate-in--display.webm` | 401 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/rotate-in/mono/type-rotate-in--mono--accent2.webm` | 390 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/rotate-in/mono/type-rotate-in--mono.webm` | 390 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/rotate-in/poster/type-rotate-in--poster--accent2.webm` | 491 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/rotate-in/poster/type-rotate-in--poster.webm` | 491 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/scale-slam/condensed/type-scale-slam--condensed.webm` | 218 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/scale-slam/display/type-scale-slam--display.webm` | 198 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/scale-slam/mono/type-scale-slam--mono.webm` | 187 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/scale-slam/poster/type-scale-slam--poster.webm` | 178 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/slide-mask/condensed/type-slide-mask--condensed--accent2.webm` | 103 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/slide-mask/condensed/type-slide-mask--condensed.webm` | 103 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/slide-mask/display/type-slide-mask--display--accent2.webm` | 101 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/slide-mask/display/type-slide-mask--display.webm` | 101 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/slide-mask/mono/type-slide-mask--mono--accent2.webm` | 76 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/slide-mask/mono/type-slide-mask--mono.webm` | 76 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/slide-mask/poster/type-slide-mask--poster--accent2.webm` | 89 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `typography/slide-mask/poster/type-slide-mask--poster.webm` | 89 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/split-wipe/condensed/type-split-wipe--condensed.webm` | 47 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/split-wipe/display/type-split-wipe--display.webm` | 40 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/split-wipe/mono/type-split-wipe--mono.webm` | 39 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
@@ -95,26 +209,54 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `typography/typewriter/mono/type-typewriter--mono.webm` | 85 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `typography/typewriter/poster/type-typewriter--poster.webm` | 52 KB | 3.0 s | 1080x1920, 30.0 fps, alpha: yes |
 
-## Backgrounds (looping) (100)
+## Backgrounds (looping) (180)
 
 | File | Size | Length | Details |
 |---|---|---|---|
-| `backgrounds/aurora-bands/breaking-red/bg-aurora-bands--breaking-red.mp4` | 693 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `backgrounds/aurora-bands/finance-green/bg-aurora-bands--finance-green.mp4` | 1196 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `backgrounds/aurora-bands/night-gold/bg-aurora-bands--night-gold.mp4` | 701 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `backgrounds/aurora-bands/signal-teal/bg-aurora-bands--signal-teal.mp4` | 1171 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/aurora-bands/breaking-red/bg-aurora-bands--breaking-red.mp4` | 1053 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/aurora-bands/finance-green/bg-aurora-bands--finance-green.mp4` | 1088 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/aurora-bands/landscape/bg-aurora-bands--signal-teal-landscape.mp4` | 1426 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/aurora-bands/night-gold/bg-aurora-bands--night-gold.mp4` | 1015 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/aurora-bands/paper-light/bg-aurora-bands--paper-light.mp4` | 841 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/aurora-bands/signal-teal/bg-aurora-bands--signal-teal.mp4` | 1067 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/beam-sweep/breaking-red/bg-beam-sweep--breaking-red.mp4` | 412 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/beam-sweep/finance-green/bg-beam-sweep--finance-green.mp4` | 422 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/beam-sweep/landscape/bg-beam-sweep--signal-teal-landscape.mp4` | 323 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/beam-sweep/night-gold/bg-beam-sweep--night-gold.mp4` | 418 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/beam-sweep/paper-light/bg-beam-sweep--paper-light.mp4` | 430 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/beam-sweep/signal-teal/bg-beam-sweep--signal-teal.mp4` | 428 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/bokeh-drift/breaking-red/bg-bokeh-drift--breaking-red.mp4` | 681 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `backgrounds/bokeh-drift/finance-green/bg-bokeh-drift--finance-green.mp4` | 604 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-drift/finance-green/bg-bokeh-drift--finance-green.mp4` | 404 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-drift/landscape/bg-bokeh-drift--signal-teal-landscape.mp4` | 420 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
 | `backgrounds/bokeh-drift/night-gold/bg-bokeh-drift--night-gold.mp4` | 541 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/bokeh-drift/paper-light/bg-bokeh-drift--paper-light.mp4` | 405 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/bokeh-drift/signal-teal/bg-bokeh-drift--signal-teal.mp4` | 469 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/checker-slide/breaking-red/bg-checker-slide--breaking-red.mp4` | 813 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/checker-slide/finance-green/bg-checker-slide--finance-green.mp4` | 787 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/checker-slide/landscape/bg-checker-slide--signal-teal-landscape.mp4` | 820 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/checker-slide/night-gold/bg-checker-slide--night-gold.mp4` | 857 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/checker-slide/paper-light/bg-checker-slide--paper-light.mp4` | 266 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/checker-slide/signal-teal/bg-checker-slide--signal-teal.mp4` | 842 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/chevron-flow/breaking-red/bg-chevron-flow--breaking-red.mp4` | 327 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/chevron-flow/finance-green/bg-chevron-flow--finance-green.mp4` | 341 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/chevron-flow/night-gold/bg-chevron-flow--night-gold.mp4` | 351 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/chevron-flow/signal-teal/bg-chevron-flow--signal-teal.mp4` | 323 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/confetti-drift/breaking-red/bg-confetti-drift--breaking-red.mp4` | 251 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/confetti-drift/finance-green/bg-confetti-drift--finance-green.mp4` | 253 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/confetti-drift/landscape/bg-confetti-drift--signal-teal-landscape.mp4` | 267 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/confetti-drift/night-gold/bg-confetti-drift--night-gold.mp4` | 254 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/confetti-drift/paper-light/bg-confetti-drift--paper-light.mp4` | 264 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/confetti-drift/signal-teal/bg-confetti-drift--signal-teal.mp4` | 259 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/data-bars/breaking-red/bg-data-bars--breaking-red.mp4` | 200 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/data-bars/finance-green/bg-data-bars--finance-green.mp4` | 220 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/data-bars/night-gold/bg-data-bars--night-gold.mp4` | 210 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/data-bars/signal-teal/bg-data-bars--signal-teal.mp4` | 195 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/diagonal-bars/breaking-red/bg-diagonal-bars--breaking-red.mp4` | 736 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/diagonal-bars/finance-green/bg-diagonal-bars--finance-green.mp4` | 784 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/diagonal-bars/landscape/bg-diagonal-bars--signal-teal-landscape.mp4` | 790 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/diagonal-bars/night-gold/bg-diagonal-bars--night-gold.mp4` | 778 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/diagonal-bars/paper-light/bg-diagonal-bars--paper-light.mp4` | 757 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/diagonal-bars/signal-teal/bg-diagonal-bars--signal-teal.mp4` | 743 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/diagonal-stripes/breaking-red/bg-diagonal-stripes--breaking-red.mp4` | 64 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/diagonal-stripes/finance-green/bg-diagonal-stripes--finance-green.mp4` | 91 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/diagonal-stripes/night-gold/bg-diagonal-stripes--night-gold.mp4` | 74 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
@@ -135,6 +277,12 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `backgrounds/grid-scan/finance-green/bg-grid-scan--finance-green.mp4` | 168 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/grid-scan/night-gold/bg-grid-scan--night-gold.mp4` | 139 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/grid-scan/signal-teal/bg-grid-scan--signal-teal.mp4` | 166 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/halftone-pulse/breaking-red/bg-halftone-pulse--breaking-red.mp4` | 902 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/halftone-pulse/finance-green/bg-halftone-pulse--finance-green.mp4` | 992 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/halftone-pulse/landscape/bg-halftone-pulse--signal-teal-landscape.mp4` | 1005 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/halftone-pulse/night-gold/bg-halftone-pulse--night-gold.mp4` | 1037 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/halftone-pulse/paper-light/bg-halftone-pulse--paper-light.mp4` | 955 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/halftone-pulse/signal-teal/bg-halftone-pulse--signal-teal.mp4` | 1007 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/hex-grid/breaking-red/bg-hex-grid--breaking-red.mp4` | 1312 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/hex-grid/finance-green/bg-hex-grid--finance-green.mp4` | 1437 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/hex-grid/night-gold/bg-hex-grid--night-gold.mp4` | 1473 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
@@ -143,18 +291,44 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `backgrounds/light-sweep/finance-green/bg-light-sweep--finance-green.mp4` | 93 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/light-sweep/night-gold/bg-light-sweep--night-gold.mp4` | 55 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/light-sweep/signal-teal/bg-light-sweep--signal-teal.mp4` | 96 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/mesh-gradient/breaking-red/bg-mesh-gradient--breaking-red.mp4` | 705 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/mesh-gradient/finance-green/bg-mesh-gradient--finance-green.mp4` | 682 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/mesh-gradient/landscape/bg-mesh-gradient--signal-teal-landscape.mp4` | 724 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/mesh-gradient/night-gold/bg-mesh-gradient--night-gold.mp4` | 675 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/mesh-gradient/paper-light/bg-mesh-gradient--paper-light.mp4` | 680 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/mesh-gradient/signal-teal/bg-mesh-gradient--signal-teal.mp4` | 704 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/noise-field/breaking-red/bg-noise-field--breaking-red.mp4` | 6503 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/noise-field/finance-green/bg-noise-field--finance-green.mp4` | 130 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/noise-field/night-gold/bg-noise-field--night-gold.mp4` | 6499 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/noise-field/signal-teal/bg-noise-field--signal-teal.mp4` | 86 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/orbit-dots/breaking-red/bg-orbit-dots--breaking-red.mp4` | 508 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/orbit-dots/finance-green/bg-orbit-dots--finance-green.mp4` | 660 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/orbit-dots/landscape/bg-orbit-dots--signal-teal-landscape.mp4` | 746 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
 | `backgrounds/orbit-dots/night-gold/bg-orbit-dots--night-gold.mp4` | 513 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/orbit-dots/paper-light/bg-orbit-dots--paper-light.mp4` | 104 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/orbit-dots/signal-teal/bg-orbit-dots--signal-teal.mp4` | 691 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/particles-rise/breaking-red/bg-particles-rise--breaking-red.mp4` | 453 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/particles-rise/finance-green/bg-particles-rise--finance-green.mp4` | 285 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/particles-rise/night-gold/bg-particles-rise--night-gold.mp4` | 470 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/particles-rise/signal-teal/bg-particles-rise--signal-teal.mp4` | 278 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/pinwheel/breaking-red/bg-pinwheel--breaking-red.mp4` | 377 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/pinwheel/finance-green/bg-pinwheel--finance-green.mp4` | 396 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/pinwheel/landscape/bg-pinwheel--signal-teal-landscape.mp4` | 359 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/pinwheel/night-gold/bg-pinwheel--night-gold.mp4` | 405 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/pinwheel/paper-light/bg-pinwheel--paper-light.mp4` | 384 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/pinwheel/signal-teal/bg-pinwheel--signal-teal.mp4` | 379 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/plasma-glow/breaking-red/bg-plasma-glow--breaking-red.mp4` | 1048 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/plasma-glow/finance-green/bg-plasma-glow--finance-green.mp4` | 953 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/plasma-glow/landscape/bg-plasma-glow--signal-teal-landscape.mp4` | 994 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/plasma-glow/night-gold/bg-plasma-glow--night-gold.mp4` | 947 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/plasma-glow/paper-light/bg-plasma-glow--paper-light.mp4` | 854 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/plasma-glow/signal-teal/bg-plasma-glow--signal-teal.mp4` | 973 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/prism-stripes/breaking-red/bg-prism-stripes--breaking-red.mp4` | 765 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/prism-stripes/finance-green/bg-prism-stripes--finance-green.mp4` | 974 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/prism-stripes/landscape/bg-prism-stripes--signal-teal-landscape.mp4` | 733 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/prism-stripes/night-gold/bg-prism-stripes--night-gold.mp4` | 752 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/prism-stripes/paper-light/bg-prism-stripes--paper-light.mp4` | 804 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/prism-stripes/signal-teal/bg-prism-stripes--signal-teal.mp4` | 768 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/radar-sweep/breaking-red/bg-radar-sweep--breaking-red.mp4` | 570 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/radar-sweep/finance-green/bg-radar-sweep--finance-green.mp4` | 330 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/radar-sweep/night-gold/bg-radar-sweep--night-gold.mp4` | 601 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
@@ -179,6 +353,18 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `backgrounds/scatter-squares/finance-green/bg-scatter-squares--finance-green.mp4` | 1144 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/scatter-squares/night-gold/bg-scatter-squares--night-gold.mp4` | 1145 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/scatter-squares/signal-teal/bg-scatter-squares--signal-teal.mp4` | 1088 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/soft-blobs/breaking-red/bg-soft-blobs--breaking-red.mp4` | 925 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/soft-blobs/finance-green/bg-soft-blobs--finance-green.mp4` | 878 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/soft-blobs/landscape/bg-soft-blobs--signal-teal-landscape.mp4` | 963 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/soft-blobs/night-gold/bg-soft-blobs--night-gold.mp4` | 852 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/soft-blobs/paper-light/bg-soft-blobs--paper-light.mp4` | 848 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/soft-blobs/signal-teal/bg-soft-blobs--signal-teal.mp4` | 899 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/spark-field/breaking-red/bg-spark-field--breaking-red.mp4` | 162 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/spark-field/finance-green/bg-spark-field--finance-green.mp4` | 166 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/spark-field/landscape/bg-spark-field--signal-teal-landscape.mp4` | 173 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/spark-field/night-gold/bg-spark-field--night-gold.mp4` | 169 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/spark-field/paper-light/bg-spark-field--paper-light.mp4` | 172 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/spark-field/signal-teal/bg-spark-field--signal-teal.mp4` | 171 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/spotlight-beam/breaking-red/bg-spotlight-beam--breaking-red.mp4` | 397 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/spotlight-beam/finance-green/bg-spotlight-beam--finance-green.mp4` | 441 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/spotlight-beam/night-gold/bg-spotlight-beam--night-gold.mp4` | 442 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
@@ -187,6 +373,12 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `backgrounds/square-grid-pulse/finance-green/bg-square-grid-pulse--finance-green.mp4` | 822 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/square-grid-pulse/night-gold/bg-square-grid-pulse--night-gold.mp4` | 859 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/square-grid-pulse/signal-teal/bg-square-grid-pulse--signal-teal.mp4` | 807 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/sun-burst/breaking-red/bg-sun-burst--breaking-red.mp4` | 913 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/sun-burst/finance-green/bg-sun-burst--finance-green.mp4` | 981 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/sun-burst/landscape/bg-sun-burst--signal-teal-landscape.mp4` | 1028 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/sun-burst/night-gold/bg-sun-burst--night-gold.mp4` | 1006 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/sun-burst/paper-light/bg-sun-burst--paper-light.mp4` | 975 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/sun-burst/signal-teal/bg-sun-burst--signal-teal.mp4` | 979 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/ticker-bands/breaking-red/bg-ticker-bands--breaking-red.mp4` | 112 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/ticker-bands/finance-green/bg-ticker-bands--finance-green.mp4` | 116 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/ticker-bands/night-gold/bg-ticker-bands--night-gold.mp4` | 106 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
@@ -197,25 +389,57 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `backgrounds/topo-lines/signal-teal/bg-topo-lines--signal-teal.mp4` | 1807 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/wave-lines/breaking-red/bg-wave-lines--breaking-red.mp4` | 231 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 | `backgrounds/wave-lines/finance-green/bg-wave-lines--finance-green.mp4` | 349 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `backgrounds/wave-lines/night-gold/bg-wave-lines--night-gold.mp4` | 245 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
-| `backgrounds/wave-lines/signal-teal/bg-wave-lines--signal-teal.mp4` | 331 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/wave-lines/landscape/bg-wave-lines--signal-teal-landscape.mp4` | 2036 KB | 6.0 s | 1920x1080, 30.0 fps, alpha: no |
+| `backgrounds/wave-lines/night-gold/bg-wave-lines--night-gold.mp4` | 1615 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/wave-lines/paper-light/bg-wave-lines--paper-light.mp4` | 1521 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
+| `backgrounds/wave-lines/signal-teal/bg-wave-lines--signal-teal.mp4` | 1496 KB | 6.0 s | 1080x1920, 30.0 fps, alpha: no |
 
-## Elements (transparent clips) (60)
+## Elements (transparent clips) (172)
 
 | File | Size | Length | Details |
 |---|---|---|---|
+| `elements/arrow-curve/element-arrow-curve--accent.webm` | 51 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/arrow-curve/element-arrow-curve--accent2.webm` | 50 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/arrow-curve/element-arrow-curve--danger.webm` | 46 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/arrow-curve/element-arrow-curve--ok.webm` | 50 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/arrow-curve/element-arrow-curve--text.webm` | 49 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/arrow-curve/element-arrow-curve--warn.webm` | 51 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/arrow-down/element-arrow-down.webm` | 26 KB | 1.6 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/arrow-right/element-arrow-right.webm` | 29 KB | 1.6 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/arrow-up-right/element-arrow-up-right.webm` | 55 KB | 1.6 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/badge-round/element-badge-round--accent.webm` | 268 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/badge-round/element-badge-round--accent2.webm` | 246 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/badge-round/element-badge-round--danger.webm` | 235 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/badge-round/element-badge-round--ok.webm` | 261 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/badge-round/element-badge-round--text.webm` | 314 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/badge-round/element-badge-round--warn.webm` | 295 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/bar-meter/element-bar-meter.webm` | 25 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/bolt-icon/element-bolt-icon.webm` | 46 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/bracket-round/element-bracket-round--accent.webm` | 25 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/bracket-round/element-bracket-round--accent2.webm` | 24 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/bracket-round/element-bracket-round--danger.webm` | 24 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/bracket-round/element-bracket-round--ok.webm` | 25 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/bracket-round/element-bracket-round--text.webm` | 25 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/bracket-round/element-bracket-round--warn.webm` | 25 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/broadcast-waves/element-broadcast-waves.webm` | 39 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/burst-star/element-burst-star--accent.webm` | 295 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/burst-star/element-burst-star--accent2.webm` | 286 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/burst-star/element-burst-star--danger.webm` | 273 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/burst-star/element-burst-star--ok.webm` | 289 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/burst-star/element-burst-star--text.webm` | 303 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/burst-star/element-burst-star--warn.webm` | 308 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/calendar-tick/element-calendar-tick.webm` | 16 KB | 1.8 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/chart-up-arrow/element-chart-up-arrow.webm` | 34 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/check-burst/element-check-burst.webm` | 36 KB | 1.6 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/check-circle/element-check-circle.webm` | 28 KB | 1.6 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/checklist-tick/element-checklist-tick.webm` | 25 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/chevron-double/element-chevron-double.webm` | 40 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/chevron-stack/element-chevron-stack--accent.webm` | 149 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/chevron-stack/element-chevron-stack--accent2.webm` | 138 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/chevron-stack/element-chevron-stack--danger.webm` | 128 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/chevron-stack/element-chevron-stack--ok.webm` | 144 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/chevron-stack/element-chevron-stack--text.webm` | 153 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/chevron-stack/element-chevron-stack--warn.webm` | 156 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/circle-highlight/element-circle-highlight.webm` | 53 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/click-ripple/element-click-ripple.webm` | 68 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/clock-spin/element-clock-spin.webm` | 51 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
@@ -231,18 +455,66 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `elements/highlight-bar/element-highlight-bar.webm` | 41 KB | 1.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/live-dot/element-live-dot.webm` | 101 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/location-pin/element-location-pin.webm` | 82 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/lock-open/element-lock-open--accent.webm` | 48 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/lock-open/element-lock-open--accent2.webm` | 47 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/lock-open/element-lock-open--danger.webm` | 45 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/lock-open/element-lock-open--ok.webm` | 47 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/lock-open/element-lock-open--text.webm` | 46 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/lock-open/element-lock-open--warn.webm` | 49 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/megaphone/element-megaphone.webm` | 70 KB | 1.8 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/mic-pulse/element-mic-pulse.webm` | 313 KB | 1.5 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/number-badge/element-number-badge.webm` | 33 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/pill-label/element-pill-label.webm` | 55 KB | 1.6 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/play-triangle/element-play-triangle.webm` | 29 KB | 1.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/pointer-curve/element-pointer-curve.webm` | 29 KB | 1.8 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/progress-ring/element-progress-ring--accent.webm` | 63 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/progress-ring/element-progress-ring--accent2.webm` | 64 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/progress-ring/element-progress-ring--danger.webm` | 60 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/progress-ring/element-progress-ring--ok.webm` | 63 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/progress-ring/element-progress-ring--text.webm` | 59 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/progress-ring/element-progress-ring--warn.webm` | 65 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/progress-ring/element-progress-ring.webm` | 49 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/quote-mark/element-quote-mark.webm` | 20 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/ribbon-banner/element-ribbon-banner.webm` | 58 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/ring-pulse/element-ring-pulse--accent.webm` | 543 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/ring-pulse/element-ring-pulse--accent2.webm` | 541 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/ring-pulse/element-ring-pulse--danger.webm` | 471 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/ring-pulse/element-ring-pulse--ok.webm` | 534 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/ring-pulse/element-ring-pulse--text.webm` | 481 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/ring-pulse/element-ring-pulse--warn.webm` | 588 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/scribble-circle/element-scribble-circle--accent.webm` | 51 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/scribble-circle/element-scribble-circle--accent2.webm` | 50 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/scribble-circle/element-scribble-circle--danger.webm` | 48 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/scribble-circle/element-scribble-circle--ok.webm` | 50 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/scribble-circle/element-scribble-circle--text.webm` | 50 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/scribble-circle/element-scribble-circle--warn.webm` | 52 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/shield-check/element-shield-check--accent.webm` | 49 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/shield-check/element-shield-check--accent2.webm` | 50 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/shield-check/element-shield-check--danger.webm` | 47 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/shield-check/element-shield-check--ok.webm` | 49 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/shield-check/element-shield-check--text.webm` | 49 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/shield-check/element-shield-check--warn.webm` | 52 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/shield-check/element-shield-check.webm` | 27 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/signal-bars/element-signal-bars--accent.webm` | 41 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/signal-bars/element-signal-bars--accent2.webm` | 40 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/signal-bars/element-signal-bars--danger.webm` | 39 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/signal-bars/element-signal-bars--ok.webm` | 41 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/signal-bars/element-signal-bars--text.webm` | 41 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/signal-bars/element-signal-bars--warn.webm` | 42 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/signal-bars/element-signal-bars.webm` | 18 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/sparkle-four/element-sparkle-four--accent.webm` | 172 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/sparkle-four/element-sparkle-four--accent2.webm` | 166 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/sparkle-four/element-sparkle-four--danger.webm` | 156 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/sparkle-four/element-sparkle-four--ok.webm` | 169 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/sparkle-four/element-sparkle-four--text.webm` | 176 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/sparkle-four/element-sparkle-four--warn.webm` | 179 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/sparkle/element-sparkle.webm` | 64 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/speech-bubble/element-speech-bubble--accent.webm` | 42 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/speech-bubble/element-speech-bubble--accent2.webm` | 41 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/speech-bubble/element-speech-bubble--danger.webm` | 40 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/speech-bubble/element-speech-bubble--ok.webm` | 41 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/speech-bubble/element-speech-bubble--text.webm` | 40 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/speech-bubble/element-speech-bubble--warn.webm` | 43 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/speech-bubble/element-speech-bubble.webm` | 43 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/spinner-arc/element-spinner-arc.webm` | 61 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/stamp-breaking/element-stamp-breaking.webm` | 132 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
@@ -253,19 +525,53 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `elements/stamp-update/element-stamp-update.webm` | 111 KB | 2.6 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/stamp-verified/element-stamp-verified.webm` | 152 KB | 2.6 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/star-badge/element-star-badge.webm` | 60 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/star-rating/element-star-rating--accent.webm` | 74 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/star-rating/element-star-rating--accent2.webm` | 72 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/star-rating/element-star-rating--danger.webm` | 68 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/star-rating/element-star-rating--ok.webm` | 73 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/star-rating/element-star-rating--text.webm` | 75 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/star-rating/element-star-rating--warn.webm` | 76 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/strike-line/element-strike-line.webm` | 24 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/subscribe-bell/element-subscribe-bell.webm` | 94 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/tag-slant/element-tag-slant--accent.webm` | 41 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/tag-slant/element-tag-slant--accent2.webm` | 40 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/tag-slant/element-tag-slant--danger.webm` | 37 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/tag-slant/element-tag-slant--ok.webm` | 40 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/tag-slant/element-tag-slant--text.webm` | 39 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/tag-slant/element-tag-slant--warn.webm` | 43 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/target-lock/element-target-lock.webm` | 78 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/underline-straight/element-underline-straight.webm` | 12 KB | 1.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/underline-wave/element-underline-wave.webm` | 24 KB | 1.6 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/wave-divider/element-wave-divider--accent.webm` | 57 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/wave-divider/element-wave-divider--accent2.webm` | 57 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/wave-divider/element-wave-divider--danger.webm` | 53 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/wave-divider/element-wave-divider--ok.webm` | 56 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/wave-divider/element-wave-divider--text.webm` | 56 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/wave-divider/element-wave-divider--warn.webm` | 59 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/arrow-curve/element-arrow-curve--accent.mov` | 7316 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/badge-round/element-badge-round--accent.mov` | 15943 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/bracket-round/element-bracket-round--accent.mov` | 5903 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/burst-star/element-burst-star--accent.mov` | 15283 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/chevron-stack/element-chevron-stack--accent.mov` | 11729 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/location-pin/element-location-pin.mov` | 5610 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/lock-open/element-lock-open--accent.mov` | 6938 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/progress-ring/element-progress-ring--accent.mov` | 13796 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/ribbon-banner/element-ribbon-banner.mov` | 7553 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/ring-pulse/element-ring-pulse--accent.mov` | 16778 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/scribble-circle/element-scribble-circle--accent.mov` | 10866 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/shield-check/element-shield-check--accent.mov` | 12554 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/signal-bars/element-signal-bars--accent.mov` | 4573 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/sparkle-four/element-sparkle-four--accent.mov` | 10684 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/speech-bubble/element-speech-bubble--accent.mov` | 5734 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/stamp-breaking/element-stamp-breaking.mov` | 8774 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/stamp-developing/element-stamp-developing.mov` | 8961 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/stamp-exclusive/element-stamp-exclusive.mov` | 9020 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
 | `elements/stamp-live/element-stamp-live.mov` | 5222 KB | 2.0 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/star-rating/element-star-rating--accent.mov` | 7563 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/tag-slant/element-tag-slant--accent.mov` | 6300 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
+| `elements/wave-divider/element-wave-divider--accent.mov` | 9799 KB | 2.4 s | 1080x1920, 30.0 fps, alpha: yes |
 
-## Audio (sound effects and beds) (99)
+## Audio (sound effects and beds) (193)
 
 | File | Size | Length | Details |
 |---|---|---|---|
@@ -285,6 +591,18 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `audio/files/bed-tense-drone-16s.wav` | 1500 KB | 16.0 s | 48000 Hz mono, -24.0 LUFS, peak -12.2 dBTP, clipped 0 |
 | `audio/files/bed-tense-drone-low-16s.wav` | 1500 KB | 16.0 s | 48000 Hz mono, -25.1 LUFS, peak -12.5 dBTP, clipped 0 |
 | `audio/files/bed-tense-drone-mid-16s.wav` | 1500 KB | 16.0 s | 48000 Hz mono, -23.5 LUFS, peak -12.3 dBTP, clipped 0 |
+| `audio/files/bed4-arp-09.wav` | 818 KB | 8.73 s | 48000 Hz mono, -22.8 LUFS, peak -13.6 dBTP, clipped 0 |
+| `audio/files/bed4-arp-10.wav` | 937 KB | 10.0 s | 48000 Hz mono, -22.9 LUFS, peak -13.6 dBTP, clipped 0 |
+| `audio/files/bed4-arp-11.wav` | 375 KB | 4.0 s | 48000 Hz mono, -22.7 LUFS, peak -13.6 dBTP, clipped 0 |
+| `audio/files/bed4-drone-07.wav` | 1125 KB | 12.0 s | 48000 Hz mono, -25.6 LUFS, peak -14.9 dBTP, clipped 0 |
+| `audio/files/bed4-drone-08.wav` | 1000 KB | 10.67 s | 48000 Hz mono, -24.1 LUFS, peak -14.9 dBTP, clipped 0 |
+| `audio/files/bed4-pad-01.wav` | 937 KB | 10.0 s | 48000 Hz mono, -23.3 LUFS, peak -11.6 dBTP, clipped 0 |
+| `audio/files/bed4-pad-02.wav` | 865 KB | 9.23 s | 48000 Hz mono, -23.0 LUFS, peak -11.0 dBTP, clipped 0 |
+| `audio/files/bed4-pad-03.wav` | 2045 KB | 21.82 s | 48000 Hz mono, -23.2 LUFS, peak -12.9 dBTP, clipped 0 |
+| `audio/files/bed4-pad-12.wav` | 2142 KB | 22.86 s | 48000 Hz mono, -22.8 LUFS, peak -11.5 dBTP, clipped 0 |
+| `audio/files/bed4-pulse-04.wav` | 750 KB | 8.0 s | 48000 Hz mono, -23.7 LUFS, peak -8.6 dBTP, clipped 0 |
+| `audio/files/bed4-pulse-05.wav` | 900 KB | 9.6 s | 48000 Hz mono, -23.3 LUFS, peak -7.9 dBTP, clipped 0 |
+| `audio/files/bed4-pulse-06.wav` | 703 KB | 7.5 s | 48000 Hz mono, -23.4 LUFS, peak -8.9 dBTP, clipped 0 |
 | `audio/files/sfx-alert-blip.wav` | 16 KB | 0.18 s | 48000 Hz mono, too short for loudness reading, peak -2.9 dBTP |
 | `audio/files/sfx-bass-drop-long.wav` | 300 KB | 3.2 s | 48000 Hz mono, -17.7 LUFS, peak -3.0 dBTP, clipped 0 |
 | `audio/files/sfx-bass-hit-cinematic.wav` | 206 KB | 2.2 s | 48000 Hz mono, -18.0 LUFS, peak -2.9 dBTP, clipped 0 |
@@ -368,3 +686,85 @@ Every visual file is listed once. Transparent clips say "alpha: yes" and are Web
 | `audio/files/sfx-whoosh-right.wav` | 46 KB | 0.5 s | 48000 Hz mono, -15.5 LUFS, peak -2.7 dBTP, clipped 0 |
 | `audio/files/sfx-whoosh-soft.wav` | 112 KB | 1.2 s | 48000 Hz mono, -15.3 LUFS, peak -2.9 dBTP, clipped 0 |
 | `audio/files/sfx-whoosh-up-long.wav` | 187 KB | 2.0 s | 48000 Hz mono, -15.6 LUFS, peak -2.8 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-01.wav` | 187 KB | 2.0 s | 48000 Hz mono, -17.4 LUFS, peak -2.9 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-02.wav` | 262 KB | 2.8 s | 48000 Hz mono, -15.4 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-03.wav` | 131 KB | 1.4 s | 48000 Hz mono, -17.0 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-04.wav` | 337 KB | 3.6 s | 48000 Hz mono, -15.1 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-05.wav` | 225 KB | 2.4 s | 48000 Hz mono, -17.1 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-06.wav` | 168 KB | 1.8 s | 48000 Hz mono, -16.9 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-07.wav` | 206 KB | 2.2 s | 48000 Hz mono, -14.6 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-08.wav` | 300 KB | 3.2 s | 48000 Hz mono, -16.2 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-09.wav` | 112 KB | 1.2 s | 48000 Hz mono, -16.5 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-10.wav` | 243 KB | 2.6 s | 48000 Hz mono, -17.5 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-11.wav` | 157 KB | 1.68 s | 48000 Hz mono, -15.6 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-chime-12.wav` | 281 KB | 3.0 s | 48000 Hz mono, -17.9 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-hit-01.wav` | 51 KB | 0.55 s | 48000 Hz mono, -17.0 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-hit-02.wav` | 42 KB | 0.45 s | 48000 Hz mono, -16.7 LUFS, peak -2.9 dBTP, clipped 0 |
+| `audio/files/sfx4-hit-03.wav` | 75 KB | 0.8 s | 48000 Hz mono, -18.0 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-hit-04.wav` | 32 KB | 0.35 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-hit-05.wav` | 56 KB | 0.6 s | 48000 Hz mono, -17.9 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-hit-06.wav` | 28 KB | 0.3 s | 48000 Hz mono, too short for loudness reading, peak -2.9 dBTP |
+| `audio/files/sfx4-hit-07.wav` | 93 KB | 1.0 s | 48000 Hz mono, -19.2 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-hit-08.wav` | 46 KB | 0.5 s | 48000 Hz mono, -18.4 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-hit-09.wav` | 65 KB | 0.7 s | 48000 Hz mono, -18.6 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-hit-10.wav` | 23 KB | 0.25 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-riser-01.wav` | 187 KB | 2.0 s | 48000 Hz mono, -15.7 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-riser-02.wav` | 234 KB | 2.5 s | 48000 Hz mono, -15.2 LUFS, peak -2.4 dBTP, clipped 0 |
+| `audio/files/sfx4-riser-03.wav` | 281 KB | 3.0 s | 48000 Hz mono, -15.1 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-riser-04.wav` | 140 KB | 1.5 s | 48000 Hz mono, -15.1 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-riser-05.wav` | 206 KB | 2.2 s | 48000 Hz mono, -17.4 LUFS, peak -2.9 dBTP, clipped 0 |
+| `audio/files/sfx4-riser-06.wav` | 281 KB | 3.0 s | 48000 Hz mono, -14.0 LUFS, peak -2.8 dBTP, clipped 0 |
+| `audio/files/sfx4-riser-07.wav` | 168 KB | 1.8 s | 48000 Hz mono, -14.3 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-riser-08.wav` | 253 KB | 2.7 s | 48000 Hz mono, -16.7 LUFS, peak -2.8 dBTP, clipped 0 |
+| `audio/files/sfx4-riser-09.wav` | 112 KB | 1.2 s | 48000 Hz mono, -15.4 LUFS, peak -2.9 dBTP, clipped 0 |
+| `audio/files/sfx4-riser-10.wav` | 328 KB | 3.5 s | 48000 Hz mono, -15.9 LUFS, peak -2.9 dBTP, clipped 0 |
+| `audio/files/sfx4-tick-01.wav` | 2 KB | 0.03 s | 48000 Hz mono, too short for loudness reading, peak -2.9 dBTP |
+| `audio/files/sfx4-tick-02.wav` | 2 KB | 0.03 s | 48000 Hz mono, too short for loudness reading, peak -2.9 dBTP |
+| `audio/files/sfx4-tick-03.wav` | 4 KB | 0.05 s | 48000 Hz mono, too short for loudness reading, peak -2.8 dBTP |
+| `audio/files/sfx4-tick-04.wav` | 1 KB | 0.02 s | 48000 Hz mono, too short for loudness reading, peak -2.8 dBTP |
+| `audio/files/sfx4-tick-05.wav` | 3 KB | 0.04 s | 48000 Hz mono, too short for loudness reading, peak -2.7 dBTP |
+| `audio/files/sfx4-tick-06.wav` | 2 KB | 0.03 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-tick-07.wav` | 5 KB | 0.06 s | 48000 Hz mono, too short for loudness reading, peak -2.9 dBTP |
+| `audio/files/sfx4-tick-08.wav` | 2 KB | 0.03 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-tick-09.wav` | 1 KB | 0.02 s | 48000 Hz mono, too short for loudness reading, peak -2.6 dBTP |
+| `audio/files/sfx4-tick-10.wav` | 4 KB | 0.04 s | 48000 Hz mono, too short for loudness reading, peak -2.9 dBTP |
+| `audio/files/sfx4-tick-11.wav` | 2 KB | 0.02 s | 48000 Hz mono, too short for loudness reading, peak -2.7 dBTP |
+| `audio/files/sfx4-tick-12.wav` | 3 KB | 0.04 s | 48000 Hz mono, too short for loudness reading, peak -2.8 dBTP |
+| `audio/files/sfx4-ui-error-01.wav` | 39 KB | 0.42 s | 48000 Hz mono, -11.9 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-ui-error-02.wav` | 46 KB | 0.5 s | 48000 Hz mono, -12.7 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-ui-pop-01.wav` | 8 KB | 0.09 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-pop-02.wav` | 6 KB | 0.07 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-pop-03.wav` | 11 KB | 0.12 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-pop-04.wav` | 5 KB | 0.06 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-pop-05.wav` | 9 KB | 0.1 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-pop-06.wav` | 4 KB | 0.05 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-pop-07.wav` | 7 KB | 0.08 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-pop-08.wav` | 10 KB | 0.11 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-success-01.wav` | 90 KB | 0.96 s | 48000 Hz mono, -15.6 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-ui-success-02.wav` | 97 KB | 1.04 s | 48000 Hz mono, -15.1 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-ui-toggle-01.wav` | 30 KB | 0.32 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-toggle-02.wav` | 30 KB | 0.33 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-toggle-03.wav` | 29 KB | 0.31 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-toggle-04.wav` | 31 KB | 0.34 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-toggle-05.wav` | 30 KB | 0.33 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-ui-toggle-06.wav` | 29 KB | 0.32 s | 48000 Hz mono, too short for loudness reading, peak -3.0 dBTP |
+| `audio/files/sfx4-whoosh-01.wav` | 65 KB | 0.7 s | 48000 Hz mono, -15.4 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-02.wav` | 84 KB | 0.9 s | 48000 Hz mono, -15.6 LUFS, peak -2.9 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-03.wav` | 103 KB | 1.1 s | 48000 Hz mono, -18.2 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-04.wav` | 131 KB | 1.4 s | 48000 Hz mono, -17.4 LUFS, peak -2.6 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-05.wav` | 75 KB | 0.8 s | 48000 Hz mono, -13.9 LUFS, peak -2.1 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-06.wav` | 150 KB | 1.6 s | 48000 Hz mono, -16.9 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-07.wav` | 56 KB | 0.6 s | 48000 Hz mono, -14.1 LUFS, peak -2.9 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-08.wav` | 112 KB | 1.2 s | 48000 Hz mono, -14.9 LUFS, peak -2.9 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-09.wav` | 187 KB | 2.0 s | 48000 Hz mono, -18.4 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-10.wav` | 46 KB | 0.5 s | 48000 Hz mono, -14.4 LUFS, peak -2.8 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-11.wav` | 93 KB | 1.0 s | 48000 Hz mono, -15.3 LUFS, peak -2.6 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-12.wav` | 168 KB | 1.8 s | 48000 Hz mono, -15.9 LUFS, peak -2.9 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-13.wav` | 70 KB | 0.75 s | 48000 Hz mono, -15.4 LUFS, peak -2.8 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-14.wav` | 121 KB | 1.3 s | 48000 Hz mono, -16.3 LUFS, peak -2.8 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-15.wav` | 84 KB | 0.9 s | 48000 Hz mono, -14.4 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-16.wav` | 140 KB | 1.5 s | 48000 Hz mono, -17.4 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-17.wav` | 60 KB | 0.65 s | 48000 Hz mono, -13.7 LUFS, peak -3.0 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-18.wav` | 159 KB | 1.7 s | 48000 Hz mono, -16.1 LUFS, peak -2.8 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-19.wav` | 98 KB | 1.05 s | 48000 Hz mono, -14.3 LUFS, peak -2.6 dBTP, clipped 0 |
+| `audio/files/sfx4-whoosh-20.wav` | 51 KB | 0.55 s | 48000 Hz mono, -14.0 LUFS, peak -2.7 dBTP, clipped 0 |
