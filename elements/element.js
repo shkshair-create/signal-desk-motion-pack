@@ -181,6 +181,86 @@ const EXTRA = {
       dot.style.transformOrigin = '120px 120px'; dot.style.transform = `scale(${x.P(t, 0, 0.3, 'outBack')})`;
     };
   },
+  // Batch 3 kinds.
+  'check-burst': (x) => {
+    const s = x.svg(x.box, 300, 300);
+    const rays = []; for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; rays.push(x.shape(s, 'line', { x1: 150 + Math.cos(a) * 120, y1: 150 + Math.sin(a) * 120, x2: 150 + Math.cos(a) * 140, y2: 150 + Math.sin(a) * 140, stroke: x.col, 'stroke-width': 9, 'stroke-linecap': 'round' })); }
+    const ck = x.shape(s, 'path', { d: 'M86 158 L132 204 L216 104', fill: 'none', stroke: x.col, 'stroke-width': 24, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+    return (t) => {
+      x.drawLen(ck, x.P(t, 0.2, 0.5, 'outCubic'));
+      rays.forEach((r, i) => { const k = x.P(t, 0.5 + i * 0.02, 0.5, 'outExpo'); const a = i * Math.PI / 4; const d = 12 * k; r.setAttribute('x1', 150 + Math.cos(a) * (120 + d)); r.setAttribute('y1', 150 + Math.sin(a) * (120 + d)); r.setAttribute('x2', 150 + Math.cos(a) * (140 + d)); r.setAttribute('y2', 150 + Math.sin(a) * (140 + d)); r.style.opacity = (1 - x.P(t, 0.9, 0.5)).toFixed(3); });
+    };
+  },
+  'cross-mark': (x) => {
+    const s = x.svg(x.box, 260, 260);
+    const a = x.shape(s, 'line', { x1: 60, y1: 60, x2: 200, y2: 200, stroke: x.col, 'stroke-width': 26, 'stroke-linecap': 'round' });
+    const b = x.shape(s, 'line', { x1: 200, y1: 60, x2: 60, y2: 200, stroke: x.col, 'stroke-width': 26, 'stroke-linecap': 'round' });
+    return (t) => { x.drawLen(a, x.P(t, 0, 0.35, 'outCubic')); x.drawLen(b, x.P(t, 0.3, 0.35, 'outCubic')); const sh = Math.sin(Math.max(0, t - 0.7) * 22) * Math.exp(-Math.max(0, t - 0.7) * 5) * 4; s.style.transform = `translate3d(${sh.toFixed(2)}px,0,0)`; };
+  },
+  'bolt-icon': (x) => {
+    const s = x.svg(x.box, 240, 300);
+    const b = x.shape(s, 'path', { d: 'M150 10 L50 170 L120 170 L90 290 L200 220 L130 220 L170 10 Z', fill: x.col, 'stroke': x.col, 'stroke-width': 6, 'stroke-linejoin': 'round' });
+    s.style.transformOrigin = '50% 50%';
+    return (t) => { const a = x.P(t, 0, 0.4, 'overshoot'); b.style.transformOrigin = '120px 150px'; b.style.transform = `scale(${a})`; const flick = (t > 0.5 && t < 0.62) || (t > 0.8 && t < 0.86) ? 0.25 : 1; b.style.opacity = (x.P(t, 0, 0.1) * flick * (1 - x.P(t, 1.6, 0.4))).toFixed(3); };
+  },
+  'calendar-tick': (x) => {
+    const s = x.svg(x.box, 300, 300);
+    x.shape(s, 'rect', { x: 30, y: 60, width: 240, height: 210, rx: 26, fill: 'none', stroke: x.col, 'stroke-width': 12 });
+    x.shape(s, 'rect', { x: 30, y: 60, width: 240, height: 56, rx: 26, fill: x.col });
+    x.shape(s, 'line', { x1: 90, y1: 32, x2: 90, y2: 84, stroke: x.col, 'stroke-width': 14, 'stroke-linecap': 'round' });
+    x.shape(s, 'line', { x1: 210, y1: 32, x2: 210, y2: 84, stroke: x.col, 'stroke-width': 14, 'stroke-linecap': 'round' });
+    const tk = x.shape(s, 'path', { d: 'M96 200 L134 238 L206 160', fill: 'none', stroke: x.col, 'stroke-width': 18, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+    return (t) => x.drawLen(tk, x.P(t, 0.4, 0.6, 'inOutCubic'));
+  },
+  'clock-spin': (x) => {
+    const s = x.svg(x.box, 300, 300);
+    x.shape(s, 'circle', { cx: 150, cy: 150, r: 130, fill: 'none', stroke: x.col, 'stroke-width': 12 });
+    for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; x.shape(s, 'line', { x1: 150 + Math.cos(a) * 104, y1: 150 + Math.sin(a) * 104, x2: 150 + Math.cos(a) * 118, y2: 150 + Math.sin(a) * 118, stroke: x.col, 'stroke-width': i % 3 ? 4 : 8 }); }
+    const hr = x.shape(s, 'line', { x1: 150, y1: 150, x2: 150, y2: 84, stroke: x.col, 'stroke-width': 14, 'stroke-linecap': 'round' });
+    const mh = x.shape(s, 'line', { x1: 150, y1: 150, x2: 150, y2: 56, stroke: x.col, 'stroke-width': 9, 'stroke-linecap': 'round' });
+    x.shape(s, 'circle', { cx: 150, cy: 150, r: 12, fill: x.col });
+    return (t) => { const k = x.P(t, 0, 0.4, 'outCubic'); hr.style.transformOrigin = '150px 150px'; mh.style.transformOrigin = '150px 150px'; hr.style.transform = `rotate(${(k * 90).toFixed(2)}deg)`; mh.style.transform = `rotate(${(k * 540).toFixed(2)}deg)`; s.style.opacity = x.P(t, 0, 0.2); };
+  },
+  'globe-spin': (x) => {
+    const s = x.svg(x.box, 300, 300);
+    x.shape(s, 'circle', { cx: 150, cy: 150, r: 130, fill: 'none', stroke: x.col, 'stroke-width': 12 });
+    x.shape(s, 'line', { x1: 20, y1: 150, x2: 280, y2: 150, stroke: x.col, 'stroke-width': 6, 'stroke-opacity': 0.6 });
+    const mer = [0, 1, 2].map(() => x.shape(s, 'ellipse', { cx: 150, cy: 150, rx: 60, ry: 130, fill: 'none', stroke: x.col, 'stroke-width': 6, 'stroke-opacity': 0.7 }));
+    return (t) => { const a = t * Math.PI * 2 / 2.0; mer.forEach((m, i) => { const c = Math.cos(a + i * Math.PI * 2 / 3); m.setAttribute('rx', (Math.abs(c) * 130).toFixed(2)); m.setAttribute('opacity', (0.35 + 0.65 * Math.abs(c)).toFixed(3)); }); s.style.opacity = x.P(t, 0, 0.2); };
+  },
+  'megaphone': (x) => {
+    const s = x.svg(x.box, 340, 300);
+    x.shape(s, 'path', { d: 'M40 120 L120 120 L250 50 L250 250 L120 180 L40 180 Z', fill: x.col, 'stroke': x.col, 'stroke-width': 10, 'stroke-linejoin': 'round' });
+    const w = [0, 1].map(i => x.shape(s, 'path', { d: `M${280 + i * 36} 100 Q${300 + i * 36} 150 ${280 + i * 36} 200`, fill: 'none', stroke: x.col, 'stroke-width': 12, 'stroke-linecap': 'round' }));
+    return (t) => { s.style.transformOrigin = '50% 50%'; w.forEach((p, i) => { const k = x.P(t, 0.3 + i * 0.25, 0.4, 'outCubic'); p.style.opacity = k.toFixed(3); p.style.transform = `translate3d(${((1 - k) * -16).toFixed(1)}px,0,0)`; }); const sh = t > 0.9 ? Math.sin((t - 0.9) * 26) * 2 : 0; s.style.transform = `rotate(${sh.toFixed(2)}deg)`; };
+  },
+  'mic-pulse': (x) => {
+    const s = x.svg(x.box, 300, 300);
+    const rings = [0, 1, 2].map(() => x.shape(s, 'circle', { cx: 150, cy: 130, r: 90, fill: 'none', stroke: x.col, 'stroke-width': 6 }));
+    x.shape(s, 'rect', { x: 118, y: 60, width: 64, height: 110, rx: 32, fill: x.col });
+    x.shape(s, 'path', { d: 'M100 130 Q100 180 150 180 Q200 180 200 130', fill: 'none', stroke: x.col, 'stroke-width': 12, 'stroke-linecap': 'round' });
+    x.shape(s, 'line', { x1: 150, y1: 180, x2: 150, y2: 230, stroke: x.col, 'stroke-width': 12, 'stroke-linecap': 'round' });
+    x.shape(s, 'line', { x1: 110, y1: 240, x2: 190, y2: 240, stroke: x.col, 'stroke-width': 12, 'stroke-linecap': 'round' });
+    return (t) => rings.forEach((r, i) => { const k = ((t + i * 0.5) % 1.5) / 1.5; r.setAttribute('r', (60 + 90 * k).toFixed(2)); r.setAttribute('opacity', ((1 - k) * x.P(t, 0, 0.2)).toFixed(3)); });
+  },
+  'chart-up-arrow': (x) => {
+    const s = x.svg(x.box, 360, 300);
+    const hs = [90, 140, 110, 190]; const bars = hs.map((h, i) => x.shape(s, 'rect', { x: 30 + i * 70, y: 260 - h, width: 46, height: h, rx: 8, fill: x.col, 'fill-opacity': 0.85 }));
+    const ar = x.shape(s, 'path', { d: 'M40 180 L140 110 L200 150 L320 40', fill: 'none', stroke: x.col, 'stroke-width': 14, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+    const hd = x.shape(s, 'path', { d: 'M270 36 L322 38 L320 90', fill: 'none', stroke: x.col, 'stroke-width': 14, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+    return (t) => { bars.forEach((b, i) => { const k = x.P(t, i * 0.12, 0.6, 'outCubic'); b.style.transformOrigin = '50% 100%'; b.style.transform = `scaleY(${k.toFixed(4)})`; }); x.drawLen(ar, x.P(t, 0.7, 0.7, 'inOutCubic')); hd.style.opacity = x.P(t, 1.3, 0.2); };
+  },
+  'dot-pulse': (x) => {
+    const s = x.svg(x.box, 300, 120);
+    const dots = [0, 1, 2].map(i => x.shape(s, 'circle', { cx: 60 + i * 90, cy: 60, r: 26, fill: x.col }));
+    return (t) => dots.forEach((d, i) => { const k = x.pulse(t, 0.9, -i * 0.2); d.setAttribute('cy', (60 - 22 * k).toFixed(2)); d.setAttribute('opacity', (0.35 + 0.65 * k).toFixed(3)); });
+  },
+  'frame-corners': (x) => {
+    const s = x.svg(x.box, 800, 1000);
+    const L = 150, W = 16, c = [[40, 40, 1, 1], [760, 40, -1, 1], [40, 960, 1, -1], [760, 960, -1, -1]];
+    const g = c.map(([cx, cy, sx, sy]) => x.shape(s, 'path', { d: `M${cx} ${cy + sy * L} L${cx} ${cy} L${cx + sx * L} ${cy}`, fill: 'none', stroke: x.col, 'stroke-width': W, 'stroke-linecap': 'square' }));
+    return (t) => g.forEach((p, i) => { const k = x.P(t, i * 0.08, 0.7, 'outExpo'); const [cx, cy, sx, sy] = c[i]; const dx = (1 - k) * -sx * 90, dy = (1 - k) * -sy * 90; p.setAttribute('transform', `translate(${dx.toFixed(2)} ${dy.toFixed(2)})`); p.style.opacity = k.toFixed(3); });
+  },
 };
 
 const KINDS = {
@@ -201,6 +281,17 @@ const KINDS = {
   'pointer-curve': { w: 640, h: 360, dur: 1.8 },
   'pill-label': { w: 620, h: 110, dur: 1.6 },
   'stamp-breaking': { w: 760, h: 240, dur: 2.6 },
+  'check-burst': { w: 300, h: 300, dur: 1.6 },
+  'cross-mark': { w: 260, h: 260, dur: 1.6 },
+  'bolt-icon': { w: 240, h: 300, dur: 2.0 },
+  'calendar-tick': { w: 300, h: 300, dur: 1.8 },
+  'clock-spin': { w: 300, h: 300, dur: 2.0 },
+  'globe-spin': { w: 300, h: 300, dur: 2.0 },
+  'megaphone': { w: 340, h: 300, dur: 1.8 },
+  'mic-pulse': { w: 300, h: 300, dur: 1.5 },
+  'chart-up-arrow': { w: 360, h: 300, dur: 2.0 },
+  'dot-pulse': { w: 300, h: 120, dur: 1.8 },
+  'frame-corners': { w: 800, h: 1000, dur: 1.8 },
   'stamp-live': { w: 760, h: 240, dur: 2.6 },
   'stamp-exclusive': { w: 760, h: 240, dur: 2.6 },
   'stamp-developing': { w: 760, h: 240, dur: 2.6 },

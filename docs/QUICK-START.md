@@ -5,9 +5,9 @@ Most of you only need the **ready files**. You do not need to run anything.
 
 ## What you get
 
-- `templates/` - finished animated cards and overlays (lower third, breaking stamp, number counter, headline card, numbered cards, quote card, bar chart, timeline, ticker, intro, end card, source card). Each folder has a video file and a `props.json` file with the text and settings it uses.
+- `templates/` - finished animated cards and overlays (lower third, breaking stamp, number counter, headline card, numbered cards, quote card, bar chart, timeline, ticker, intro, end card, source card, outro subscribe, disclaimer bar, progress bars, map callout, fact check card, news ribbon, chapter title, compare split). Each folder has a video file and a `props.json` file with the text and settings it uses.
 - `elements/` - small transparent clips: stamps (VERIFIED, FACT CHECK, UPDATE), arrows, underlines, a highlight bar, corner brackets, check and cross marks, a live dot, a play symbol, a pointer curve, and a label pill. Drop these on top of your video.
-- `typography/` - one-line animated text in four looks (poster, condensed, clean, mono) and six motions.
+- `typography/` - one-line animated text in four fonts (poster, condensed, display, mono) and ten motions.
 - `backgrounds/` - seamless looping backgrounds (6 seconds, no sound).
 - `audio/files/` - sound effects and music beds made for this pack. No samples from anywhere else.
 - `brand/brand.json` - the colors, fonts and sizes. Themes: signal-teal (default), breaking-red, finance-green, night-gold, paper-light.

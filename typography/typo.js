@@ -55,6 +55,31 @@ export default {
       const rule = el('div', { height: '10px', background: acc, margin: '.2em auto 0', width: '0px' }, box);
       return (t) => { const a = P(t, 0.05, 0.6, 'overshoot'); s.style.transform = `scale(${2.2 - 1.2 * a})`; s.style.opacity = P(t, 0.05, 0.15); rule.style.width = (900 * P(t, 0.5, 0.7, 'outExpo')) + 'px'; };
     }
+    // Batch 3 motions
+    if (eff === 'blur-in') {
+      items = words.map(w => el('span', { display: 'inline-block', marginRight: '.22em', opacity: 0, whiteSpace: 'nowrap' }, box, w));
+      return (t) => items.forEach((s, i) => { const k = P(t, 0.1 + i * 0.14, 0.8, 'outCubic'); s.style.opacity = k; s.style.filter = `blur(${((1 - k) * 22).toFixed(2)}px)`; s.style.transform = `scale(${(1.18 - 0.18 * k).toFixed(4)})`; });
+    }
+    if (eff === 'flip-up') {
+      box.style.perspective = '900px';
+      items = words.map(w => el('span', { display: 'inline-block', marginRight: '.22em', whiteSpace: 'nowrap', transformOrigin: '50% 100%', backfaceVisibility: 'hidden' }, box, w));
+      return (t) => items.forEach((s, i) => { const k = P(t, 0.1 + i * 0.16, 0.9, 'outBack'); s.style.transform = `rotateX(${((1 - k) * 92).toFixed(2)}deg)`; s.style.opacity = P(t, 0.1 + i * 0.16, 0.25); });
+    }
+    if (eff === 'tracking-expand') {
+      const line = el('div', { display: 'inline-block', whiteSpace: 'nowrap' }, box, p.text);
+      return (t) => { const k = P(t, 0.05, 1.6, 'outQuint'); line.style.letterSpacing = ((1 - k) * 0.55 + 0.01) + 'em'; line.style.opacity = P(t, 0.05, 0.4); line.style.filter = `blur(${((1 - k) * 6).toFixed(2)}px)`; };
+    }
+    if (eff === 'split-wipe') {
+      const line = el('div', { display: 'inline-block', whiteSpace: 'nowrap', position: 'relative' }, box, p.text);
+      const bar = el('div', { position: 'absolute', left: '0', top: '0', width: '100%', height: '100%', background: acc, transformOrigin: '0 50%', transform: 'scaleX(0)' }, line);
+      return (t) => {
+        const a = P(t, 0.1, 0.55, 'inOutCubic'); const b = P(t, 0.55, 0.5, 'inOutCubic');
+        bar.style.transformOrigin = a < 1 ? '0 50%' : '100% 50%';
+        bar.style.transform = a < 1 ? `scaleX(${a})` : `scaleX(${1 - b})`;
+        line.style.color = b > 0.5 ? col : 'transparent';
+        line.style.webkitTextStrokeColor = col;
+      };
+    }
     throw new Error('unknown effect ' + eff);
   },
 };

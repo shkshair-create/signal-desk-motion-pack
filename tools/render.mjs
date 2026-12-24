@@ -83,7 +83,7 @@ async function launchBrowser(port) {
   let id = 0; const pend = new Map();
   ws.onmessage = (ev) => { const m = JSON.parse(ev.data); if (m.id && pend.has(m.id)) { const { res, rej } = pend.get(m.id); pend.delete(m.id); m.error ? rej(new Error(m.error.message)) : res(m.result); } };
   const send = (method, params = {}) => new Promise((res, rej) => { const i = ++id; pend.set(i, { res, rej }); ws.send(JSON.stringify({ id: i, method, params })); });
-  const close = async () => { try { ws.close(); } catch {} proc.kill('SIGKILL'); fs.rmSync(dir, { recursive: true, force: true }); };
+  const close = async () => { try { ws.close(); } catch {} proc.kill('SIGKILL'); await new Promise(r => setTimeout(r, 300)); for (let k = 0; k < 5; k++) { try { fs.rmSync(dir, { recursive: true, force: true }); break; } catch { await new Promise(r => setTimeout(r, 300)); } } };
   return { send, close };
 }
 

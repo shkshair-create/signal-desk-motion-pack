@@ -1,0 +1,12 @@
+{
+  "left": {
+    "label": "Last year",
+    "value": 1240
+  },
+  "right": {
+    "label": "This year",
+    "value": 1890
+  },
+  "unit": "units sold",
+  "seed": 14
+}

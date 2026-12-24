@@ -22,7 +22,7 @@ Start here: [docs/QUICK-START.md](docs/QUICK-START.md)
 
 - `engine/` draws each scene in headless Chromium, one frame at a time, at 30 fps.
 - `tools/render.mjs` captures the frames and encodes them with ffmpeg. Formats: transparent WebM (VP9 with alpha), MP4 (H.264, no alpha), and ProRes 4444 `.mov` (with alpha, editing master, large files). Set `SD_MP4_CRF` to change MP4 quality (default 18; batch 2 backgrounds used 22 to keep the repo small, except the four noise-field files noted below).
-- Formats in the repo today: transparent WebM for the elements and the batch 1 typography and template clips; ProRes `.mov` for the four stamps, the ribbon banner, the location pin and six batch 2 elements (not for the rest, to keep the repo small). Anything else can be made with `tools/render.mjs` and the scene files.
+- Formats in the repo today: transparent WebM for the elements, typography and templates (batches 1 to 3); MP4 for backgrounds; ProRes `.mov` for the four stamps, the ribbon banner, the location pin and six batch 2 elements (not for the rest, to keep the repo small). Anything else can be made with `tools/render.mjs` and the scene files.
 - `templates/*/scene.js`, `elements/element.js`, `backgrounds/background.js`, `typography/typo.js` are the editable sources. Each template has a `props.json`.
 - `audio/generate.py` synthesizes the sounds; `audio/qa.sh` measures loudness and clipping.
 
@@ -36,7 +36,37 @@ python3 catalog/build_catalog.py
 
 MIT (see [LICENSE](LICENSE)). Font licenses are listed in [LICENSES.md](LICENSES.md).
 
-## Counts (batch 2, verified)
+## Counts (batch 3, verified)
+
+Counted from the files on disk by `catalog/build_catalog.py`. Every new file was decoded with ffprobe and ffmpeg and checked for size, duration, frame size and alpha.
+
+| Category | Files |
+| --- | --- |
+| Templates | 33 (8 new kinds in batch 3, each with a colour variant) |
+| Typography | 40 (4 new kinds x 4 styles in batch 3) |
+| Backgrounds | 100 (25 kinds x 4 brand themes, 6.0 s loops) |
+| Elements | 60 (54 kinds) |
+| Audio | 99 WAV |
+| **Total** | **332** of 3000 |
+
+Batch 3 added 98 files: 16 templates, 16 typography, 16 backgrounds, 11 elements and 39 WAV files.
+
+## Batch 3 (what changed)
+
+- Backgrounds: four new kinds (chevron-flow, ribbon-waves, scatter-squares, square-grid-pulse), each in the four brand themes, as 6.0 s MP4 loops.
+- Templates: eight new kinds (chapter-title, compare-split, disclaimer-bar, fact-check-card, map-callout, news-ribbon, outro-subscribe, progress-bars), each with a base look and a colour variant. Each has an editable `scene.js` and `props.json`.
+- Typography: four new motions (blur-in, flip-up, split-wipe, tracking-expand), each in four styles. Transparent WebM.
+- Elements: eleven new transparent WebM clips (check-burst, cross-mark, bolt-icon, calendar-tick, clock-spin, globe-spin, megaphone, mic-pulse, chart-up-arrow, dot-pulse, frame-corners).
+- Audio: 39 new WAV files at 48 kHz mono (whoosh, riser, impact, thud, click, tap, chime, blip, glitch, ping, bass stinger, logo sting, countdown tick, and six music beds). Loudness report updated in `audio/qa/report.tsv`.
+- Previews: `previews/preview-batch3.mp4` (56 s, 9:16, with sound, under 14 MB) and `previews/contact-sheet-batch3.png` (sample frames of the new backgrounds, elements, typography and templates).
+
+## Batch 3 weak spots
+
+- No ProRes `.mov` masters in batch 3. The new elements, typography and templates are transparent WebM only, and the new backgrounds are MP4.
+- The new backgrounds are very dark (faint textures on near-black). The scatter-squares looks are the faintest.
+- Many files are colour variants of the same design, so the number of distinct kinds grows more slowly than the file count.
+
+## Counts (batch 2, verified, earlier)
 
 Counted from the files on disk by `catalog/build_catalog.py`. Every file was decoded and checked for size, duration, frame size and alpha.
 

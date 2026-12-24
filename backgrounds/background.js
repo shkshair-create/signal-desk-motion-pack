@@ -1,5 +1,6 @@
 // Looping backgrounds. Every motion uses whole cycles over the clip length D, so the last frame joins the first.
 // Batch 2: radial-drift, rings-expand, particles-rise and noise-field were reworked; nine new kinds were added.
+// Batch 3: ribbon-waves, square-grid-pulse, scatter-squares and chevron-flow were added (25 kinds in all).
 import { el, rng } from '../engine/runtime.js';
 const D = 6;
 const TAU = Math.PI * 2;
@@ -253,6 +254,68 @@ export default {
           pa.setAttribute('d', d);
         });
       };
+    // ---- batch 3 kinds ----
+    } else if (k === 'ribbon-waves') {
+      // Five translucent ribbons, each a filled sine band, rolling sideways in whole cycles.
+      const nr = 5;
+      const host = svgHost(Array.from({ length: nr }, (_, i) => `<path fill="${i % 2 ? C.accent2 : C.accent}" fill-opacity="${(0.10 + 0.05 * i).toFixed(2)}" stroke="${C.accent}" stroke-opacity="0.35" stroke-width="1.5"/>`).join(''));
+      const paths = host.querySelectorAll('path');
+      upd = (t) => {
+        const ph = TAU * t / D;
+        paths.forEach((pa, i) => {
+          const base = 260 + i * (LH - 520) / (nr - 1), amp = 110 + i * 16, m = 2 + (i % 2), half = 160 + i * 18;
+          let top = '', bot = '';
+          for (let x = -200; x <= LW + 200; x += 20) {
+            const y1 = base + amp * Math.sin(m * x * TAU / LW + ph * (i % 2 ? -1 : 1) + i * 0.7);
+            top += (x === -200 ? 'M' : 'L') + x + ' ' + y1.toFixed(1);
+          }
+          for (let x = LW + 200; x >= -200; x -= 20) {
+            const y2 = base + half + amp * 0.6 * Math.sin(m * x * TAU / LW + ph * (i % 2 ? -1 : 1) + i * 0.7 + 0.9);
+            bot += 'L' + x + ' ' + y2.toFixed(1);
+          }
+          pa.setAttribute('d', top + bot + 'Z');
+        });
+      };
+    } else if (k === 'square-grid-pulse') {
+      // A grid of squares that swell in a ring wave from the centre and settle back.
+      const cs = 90, gx = Math.ceil(LW / cs) + 1, gy = Math.ceil(LH / cs) + 1, sq = [];
+      for (let i = 0; i < gx; i++) for (let j = 0; j < gy; j++) {
+        const x = i * cs, y = j * cs;
+        const d = el('div', { position: 'absolute', left: x + 'px', top: y + 'px', width: cs + 'px', height: cs + 'px', boxSizing: 'border-box', border: `1px solid ${C.accent}33` }, L);
+        const core = el('div', { position: 'absolute', left: '50%', top: '50%', width: '20px', height: '20px', marginLeft: '-10px', marginTop: '-10px', background: C.accent, borderRadius: '3px' }, d);
+        sq.push({ core, dist: Math.hypot(x + cs / 2 - CX, y + cs / 2 - CY) });
+      }
+      upd = (t) => {
+        const ph = TAU * t / D;
+        sq.forEach(({ core, dist }) => {
+          const w = Math.max(0, Math.sin(ph - dist / 220));
+          const sc = 0.25 + 1.6 * w * w;
+          core.style.transform = `scale(${sc.toFixed(3)}) rotate(${(w * 45).toFixed(1)}deg)`;
+          core.style.opacity = (0.15 + 0.7 * w * w).toFixed(3);
+        });
+      };
+    } else if (k === 'scatter-squares') {
+      // Rotating outline squares at mixed sizes; each spins a whole number of turns per clip so it loops.
+      const sqs = [];
+      for (let i = 0; i < 46; i++) {
+        const sz = 30 + r() * 140, turns = (1 + Math.floor(r() * 3)) * (r() < 0.5 ? 1 : -1);
+        const d = el('div', { position: 'absolute', left: '0', top: '0', width: sz + 'px', height: sz + 'px', marginLeft: (-sz / 2) + 'px', marginTop: (-sz / 2) + 'px', border: `${r() < 0.5 ? 2 : 1}px solid ${i % 4 === 0 ? C.accent2 : C.accent}`, opacity: (0.2 + r() * 0.45).toFixed(2), boxSizing: 'border-box' }, L);
+        sqs.push({ d, x0: r() * LW, y0: r() * LH, turns, ax: 20 + r() * 60, ay: 20 + r() * 60, fx: 1 + Math.floor(r() * 2), fy: 1 + Math.floor(r() * 2), ph: r() * TAU });
+      }
+      upd = (t) => sqs.forEach(s => {
+        const a = TAU * t / D;
+        const x = s.x0 + s.ax * Math.sin(a * s.fx + s.ph), y = s.y0 + s.ay * Math.cos(a * s.fy + s.ph);
+        s.d.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) rotate(${(s.turns * 360 * t / D).toFixed(2)}deg)`;
+      });
+    } else if (k === 'chevron-flow') {
+      // Rows of chevrons march upward two rows per clip (rows alternate offset, so two rows keep the loop seamless).
+      const rowsN = 12, step = LH / rowsN, cols = 7, cw = LW / cols;
+      const chev = (x, y) => `<polyline points="${x - 34},${y + 18} ${x},${y - 14} ${x + 34},${y + 18}" fill="none" stroke="${C.accent}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`;
+      let inner = '';
+      for (let rI = -1; rI <= rowsN + 2; rI++) for (let c = 0; c < cols; c++) inner += chev(c * cw + cw / 2 + (rI % 2 ? cw / 2 : 0), rI * step);
+      const host = svgHost(inner);
+      const g = host.querySelector('svg');
+      upd = (t) => { const off = -(t / D) * 2 * step; g.style.transform = `translateY(${off.toFixed(2)}px)`; g.querySelectorAll('polyline').forEach((pl, i) => { pl.setAttribute('stroke-opacity', (0.25 + 0.5 * ((i % 7) / 6)).toFixed(2)); }); };
     } else {
       throw new Error('unknown background kind ' + k);
     }

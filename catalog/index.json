@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-24",
-  "total_files": 234,
+  "total_files": 332,
   "counts_by_category": {
-    "templates": 17,
-    "typography": 24,
-    "backgrounds": 84,
-    "elements": 49,
-    "audio": 60
+    "templates": 33,
+    "typography": 40,
+    "backgrounds": 100,
+    "elements": 60,
+    "audio": 99
   },
   "items": [
     {
@@ -28,6 +28,94 @@
       "height": 1920,
       "fps": 30.0,
       "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/chapter-title/out/chapter-title--finance-green.webm",
+      "bytes": 129354,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 4.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/chapter-title/out/chapter-title.webm",
+      "bytes": 130278,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 4.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/compare-split/out/compare-split--paper-light.webm",
+      "bytes": 400966,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 5.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/compare-split/out/compare-split.webm",
+      "bytes": 472267,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 5.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/disclaimer-bar/out/disclaimer-bar--night-gold.webm",
+      "bytes": 121124,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/disclaimer-bar/out/disclaimer-bar.webm",
+      "bytes": 123558,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/fact-check-card/out/fact-check-card--night-gold.webm",
+      "bytes": 288880,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 5.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/fact-check-card/out/fact-check-card.webm",
+      "bytes": 291665,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 5.0,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -55,12 +143,100 @@
     },
     {
       "category": "templates",
+      "file": "templates/map-callout/out/map-callout--breaking-red.webm",
+      "bytes": 137483,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 4.5,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/map-callout/out/map-callout.webm",
+      "bytes": 143163,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 4.5,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/news-ribbon/out/news-ribbon--signal-teal.webm",
+      "bytes": 154312,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 5.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/news-ribbon/out/news-ribbon.webm",
+      "bytes": 155503,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 5.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
       "file": "templates/number-counter/out/number-counter.webm",
       "bytes": 457243,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
       "seconds": 4.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/outro-subscribe/out/outro-subscribe--finance-green.webm",
+      "bytes": 285447,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 5.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/outro-subscribe/out/outro-subscribe.webm",
+      "bytes": 287953,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 5.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/progress-bars/out/progress-bars--paper-light.webm",
+      "bytes": 274453,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 5.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "templates",
+      "file": "templates/progress-bars/out/progress-bars.webm",
+      "bytes": 417310,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 5.0,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -198,6 +374,50 @@
     },
     {
       "category": "typography",
+      "file": "typography/blur-in/condensed/type-blur-in--condensed.webm",
+      "bytes": 269170,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/blur-in/display/type-blur-in--display.webm",
+      "bytes": 253071,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/blur-in/mono/type-blur-in--mono.webm",
+      "bytes": 235186,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/blur-in/poster/type-blur-in--poster.webm",
+      "bytes": 227583,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
       "file": "typography/char-wave/condensed/type-char-wave--condensed.webm",
       "bytes": 72244,
       "width": 1080,
@@ -277,6 +497,50 @@
       "category": "typography",
       "file": "typography/counter-kinetic/poster/type-counter-kinetic--poster.webm",
       "bytes": 283065,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-up/condensed/type-flip-up--condensed.webm",
+      "bytes": 222966,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-up/display/type-flip-up--display.webm",
+      "bytes": 192238,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-up/mono/type-flip-up--mono.webm",
+      "bytes": 176475,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/flip-up/poster/type-flip-up--poster.webm",
+      "bytes": 228701,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
@@ -374,6 +638,50 @@
     },
     {
       "category": "typography",
+      "file": "typography/split-wipe/condensed/type-split-wipe--condensed.webm",
+      "bytes": 48779,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/split-wipe/display/type-split-wipe--display.webm",
+      "bytes": 41216,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/split-wipe/mono/type-split-wipe--mono.webm",
+      "bytes": 40277,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/split-wipe/poster/type-split-wipe--poster.webm",
+      "bytes": 45139,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
       "file": "typography/stagger-up/condensed/type-stagger-up--condensed.webm",
       "bytes": 62024,
       "width": 1080,
@@ -409,6 +717,50 @@
       "category": "typography",
       "file": "typography/stagger-up/poster/type-stagger-up--poster.webm",
       "bytes": 60611,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tracking-expand/condensed/type-tracking-expand--condensed.webm",
+      "bytes": 200030,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tracking-expand/display/type-tracking-expand--display.webm",
+      "bytes": 206910,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tracking-expand/mono/type-tracking-expand--mono.webm",
+      "bytes": 174466,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 3.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "typography",
+      "file": "typography/tracking-expand/poster/type-tracking-expand--poster.webm",
+      "bytes": 181619,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
@@ -541,6 +893,50 @@
       "category": "backgrounds",
       "file": "backgrounds/bokeh-drift/signal-teal/bg-bokeh-drift--signal-teal.mp4",
       "bytes": 481000,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/chevron-flow/breaking-red/bg-chevron-flow--breaking-red.mp4",
+      "bytes": 335327,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/chevron-flow/finance-green/bg-chevron-flow--finance-green.mp4",
+      "bytes": 349507,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/chevron-flow/night-gold/bg-chevron-flow--night-gold.mp4",
+      "bytes": 359446,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/chevron-flow/signal-teal/bg-chevron-flow--signal-teal.mp4",
+      "bytes": 331554,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
@@ -1122,6 +1518,50 @@
     },
     {
       "category": "backgrounds",
+      "file": "backgrounds/ribbon-waves/breaking-red/bg-ribbon-waves--breaking-red.mp4",
+      "bytes": 589278,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/ribbon-waves/finance-green/bg-ribbon-waves--finance-green.mp4",
+      "bytes": 668098,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/ribbon-waves/night-gold/bg-ribbon-waves--night-gold.mp4",
+      "bytes": 673531,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/ribbon-waves/signal-teal/bg-ribbon-waves--signal-teal.mp4",
+      "bytes": 645431,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
       "file": "backgrounds/rings-expand/breaking-red/bg-rings-expand--breaking-red.mp4",
       "bytes": 845707,
       "width": 1080,
@@ -1210,6 +1650,50 @@
     },
     {
       "category": "backgrounds",
+      "file": "backgrounds/scatter-squares/breaking-red/bg-scatter-squares--breaking-red.mp4",
+      "bytes": 1084564,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/scatter-squares/finance-green/bg-scatter-squares--finance-green.mp4",
+      "bytes": 1171889,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/scatter-squares/night-gold/bg-scatter-squares--night-gold.mp4",
+      "bytes": 1173309,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/scatter-squares/signal-teal/bg-scatter-squares--signal-teal.mp4",
+      "bytes": 1115130,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
       "file": "backgrounds/spotlight-beam/breaking-red/bg-spotlight-beam--breaking-red.mp4",
       "bytes": 406930,
       "width": 1080,
@@ -1245,6 +1729,50 @@
       "category": "backgrounds",
       "file": "backgrounds/spotlight-beam/signal-teal/bg-spotlight-beam--signal-teal.mp4",
       "bytes": 419533,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/square-grid-pulse/breaking-red/bg-square-grid-pulse--breaking-red.mp4",
+      "bytes": 711550,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/square-grid-pulse/finance-green/bg-square-grid-pulse--finance-green.mp4",
+      "bytes": 842135,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/square-grid-pulse/night-gold/bg-square-grid-pulse--night-gold.mp4",
+      "bytes": 880000,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 6.0,
+      "has_alpha": false,
+      "pix_fmt": "yuv420p"
+    },
+    {
+      "category": "backgrounds",
+      "file": "backgrounds/square-grid-pulse/signal-teal/bg-square-grid-pulse--signal-teal.mp4",
+      "bytes": 827085,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
@@ -1430,12 +1958,56 @@
     },
     {
       "category": "elements",
+      "file": "elements/bolt-icon/element-bolt-icon.webm",
+      "bytes": 47857,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
       "file": "elements/broadcast-waves/element-broadcast-waves.webm",
       "bytes": 40677,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
       "seconds": 2.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/calendar-tick/element-calendar-tick.webm",
+      "bytes": 17218,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 1.8,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/chart-up-arrow/element-chart-up-arrow.webm",
+      "bytes": 35539,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/check-burst/element-check-burst.webm",
+      "bytes": 37346,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 1.6,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -1496,6 +2068,17 @@
     },
     {
       "category": "elements",
+      "file": "elements/clock-spin/element-clock-spin.webm",
+      "bytes": 52841,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
       "file": "elements/corner-brackets/element-corner-brackets.webm",
       "bytes": 42196,
       "width": 1080,
@@ -1518,8 +2101,52 @@
     },
     {
       "category": "elements",
+      "file": "elements/cross-mark/element-cross-mark.webm",
+      "bytes": 32031,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 1.6,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/dot-pulse/element-dot-pulse.webm",
+      "bytes": 67903,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 1.8,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
       "file": "elements/double-underline/element-double-underline.webm",
       "bytes": 15374,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 2.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/frame-corners/element-frame-corners.webm",
+      "bytes": 41575,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 1.8,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/globe-spin/element-globe-spin.webm",
+      "bytes": 373553,
       "width": 1080,
       "height": 1920,
       "fps": 30.0,
@@ -1579,6 +2206,28 @@
       "height": 1920,
       "fps": 30.0,
       "seconds": 2.0,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/megaphone/element-megaphone.webm",
+      "bytes": 72300,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 1.8,
+      "has_alpha": true,
+      "pix_fmt": "yuva420p"
+    },
+    {
+      "category": "elements",
+      "file": "elements/mic-pulse/element-mic-pulse.webm",
+      "bytes": 321098,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30.0,
+      "seconds": 1.5,
       "has_alpha": true,
       "pix_fmt": "yuva420p"
     },
@@ -1925,6 +2574,28 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/bed-arp-minor-slow-16s.wav",
+      "bytes": 1536044,
+      "seconds": 16.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-22.0",
+      "true_peak_dbtp": "-11.1",
+      "clipped_samples": "0",
+      "generator": "bed_arp",
+      "params": {
+        "len": 16,
+        "step": 0.5,
+        "notes": [
+          440,
+          523,
+          659,
+          523
+        ]
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/bed-bright-arp-16s.wav",
       "bytes": 1536044,
       "seconds": 16.0,
@@ -1946,6 +2617,28 @@
           740,
           880,
           740
+        ]
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed-bright-arp-80-16s.wav",
+      "bytes": 1536044,
+      "seconds": 16.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-21.5",
+      "true_peak_dbtp": "-9.5",
+      "clipped_samples": "0",
+      "generator": "bed_arp",
+      "params": {
+        "len": 16,
+        "step": 0.75,
+        "notes": [
+          523,
+          659,
+          784,
+          988
         ]
       }
     },
@@ -2025,6 +2718,38 @@
             175,
             220,
             262
+          ]
+        ]
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed-calm-pad-major-16s.wav",
+      "bytes": 1536044,
+      "seconds": 16.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-21.9",
+      "true_peak_dbtp": "-6.5",
+      "clipped_samples": "0",
+      "generator": "bed_pad",
+      "params": {
+        "len": 16,
+        "chords": [
+          [
+            262,
+            330,
+            392
+          ],
+          [
+            220,
+            277,
+            330
+          ],
+          [
+            196,
+            247,
+            294
           ]
         ]
       }
@@ -2129,6 +2854,50 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/bed-pulse-hype-150.wav",
+      "bytes": 1536044,
+      "seconds": 16.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-23.2",
+      "true_peak_dbtp": "-7.8",
+      "clipped_samples": "0",
+      "generator": "bed_pulse",
+      "params": {
+        "len": 16,
+        "bpm": 150,
+        "kick_f": 90,
+        "pad": [
+          146,
+          220,
+          293
+        ]
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed-soft-pulse-100.wav",
+      "bytes": 1536044,
+      "seconds": 16.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-23.8",
+      "true_peak_dbtp": "-6.9",
+      "clipped_samples": "0",
+      "generator": "bed_pulse",
+      "params": {
+        "len": 16,
+        "bpm": 100,
+        "kick_f": 65,
+        "pad": [
+          110,
+          165,
+          247
+        ]
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/bed-tense-drone-16s.wav",
       "bytes": 1536044,
       "seconds": 16.0,
@@ -2167,6 +2936,27 @@
           82.4
         ],
         "pulse_hz": 2
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/bed-tense-drone-mid-16s.wav",
+      "bytes": 1536044,
+      "seconds": 16.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-23.5",
+      "true_peak_dbtp": "-12.3",
+      "clipped_samples": "0",
+      "generator": "bed_drone",
+      "params": {
+        "len": 16,
+        "freqs": [
+          65.4,
+          98,
+          130.8
+        ],
+        "pulse_hz": 3
       }
     },
     {
@@ -2244,6 +3034,44 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-bass-stinger.wav",
+      "bytes": 144044,
+      "seconds": 1.5,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-18.4",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "cinematic_bass",
+      "params": {
+        "dur": 1.5,
+        "f0": 120,
+        "f1": 44,
+        "decay": 0.5
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-blip-down.wav",
+      "bytes": 23084,
+      "seconds": 0.24,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-70.0",
+      "true_peak_dbtp": "-2.9",
+      "clipped_samples": "0",
+      "generator": "blip",
+      "params": {
+        "freqs": [
+          1174,
+          880,
+          659
+        ],
+        "step": 0.08
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-blip-rising.wav",
       "bytes": 23084,
       "seconds": 0.24,
@@ -2285,6 +3113,43 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-blip-ui-confirm.wav",
+      "bytes": 11564,
+      "seconds": 0.12,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-70.0",
+      "true_peak_dbtp": "-1.9",
+      "clipped_samples": "0",
+      "generator": "blip",
+      "params": {
+        "freqs": [
+          988,
+          1318
+        ],
+        "step": 0.06
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-blip-ui-tap.wav",
+      "bytes": 4844,
+      "seconds": 0.05,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-70.0",
+      "true_peak_dbtp": "-2.9",
+      "clipped_samples": "0",
+      "generator": "blip",
+      "params": {
+        "freqs": [
+          1500
+        ],
+        "step": 0.05
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-chime-bright.wav",
       "bytes": 192044,
       "seconds": 2.0,
@@ -2300,6 +3165,48 @@
           1046,
           1318,
           1568
+        ],
+        "decay": 0.6
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-chime-error.wav",
+      "bytes": 86444,
+      "seconds": 0.9,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-16.5",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "chime",
+      "params": {
+        "dur": 0.9,
+        "freqs": [
+          330,
+          277
+        ],
+        "decay": 0.35
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-chime-fanfare.wav",
+      "bytes": 230444,
+      "seconds": 2.4,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-17.7",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "chime",
+      "params": {
+        "dur": 2.4,
+        "freqs": [
+          523,
+          659,
+          784,
+          1046
         ],
         "decay": 0.6
       }
@@ -2323,6 +3230,27 @@
           1318
         ],
         "decay": 0.5
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-chime-soft.wav",
+      "bytes": 115244,
+      "seconds": 1.2,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-16.6",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "chime",
+      "params": {
+        "dur": 1.2,
+        "freqs": [
+          698,
+          880,
+          1046
+        ],
+        "decay": 0.4
       }
     },
     {
@@ -2419,6 +3347,40 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-click-tiny.wav",
+      "bytes": 7724,
+      "seconds": 0.08,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-70.0",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "click",
+      "params": {
+        "dur": 0.08,
+        "decay": 0.004,
+        "hp": 2400
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-click-wood.wav",
+      "bytes": 14444,
+      "seconds": 0.15,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-70.0",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "click",
+      "params": {
+        "dur": 0.15,
+        "decay": 0.015,
+        "hp": 500
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-countdown-beep.wav",
       "bytes": 48044,
       "seconds": 0.5,
@@ -2436,6 +3398,22 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-countdown-tick.wav",
+      "bytes": 11564,
+      "seconds": 0.12,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-70.0",
+      "true_peak_dbtp": "-2.8",
+      "clipped_samples": "0",
+      "generator": "tap",
+      "params": {
+        "dur": 0.12,
+        "f": 1200
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-glitch-burst.wav",
       "bytes": 57644,
       "seconds": 0.6,
@@ -2449,6 +3427,23 @@
         "dur": 0.6,
         "rate": 5200,
         "steps": 5
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-glitch-digital.wav",
+      "bytes": 43244,
+      "seconds": 0.45,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-18.9",
+      "true_peak_dbtp": "-2.2",
+      "clipped_samples": "0",
+      "generator": "glitch",
+      "params": {
+        "dur": 0.45,
+        "rate": 9000,
+        "steps": 3
       }
     },
     {
@@ -2483,6 +3478,42 @@
         "dur": 0.3,
         "rate": 7400,
         "steps": 4
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-glitch-tape.wav",
+      "bytes": 76844,
+      "seconds": 0.8,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-20.1",
+      "true_peak_dbtp": "-1.5",
+      "clipped_samples": "0",
+      "generator": "glitch",
+      "params": {
+        "dur": 0.8,
+        "rate": 2400,
+        "steps": 6
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-impact-boom.wav",
+      "bytes": 192044,
+      "seconds": 2.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-20.0",
+      "true_peak_dbtp": "-2.9",
+      "clipped_samples": "0",
+      "generator": "impact",
+      "params": {
+        "dur": 2.0,
+        "f0": 70,
+        "drop": 1.8,
+        "decay": 0.6,
+        "noise": 0.4
       }
     },
     {
@@ -2523,6 +3554,24 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-impact-metal.wav",
+      "bytes": 96044,
+      "seconds": 1.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-18.0",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "impact",
+      "params": {
+        "dur": 1.0,
+        "f0": 900,
+        "drop": 3.0,
+        "decay": 0.2
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-impact-news-hit.wav",
       "bytes": 115244,
       "seconds": 1.2,
@@ -2537,6 +3586,45 @@
         "f0": 95,
         "drop": 2.6,
         "decay": 0.35
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-impact-tiny.wav",
+      "bytes": 48044,
+      "seconds": 0.5,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-17.7",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "impact",
+      "params": {
+        "dur": 0.5,
+        "f0": 220,
+        "drop": 2.0,
+        "decay": 0.15
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-logo-sting-bright.wav",
+      "bytes": 192044,
+      "seconds": 2.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-14.5",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "logo_sting",
+      "params": {
+        "dur": 2.0,
+        "freqs": [
+          659,
+          831,
+          988,
+          1319
+        ]
       }
     },
     {
@@ -2639,6 +3727,23 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-ping-bell.wav",
+      "bytes": 153644,
+      "seconds": 1.6,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-12.9",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "ping",
+      "params": {
+        "dur": 1.6,
+        "f": 988,
+        "decay": 0.9
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-ping-high.wav",
       "bytes": 67244,
       "seconds": 0.7,
@@ -2656,6 +3761,23 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-ping-low.wav",
+      "bytes": 76844,
+      "seconds": 0.8,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-14.9",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "ping",
+      "params": {
+        "dur": 0.8,
+        "f": 440,
+        "decay": 0.4
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-ping-soft.wav",
       "bytes": 86444,
       "seconds": 0.9,
@@ -2669,6 +3791,23 @@
         "dur": 0.9,
         "f": 660,
         "decay": 0.3
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-ping-tick.wav",
+      "bytes": 28844,
+      "seconds": 0.3,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-70.0",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "ping",
+      "params": {
+        "dur": 0.3,
+        "f": 1900,
+        "decay": 0.08
       }
     },
     {
@@ -2707,6 +3846,23 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-riser-2s.wav",
+      "bytes": 192044,
+      "seconds": 2.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-17.8",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "riser",
+      "params": {
+        "dur": 2.0,
+        "f0": 200,
+        "f1": 1400
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-riser-2s5.wav",
       "bytes": 240044,
       "seconds": 2.5,
@@ -2741,6 +3897,23 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-riser-8s.wav",
+      "bytes": 768044,
+      "seconds": 8.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-17.0",
+      "true_peak_dbtp": "-2.6",
+      "clipped_samples": "0",
+      "generator": "riser",
+      "params": {
+        "dur": 8.0,
+        "f0": 40,
+        "f1": 900
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-riser-down-1s5.wav",
       "bytes": 144044,
       "seconds": 1.5,
@@ -2771,6 +3944,23 @@
         "dur": 1.0,
         "f0": 400,
         "f1": 1600
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-riser-tension-3s.wav",
+      "bytes": 288044,
+      "seconds": 3.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-17.1",
+      "true_peak_dbtp": "-2.4",
+      "clipped_samples": "0",
+      "generator": "riser",
+      "params": {
+        "dur": 3.0,
+        "f0": 80,
+        "f1": 600
       }
     },
     {
@@ -2876,6 +4066,22 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-tap-soft-low.wav",
+      "bytes": 9644,
+      "seconds": 0.1,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-70.0",
+      "true_peak_dbtp": "-0.5",
+      "clipped_samples": "0",
+      "generator": "tap",
+      "params": {
+        "dur": 0.1,
+        "f": 500
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-tap-tick-fast.wav",
       "bytes": 3404,
       "seconds": 0.04,
@@ -2888,6 +4094,23 @@
       "params": {
         "dur": 0.035,
         "f": 3400
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-thud-deep.wav",
+      "bytes": 86444,
+      "seconds": 0.9,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-19.4",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "thud",
+      "params": {
+        "dur": 0.9,
+        "f0": 80,
+        "decay": 0.25
       }
     },
     {
@@ -2926,6 +4149,39 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-thud-wood.wav",
+      "bytes": 38444,
+      "seconds": 0.4,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-17.8",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "thud",
+      "params": {
+        "dur": 0.4,
+        "f0": 260,
+        "decay": 0.07
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-tick-clock.wav",
+      "bytes": 3884,
+      "seconds": 0.04,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-70.0",
+      "true_peak_dbtp": "-1.9",
+      "clipped_samples": "0",
+      "generator": "tap",
+      "params": {
+        "dur": 0.04,
+        "f": 2200
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-tick-counter.wav",
       "bytes": 5804,
       "seconds": 0.06,
@@ -2938,6 +4194,41 @@
       "params": {
         "dur": 0.06,
         "f": 1800
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-tick-slow.wav",
+      "bytes": 8684,
+      "seconds": 0.09,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-70.0",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "tap",
+      "params": {
+        "dur": 0.09,
+        "f": 700
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-whoosh-airy.wav",
+      "bytes": 153644,
+      "seconds": 1.6,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-14.8",
+      "true_peak_dbtp": "-2.8",
+      "clipped_samples": "0",
+      "generator": "whoosh",
+      "params": {
+        "dur": 1.6,
+        "f0": 1500,
+        "f1": 7500,
+        "hp": 700,
+        "shape": 2.8
       }
     },
     {
@@ -2980,6 +4271,25 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-whoosh-down-short.wav",
+      "bytes": 38444,
+      "seconds": 0.4,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-18.0",
+      "true_peak_dbtp": "-3.0",
+      "clipped_samples": "0",
+      "generator": "whoosh",
+      "params": {
+        "dur": 0.4,
+        "f0": 3000,
+        "f1": 300,
+        "hp": 120,
+        "shape": 1.9
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-whoosh-down.wav",
       "bytes": 96044,
       "seconds": 1.0,
@@ -3014,6 +4324,25 @@
         "f1": 7000,
         "hp": 300,
         "shape": 2.0
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-whoosh-heavy.wav",
+      "bytes": 172844,
+      "seconds": 1.8,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-18.0",
+      "true_peak_dbtp": "-2.9",
+      "clipped_samples": "0",
+      "generator": "whoosh",
+      "params": {
+        "dur": 1.8,
+        "f0": 250,
+        "f1": 1400,
+        "hp": 50,
+        "shape": 1.2
       }
     },
     {
@@ -3056,6 +4385,44 @@
     },
     {
       "category": "audio",
+      "file": "audio/files/sfx-whoosh-mid-soft.wav",
+      "bytes": 86444,
+      "seconds": 0.9,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-15.5",
+      "true_peak_dbtp": "-2.9",
+      "clipped_samples": "0",
+      "generator": "whoosh",
+      "params": {
+        "dur": 0.9,
+        "f0": 600,
+        "f1": 3800,
+        "hp": 200,
+        "shape": 1.8
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-whoosh-right.wav",
+      "bytes": 48044,
+      "seconds": 0.5,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-15.5",
+      "true_peak_dbtp": "-2.7",
+      "clipped_samples": "0",
+      "generator": "whoosh",
+      "params": {
+        "dur": 0.5,
+        "f0": 4200,
+        "f1": 1200,
+        "hp": 350,
+        "shape": 2.2
+      }
+    },
+    {
+      "category": "audio",
       "file": "audio/files/sfx-whoosh-soft.wav",
       "bytes": 115244,
       "seconds": 1.2,
@@ -3071,6 +4438,25 @@
         "f1": 5000,
         "hp": 120,
         "shape": 1.6
+      }
+    },
+    {
+      "category": "audio",
+      "file": "audio/files/sfx-whoosh-up-long.wav",
+      "bytes": 192044,
+      "seconds": 2.0,
+      "sample_rate": 48000,
+      "channels": 1,
+      "lufs_integrated": "-15.6",
+      "true_peak_dbtp": "-2.8",
+      "clipped_samples": "0",
+      "generator": "whoosh",
+      "params": {
+        "dur": 2.0,
+        "f0": 300,
+        "f1": 6000,
+        "hp": 150,
+        "shape": 1.7
       }
     }
   ]
