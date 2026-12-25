@@ -10,10 +10,13 @@ by `tools/build_site.py`:
 
 - `index.html` and the hashed `assets/style.*.css` and `assets/app.*.js` files
 - `data/index.json` (the page's summary) and one list file per category in `data/`
-- `files/` (copies of the originals from `main`, used for preview playback)
+- `files/` (light previews made from the originals: 540 px video as MP4, or WebM where the picture has
+  transparency; audio as 96 kbit/s mono MP3). The page plays these. They are not the downloads.
 - `thumbs/` (a small poster picture per video) and `waves/` (a waveform picture per audio file)
 
-Download buttons link straight to the original files on `main` on GitHub.
+The originals are not copied here. Download buttons link to the full-quality originals on their
+GitHub release (one release per category in the repo). Until a file has a release copy, its button
+links to the original on `main`. Both are byte for byte the files the render produced.
 
 ## Rebuilding
 
@@ -23,9 +26,10 @@ After each new batch lands on `main`, run from the root of this branch:
 python3 tools/build_site.py --publish
 ```
 
-It fetches `main`, rebuilds everything above, commits to this branch and pushes. Run it without
-`--publish` to rebuild locally first. The script needs git and Python 3.8 or newer. ffmpeg is
-optional: without it, existing posters and waveforms are kept and new ones are not made.
+It fetches `main`, makes previews for new items (each preview is cached, so only new or changed
+files are encoded again), rebuilds everything above, commits to this branch and pushes. Run it
+without `--publish` to rebuild locally first. The script needs git, ffmpeg and Python 3.8 or newer.
+Without ffmpeg, previews, posters and waveforms that are not already there cannot be made.
 
 ## Notes
 

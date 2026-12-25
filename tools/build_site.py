@@ -5,9 +5,9 @@ Run it from the root of this gh-pages checkout, after each new batch lands on ma
 
     python3 tools/build_site.py --publish
 
-That fetches main, reads catalog/index.json from main, copies every listed file (plus any new
-media file already in a known folder) into files/, makes small poster pictures (thumbs/) for
-videos and waveform pictures (waves/) for audio, writes the page list (data/index.json) and one
+That fetches main, reads catalog/index.json from main, makes a light preview of every listed file
+(plus any new media file already in a known folder) in files/, makes small poster pictures (thumbs/)
+for videos and waveform pictures (waves/) for audio, writes the page list (data/index.json) and one
 list file per category (data/<category>.<hash>.json), renders the page (index.html and the hashed
 assets/ files) from tools/templates/, commits the result to gh-pages and pushes it. GitHub Pages
 then shows the new items within a few minutes.
@@ -20,8 +20,9 @@ Options:
   --ref REF     build from another git ref instead of origin/main
 
 Nothing in the page is edited by hand: change tools/templates/ and this script, then rebuild.
-Requires: git, Python 3.8 or newer. Optional: ffmpeg (for posters and waveforms; existing ones
-are kept if it is missing).
+Originals stay on main and on their GitHub releases; they are not copied into this branch.
+Requires: git, ffmpeg and Python 3.8 or newer. Previews are cached outside this folder (see
+PREVIEW_CACHE, or the SD_PREVIEW_CACHE variable).
 """
 import argparse
 import datetime
@@ -34,6 +35,7 @@ import shutil
 import subprocess
 import sys
 import tarfile
+import tempfile
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
@@ -63,6 +65,24 @@ FALLBACK_THEMES = ['signal-teal', 'breaking-red', 'finance-green', 'night-gold',
 PREFIXES = ('type-', 'bg-', 'element-', 'sfx-', 'bed-')
 STOPWORDS = {'a', 'an', 'and', 'of', 'the'}
 SIZE_WARN_BYTES = 800 * 1024 * 1024  # GitHub Pages sites should stay under 1 GB
+
+# Light previews: the copies the page plays. Originals on main are never changed.
+PREVIEW_VERSION = 'p1'
+PREVIEW_SHORT_SIDE = 540  # 540 x 960 for 9:16, 960 x 540 for 16:9, 540 x 540 for square
+# One encoder thread each: PREVIEW_WORKERS runs side by side, so the machine is not oversubscribed.
+MP4_ARGS = ['-c:v', 'libx264', '-preset', 'medium', '-crf', '28', '-pix_fmt', 'yuv420p',
+            '-movflags', '+faststart', '-an', '-threads', '1']
+WEBM_ARGS = ['-c:v', 'libvpx-vp9', '-b:v', '0', '-crf', '36', '-auto-alt-ref', '0', '-row-mt', '1',
+             '-deadline', 'realtime', '-cpu-used', '6', '-pix_fmt', 'yuva420p', '-an',
+             '-threads', '1']  # keeps alpha
+MP3_ARGS = ['-vn', '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '96k']
+PREVIEW_WORKERS = 4
+PREVIEW_TIMEOUT = 600
+PREVIEW_WARN_BYTES = 400 * 1024 * 1024
+BLOB_KEY = '_blob'  # full git blob hash (internal field), used to cache previews
+# Finished previews are cached by blob hash, so a rebuild only encodes new or changed files.
+PREVIEW_CACHE = os.environ.get('SD_PREVIEW_CACHE') or os.path.join(
+    os.path.expanduser('~'), '.cache', 'signal-desk-previews')
 
 POSTER_FILTER = 'scale=640:640:force_original_aspect_ratio=decrease:force_divisible_by=2'
 WAVE_FILTER = 'showwavespic=s=480x120:colors=0x2DE2D0'
@@ -255,7 +275,19 @@ def collect_items(ref, index, tree):
     return chosen + extras
 
 
-def build_records(ref, chosen, tree, themes):
+def load_release_map(ref):
+    """Reads catalog/release-map.json from the ref (written by tools/publish_assets.py on main)."""
+    raw = git('show', '%s:catalog/release-map.json' % ref, check=False)
+    if not raw:
+        return {}
+    try:
+        return json.loads(raw).get('files') or {}
+    except (ValueError, AttributeError):
+        warn('catalog/release-map.json on %s is not valid; download links point at main' % ref)
+        return {}
+
+
+def build_records(ref, chosen, tree, themes, release_map):
     records = []
     for path, cat, it in chosen:
         ext = os.path.splitext(path)[1].lower()
@@ -282,8 +314,14 @@ def build_records(ref, chosen, tree, themes):
             'file': path,
             'bytes': size,
             INTERNAL_PREFIX + 'sha': sha[:12],
+            BLOB_KEY: sha,
         }
         rec.update({k: v for k, v in meta.items() if v is not None})
+        rel = release_map.get(path) or {}
+        if rel.get('url') and rel.get('bytes') == size:
+            rec['download'] = rel['url']  # the original, on its GitHub release
+            if rel.get('asset'):
+                rec['download_name'] = rel['asset']
         records.append(rec)
     return records
 
@@ -292,40 +330,113 @@ def public_fields(rec):
     return {k: v for k, v in rec.items() if not k.startswith(INTERNAL_PREFIX)}
 
 
-def copy_media(ref, records, dest):
-    wanted = {r['file'] for r in records}
-    if os.path.isdir(dest):
-        shutil.rmtree(dest)
-    os.makedirs(dest)
-    proc = subprocess.Popen(
-        ['git', '-C', SITE_ROOT, '--literal-pathspecs', 'archive', '--format=tar', ref, '--', *sorted(wanted)],
-        stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-    copied = set()
-    with tarfile.open(fileobj=proc.stdout, mode='r|') as tar:
-        for member in tar:
-            if not member.isfile() or member.name not in wanted:
-                continue
-            name = os.path.normpath(member.name)
-            if name.startswith('..') or os.path.isabs(name):
-                die('unsafe path in archive: %s' % member.name)
-            out = os.path.join(dest, name)
-            os.makedirs(os.path.dirname(out), exist_ok=True)
-            src = tar.extractfile(member)
-            with open(out, 'wb') as f:
-                shutil.copyfileobj(src, f)
-            copied.add(member.name)
-    err = proc.stderr.read().decode('utf-8', 'replace')
-    proc.stdout.close()
-    rc = proc.wait()
-    if rc != 0:
-        die('git archive failed: %s' % err.strip())
-    missing = wanted - copied
-    if missing:
-        die('%d file(s) could not be copied from %s, first: %s' % (len(missing), ref, sorted(missing)[0]))
+def preview_kind(rec):
+    """The light copy the page plays: mp3 for audio, webm for transparent video (keeps the alpha), mp4 otherwise."""
+    if rec['kind'] == 'audio':
+        return 'mp3'
+    return 'webm' if rec.get('has_alpha') is True else 'mp4'
+
+
+def preview_cache_path(rec):
+    # Keyed by the original's blob hash and the recipe version: an unchanged file is never encoded twice.
+    return os.path.join(PREVIEW_CACHE, '%s-%s.%s' % (PREVIEW_VERSION, rec[BLOB_KEY], preview_kind(rec)))
+
+
+def preview_scale(rec):
+    """Scales the short side to PREVIEW_SHORT_SIDE; never enlarges (all sources so far are larger)."""
+    w, h = rec.get('width'), rec.get('height')
+    if not (w and h) or min(w, h) <= PREVIEW_SHORT_SIDE:
+        return None
+    return 'scale=%d:-2' % PREVIEW_SHORT_SIDE if h > w else 'scale=-2:%d' % PREVIEW_SHORT_SIDE
+
+
+def run_ffmpeg_to(args, out_path):
+    """Writes a preview to out_path (the file extension picks the format); True only if it came out non-empty."""
+    d, base = os.path.split(out_path)
+    tmp = os.path.join(d, '.part-' + base)
+    try:
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-y'] + args + [tmp],
+                           capture_output=True, timeout=PREVIEW_TIMEOUT)
+        ok = r.returncode == 0 and os.path.isfile(tmp) and os.path.getsize(tmp) > 0
+    except (subprocess.TimeoutExpired, OSError):
+        ok = False
+    if ok:
+        os.replace(tmp, out_path)
+    elif os.path.exists(tmp):
+        os.remove(tmp)
+    return ok
+
+
+def encode_preview(rec, out_path):
+    """Reads the original from main into a scratch folder (outside the site) and encodes the preview."""
+    kind = preview_kind(rec)
+    stage = tempfile.mkdtemp(prefix='sd-src-')
+    try:
+        src = os.path.join(stage, 'original' + os.path.splitext(rec['file'])[1].lower())
+        with open(src, 'wb') as f:
+            r = subprocess.run(['git', '-C', SITE_ROOT, 'cat-file', 'blob', rec[BLOB_KEY]],
+                               stdout=f, stderr=subprocess.PIPE)
+        if r.returncode != 0 or os.path.getsize(src) != rec['bytes']:
+            return False
+        if kind == 'mp3':
+            args = ['-i', src] + MP3_ARGS
+        else:
+            # A transparent WebM source needs the VP9 decoder named before the input to keep its alpha.
+            vp9 = ['-c:v', 'libvpx-vp9'] if (rec['ext'] == 'webm' and rec.get('has_alpha') is True) else []
+            scale = preview_scale(rec)
+            vf = ['-vf', scale] if scale else []
+            args = ['-threads', '1'] + vp9 + ['-i', src] + vf + (WEBM_ARGS if kind == 'webm' else MP4_ARGS)
+        return run_ffmpeg_to(args, out_path)
+    finally:
+        shutil.rmtree(stage, ignore_errors=True)
+
+
+def make_previews(records):
+    """Fills files/ with the light copy of every item. Originals are not copied into the site."""
+    os.makedirs(PREVIEW_CACHE, exist_ok=True)
+    files_dir = os.path.join(SITE_ROOT, 'files')
+    if os.path.isdir(files_dir):
+        shutil.rmtree(files_dir)
+    os.makedirs(files_dir)
+
+    jobs, queued, hits = [], set(), 0
     for r in records:
-        local = os.path.join(dest, r['file'])
-        if os.path.getsize(local) != r['bytes']:
-            die('size mismatch after copy: %s' % r['file'])
+        cp = preview_cache_path(r)
+        if os.path.isfile(cp) and os.path.getsize(cp) > 0:
+            hits += 1
+            continue
+        if cp not in queued:
+            queued.add(cp)
+            jobs.append((r, cp))
+    print('Previews: %d already cached, %d to encode' % (hits, len(jobs)))
+
+    def work(job):
+        r, cp = job
+        return cp, encode_preview(r, cp)
+
+    failed_cache = set()
+    if jobs:
+        with ThreadPoolExecutor(max_workers=PREVIEW_WORKERS) as pool:
+            for cp, ok in pool.map(work, jobs):
+                if not ok:
+                    failed_cache.add(cp)
+
+    made, failed = 0, []
+    for r in records:
+        cp = preview_cache_path(r)
+        name = '%s.%s' % (r[INTERNAL_PREFIX + 'sha'], preview_kind(r))
+        if cp in failed_cache or not (os.path.isfile(cp) and os.path.getsize(cp) > 0):
+            failed.append(r['file'])
+            r.pop('preview', None)  # the page then plays the original from main
+            continue
+        shutil.copyfile(cp, os.path.join(files_dir, name))
+        r['preview'] = 'files/' + name
+        made += 1
+    for name in failed[:5]:
+        warn('no preview for %s; the page plays it from main' % name)
+    if failed:
+        warn('%d preview(s) could not be made' % len(failed))
+    print('Previews in site: %d ready, %d missing' % (made, len(failed)))
 
 
 # ---------- posters and waveforms ----------
@@ -348,7 +459,7 @@ def run_ffmpeg(args, out_path):
 
 def make_poster(src, rec, out_path):
     # Transparent WebM needs the VP9 decoder named before the input; try the plain decode after it.
-    vp9 = ['-c:v', 'libvpx-vp9'] if (rec['ext'] == 'webm' and rec.get('has_alpha')) else []
+    vp9 = ['-c:v', 'libvpx-vp9'] if (src.endswith('.webm') and rec.get('has_alpha') is True) else []
     tail = ['-frames:v', '1', '-vf', POSTER_FILTER, '-pix_fmt', 'yuva420p',
             '-c:v', 'libwebp', '-quality', '72']
     attempts = [['-ss', '0.3'] + vp9, ['-ss', '0'] + vp9, ['-ss', '0']]
@@ -364,8 +475,8 @@ def make_wave(src, out_path):
 
 
 def build_art(records):
-    """Makes one small picture per video (poster) and per audio file (waveform), cached by blob hash."""
-    site_files = os.path.join(SITE_ROOT, 'files')
+    """Makes one small picture per video (poster) and per audio file (waveform), cached by blob hash.
+    Pictures are made from the light preview, so they match what the page plays."""
     have_ffmpeg = shutil.which('ffmpeg') is not None
     jobs = {}  # relative output path -> (kind, src path, record)
     for r in records:
@@ -375,8 +486,8 @@ def build_art(records):
         out = os.path.join(SITE_ROOT, rel)
         if os.path.isfile(out) and os.path.getsize(out) > 0:
             continue
-        if rel not in jobs:
-            jobs[rel] = (r['kind'], os.path.join(site_files, r['file']), r)
+        if 'preview' in r and rel not in jobs:
+            jobs[rel] = (r['kind'], os.path.join(SITE_ROOT, r['preview']), r)
 
     made = failed = 0
     have_already = sum(1 for r in records if os.path.isfile(os.path.join(SITE_ROOT, r[INTERNAL_PREFIX + 'art'])))
@@ -559,18 +670,22 @@ def main():
     chosen = collect_items(ref, index, tree)
     if not chosen:
         die('no media items found on %s' % ref)
-    records = build_records(ref, chosen, tree, themes)
-    total_bytes = sum(r['bytes'] for r in records)
-    if total_bytes > SIZE_WARN_BYTES:
-        warn('site media is %.0f MB; GitHub Pages sites should stay under 1 GB' % (total_bytes / 1048576.0))
+    records = build_records(ref, chosen, tree, themes, load_release_map(ref))
+    originals_bytes = sum(r['bytes'] for r in records)
 
-    copy_media(ref, records, os.path.join(SITE_ROOT, 'files'))
+    make_previews(records)
+    preview_bytes = sum(os.path.getsize(os.path.join(SITE_ROOT, r['preview'])) for r in records if 'preview' in r)
+    if preview_bytes > PREVIEW_WARN_BYTES:
+        warn('site previews are %.0f MB; the target is under %.0f MB' % (preview_bytes / 1048576.0, PREVIEW_WARN_BYTES / 1048576.0))
     build_art(records)
     remove_old_catalog()
     doc = write_data(records, themes, raw_branch, sha, owner, repo, ref)
     css_name, js_name = render_page()
 
-    print('Items: %d, media size: %.1f MB' % (doc['total'], total_bytes / 1048576.0))
+    linked = sum(1 for r in records if 'download' in r)
+    print('Items: %d. Originals on %s: %.1f MB (not in the site). Site previews: %.1f MB'
+          % (doc['total'], raw_branch, originals_bytes / 1048576.0, preview_bytes / 1048576.0))
+    print('Download links to release files: %d of %d' % (linked, doc['total']))
     for c in doc['categories']:
         print('  %-14s %3d' % (c['label'], c['count']))
     print('Page: index.html, assets/%s, assets/%s' % (css_name, js_name))

@@ -69,8 +69,14 @@
     return String(path).split("/").map(encodeURIComponent).join("/");
   }
 
+  /* The page plays the light copy in files/; the full original is only used when no copy exists. */
   function srcUrl(item) {
-    return "files/" + encPath(item.file);
+    return item.preview ? item.preview : rawUrl(item);
+  }
+
+  /* Downloads go to the full-quality original on its GitHub release when there is one. */
+  function downloadUrl(item) {
+    return item.download || rawUrl(item);
   }
 
   function rawUrl(item) {
@@ -366,8 +372,8 @@
     var row = el("div", "row");
     if (item.theme) row.appendChild(el("span", "theme-pill", themeLabel(item.theme)));
     var dl = el("a", "dl", "Download");
-    dl.href = rawUrl(item);
-    dl.setAttribute("download", fileName(item.file));
+    dl.href = downloadUrl(item);
+    dl.setAttribute("download", item.download_name || fileName(item.file));
     dl.setAttribute("aria-label", "Download " + item.name);
     row.appendChild(dl);
     box.appendChild(row);
