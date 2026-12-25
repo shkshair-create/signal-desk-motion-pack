@@ -212,6 +212,34 @@ Batch 4 added 400 files. Seven earlier background files were re-rendered brighte
 python3 catalog/build_catalog.py
 ```
 
+## Originals, previews and downloads
+
+There are two copies of every file, and only one of them is ever changed:
+
+- **Originals** (this repo, `main`, and the release files): full quality, byte for byte what the
+  render produced. They are never re-encoded, moved or deleted by the website steps.
+- **Previews** (website only): smaller copies the gallery plays. They are made from the originals
+  by `tools/build_site.py` on the `gh-pages` branch: video at 540 px on the short side (H.264 MP4,
+  or VP9 WebM where the picture has transparency), audio as 96 kbit/s mono MP3. Each preview is
+  cached by the original's file hash, so a rebuild only encodes new or changed files.
+
+Each batch is published in two steps, run from the repo root:
+
+```
+python3 tools/publish_assets.py          # upload the originals to their GitHub release (per category)
+python3 catalog/build_catalog.py         # rebuild the catalog with the download links
+```
+
+`tools/publish_assets.py` uploads one release per category (`originals-templates`,
+`originals-typography`, `originals-backgrounds`, `originals-elements`, `originals-audio`), with a
+`SHA256SUMS.txt` for checking. It skips files already uploaded with the same size and checksum,
+so it can be run again. It writes `catalog/release-map.json`, which the website build reads. Options:
+`--dry-run` (plan only), `--verify N` (download N random files and compare checksums).
+
+Then, in the `gh-pages` checkout, run `python3 tools/build_site.py --publish`. That fetches `main`,
+makes the previews, and pushes the site. Without a release map, the download buttons link to the
+originals on `main` instead, so the site still works.
+
 ## License
 
 MIT (see [LICENSE](LICENSE)). Font licenses are listed in [LICENSES.md](LICENSES.md).
