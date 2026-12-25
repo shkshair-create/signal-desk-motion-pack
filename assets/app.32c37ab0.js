@@ -432,6 +432,22 @@ other.setAttribute("aria-pressed", other === btn ? "true" : "false");
 });
 });
 }
+function applyTheme(theme) {
+var light = theme === "light";
+document.body.setAttribute("data-theme", light ? "light" : "dark");
+if (els.themeBtn) els.themeBtn.setAttribute("aria-pressed", light ? "true" : "false");
+}
+function setupTheme() {
+var saved = null;
+try { saved = window.localStorage.getItem("sd-theme"); } catch (e) { saved = null; }
+applyTheme(saved === "light" ? "light" : "dark");
+if (!els.themeBtn) return;
+els.themeBtn.addEventListener("click", function () {
+var next = document.body.getAttribute("data-theme") === "light" ? "dark" : "light";
+applyTheme(next);
+try { window.localStorage.setItem("sd-theme", next); } catch (e) { /* private mode: the choice just lasts this visit */ }
+});
+}
 var searchTimer = null;
 function setupSearch() {
 els.q.addEventListener("input", function () {
@@ -468,6 +484,10 @@ els.catChips = document.getElementById("cat-chips");
 els.themeChips = document.getElementById("theme-chips");
 els.tagChips = document.getElementById("tag-chips");
 els.source = document.getElementById("source-line");
+els.themeBtn = document.getElementById("theme-btn");
+els.heroTotal = document.getElementById("hero-total");
+els.heroCats = document.getElementById("hero-cats");
+setupTheme();
 setupBackdrop();
 setupSearch();
 els.moreBtn.addEventListener("click", function () { renderMore(PAGE); });
@@ -491,6 +511,8 @@ return it;
 .then(function (lists) {
 items = [].concat.apply([], lists);
 catTotals = countBy(items, function (i) { return [i.category]; });
+els.heroTotal.textContent = Number(meta.total || items.length).toLocaleString("en-US");
+els.heroCats.textContent = String(meta.categories.length);
 fillSource();
 chipsAndRender();
 })

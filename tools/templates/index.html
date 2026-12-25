@@ -9,20 +9,35 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="assets/{{CSS}}">
 </head>
-<body data-bg="dark">
+<body data-bg="dark" data-theme="dark">
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+  </div>
+
   <header class="topbar">
     <div class="topbar-row">
       <div class="brand">
         <span class="brand-name">Signal Desk</span>
         <span class="brand-tag">Verified Update</span>
       </div>
-      <a class="repo-link" href="https://github.com/shkshair-create/signal-desk-motion-pack" target="_blank" rel="noopener">Repo on GitHub</a>
+      <div class="top-actions">
+        <button type="button" class="icon-btn" id="theme-btn" aria-pressed="false">Light mode</button>
+        <a class="repo-link" href="https://github.com/shkshair-create/signal-desk-motion-pack" target="_blank" rel="noopener">Repo on GitHub</a>
+      </div>
     </div>
-    <p class="howto">How to use: tap a picture to play or pause it, tap a card's sound bar to listen, and tap <strong>Download</strong> to save the file.</p>
   </header>
 
-  <section class="intro">
-    <h1>Motion pack, live preview</h1>
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="eyebrow">Motion graphics library</p>
+    <h1 id="hero-title">Motion pack, <span class="grad">live preview</span></h1>
+    <p class="lede">Watch every graphic, play every sound, then search and download the files you need.</p>
+    <div class="hero-stats">
+      <div class="stat"><strong id="hero-total">&mdash;</strong><span>files</span></div>
+      <div class="stat"><strong id="hero-cats">&mdash;</strong><span>categories</span></div>
+    </div>
+    <p class="howto">How to use: tap a picture to play or pause it, tap a card's sound bar to listen, and tap <strong>Download</strong> to save the file.</p>
     <p class="stats" id="stats" aria-live="polite">Loading the list...</p>
   </section>
 
