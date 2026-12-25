@@ -6,8 +6,11 @@ Run it from the root of this gh-pages checkout, after each new batch lands on ma
     python3 tools/build_site.py --publish
 
 That fetches main, reads catalog/index.json from main, copies every listed file (plus any new
-media file already in a known folder) into files/, rewrites data/catalog.json, commits the
-result to gh-pages and pushes it. GitHub Pages then shows the new items within a few minutes.
+media file already in a known folder) into files/, makes small poster pictures (thumbs/) for
+videos and waveform pictures (waves/) for audio, writes the page list (data/index.json) and one
+list file per category (data/<category>.<hash>.json), renders the page (index.html and the hashed
+assets/ files) from tools/templates/, commits the result to gh-pages and pushes it. GitHub Pages
+then shows the new items within a few minutes.
 
 Without --publish the script only rebuilds the files in this folder, so you can look first.
 
@@ -16,11 +19,13 @@ Options:
   --no-fetch    do not fetch main first; use the main branch as it already is locally
   --ref REF     build from another git ref instead of origin/main
 
-The page itself (index.html, assets/) is not rewritten by this script. Edit it here by hand.
-Requires: git, Python 3.8 or newer. No other packages.
+Nothing in the page is edited by hand: change tools/templates/ and this script, then rebuild.
+Requires: git, Python 3.8 or newer. Optional: ffmpeg (for posters and waveforms; existing ones
+are kept if it is missing).
 """
 import argparse
 import datetime
+import hashlib
 import io
 import json
 import os
@@ -30,10 +35,16 @@ import subprocess
 import sys
 import tarfile
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 
 SITE_ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+TEMPLATE_DIR = os.path.join(SITE_ROOT, 'tools', 'templates')
 PUBLISH_BRANCH = 'gh-pages'
 SOURCE_BRANCH = 'main'
+DATA_DIR = 'data'
+ASSET_DIR = 'assets'
+THUMB_DIR = 'thumbs'
+WAVE_DIR = 'waves'
 
 MEDIA_EXT = {'.webm', '.mp4', '.mov', '.m4v', '.wav', '.mp3', '.m4a', '.ogg', '.aac', '.flac'}
 AUDIO_EXT = {'.wav', '.mp3', '.m4a', '.ogg', '.aac', '.flac'}
@@ -52,6 +63,12 @@ FALLBACK_THEMES = ['signal-teal', 'breaking-red', 'finance-green', 'night-gold',
 PREFIXES = ('type-', 'bg-', 'element-', 'sfx-', 'bed-')
 STOPWORDS = {'a', 'an', 'and', 'of', 'the'}
 SIZE_WARN_BYTES = 800 * 1024 * 1024  # GitHub Pages sites should stay under 1 GB
+
+POSTER_FILTER = 'scale=640:640:force_original_aspect_ratio=decrease:force_divisible_by=2'
+WAVE_FILTER = 'showwavespic=s=480x120:colors=0x2DE2D0'
+FFMPEG_TIMEOUT = 240
+FFMPEG_WORKERS = 3
+INTERNAL_PREFIX = '_'
 
 
 def die(msg):
@@ -87,6 +104,26 @@ def category_label(key):
     return LABELS.get(key, title_words(key))
 
 
+def short_hash(text):
+    return hashlib.sha256(text.encode('utf-8')).hexdigest()[:8]
+
+
+def read_template(name):
+    path = os.path.join(TEMPLATE_DIR, name)
+    if not os.path.isfile(path):
+        die('template missing: tools/templates/%s' % name)
+    with open(path, encoding='utf-8') as f:
+        return f.read()
+
+
+def write_text(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(text)
+    os.replace(tmp, path)
+
+
 def describe(path, category, meta, themes):
     """Turns a file path into a readable name, variant, theme and tags."""
     stem, ext = os.path.splitext(os.path.basename(path))
@@ -108,7 +145,7 @@ def describe(path, category, meta, themes):
             break
     name = title_words(core) or title_words(stem)
     if kind == 'video' and theme is None and category != 'audio':
-        theme = DEFAULT_THEME  # the renderer uses this theme when none is given
+        theme = DEFAULT_THEME  # the page uses this theme when none is given
     tags = []
     for tok in re.split(r'[-_\s]+', core.lower()):
         if tok and tok not in STOPWORDS and tok not in tags and not tok.isdigit():
@@ -168,14 +205,15 @@ def load_themes(ref):
 
 
 def tree_listing(ref):
-    """Returns {path: size_in_bytes} for every file on the ref."""
+    """Returns {path: (size_in_bytes, blob_sha)} for every file on the ref."""
     out = git('ls-tree', '-r', '-l', '-z', '--full-tree', ref)
     files = {}
     for entry in out.split('\0'):
         meta, _, path = entry.partition('\t')
         parts = meta.split()
         if len(parts) == 4 and parts[1] == 'blob' and path:
-            files[path] = int(parts[3]) if parts[3].isdigit() else 0
+            size = int(parts[3]) if parts[3].isdigit() else 0
+            files[path] = (size, parts[2])
     return files
 
 
@@ -217,7 +255,7 @@ def collect_items(ref, index, tree):
     return chosen + extras
 
 
-def build_records(ref, chosen, tree, themes, owner, repo):
+def build_records(ref, chosen, tree, themes):
     records = []
     for path, cat, it in chosen:
         ext = os.path.splitext(path)[1].lower()
@@ -231,7 +269,7 @@ def build_records(ref, chosen, tree, themes, owner, repo):
             'channels': it.get('channels'),
         }
         desc = describe(path, cat, meta, themes)
-        quoted = urllib.parse.quote(path, safe='/')
+        size, sha = tree[path]
         rec = {
             'id': re.sub(r'[^a-z0-9]+', '-', path.lower()).strip('-'),
             'category': cat,
@@ -242,13 +280,16 @@ def build_records(ref, chosen, tree, themes, owner, repo):
             'kind': desc['kind'],
             'ext': ext.lstrip('.'),
             'file': path,
-            'src': 'files/' + quoted,
-            'raw': 'https://raw.githubusercontent.com/%s/%s/%s/%s' % (owner, repo, SOURCE_BRANCH, quoted),
-            'bytes': tree.get(path, it.get('bytes') or 0),
+            'bytes': size,
+            INTERNAL_PREFIX + 'sha': sha[:12],
         }
         rec.update({k: v for k, v in meta.items() if v is not None})
         records.append(rec)
     return records
+
+
+def public_fields(rec):
+    return {k: v for k, v in rec.items() if not k.startswith(INTERNAL_PREFIX)}
 
 
 def copy_media(ref, records, dest):
@@ -287,11 +328,111 @@ def copy_media(ref, records, dest):
             die('size mismatch after copy: %s' % r['file'])
 
 
-def write_catalog(path, ref, sha, records, themes, owner, repo):
-    cats = []
-    keys = sorted({r['category'] for r in records}, key=lambda k: (ORDER.index(k) if k in ORDER else len(ORDER), k))
+# ---------- posters and waveforms ----------
+
+def run_ffmpeg(args, out_path):
+    """Runs ffmpeg writing to out_path; returns True only if a non-empty file came out."""
+    tmp = out_path + '.part.webp'
+    try:
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-y'] + args + [tmp],
+                           capture_output=True, timeout=FFMPEG_TIMEOUT)
+        ok = r.returncode == 0 and os.path.isfile(tmp) and os.path.getsize(tmp) > 0
+    except (subprocess.TimeoutExpired, OSError):
+        ok = False
+    if ok:
+        os.replace(tmp, out_path)
+    elif os.path.exists(tmp):
+        os.remove(tmp)
+    return ok
+
+
+def make_poster(src, rec, out_path):
+    # Transparent WebM needs the VP9 decoder named before the input; try the plain decode after it.
+    vp9 = ['-c:v', 'libvpx-vp9'] if (rec['ext'] == 'webm' and rec.get('has_alpha')) else []
+    tail = ['-frames:v', '1', '-vf', POSTER_FILTER, '-pix_fmt', 'yuva420p',
+            '-c:v', 'libwebp', '-quality', '72']
+    attempts = [['-ss', '0.3'] + vp9, ['-ss', '0'] + vp9, ['-ss', '0']]
+    for pre in attempts:
+        if run_ffmpeg(pre + ['-i', src] + tail, out_path):
+            return True
+    return False
+
+
+def make_wave(src, out_path):
+    tail = ['-filter_complex', WAVE_FILTER, '-frames:v', '1', '-c:v', 'libwebp', '-quality', '80']
+    return run_ffmpeg(['-i', src] + tail, out_path)
+
+
+def build_art(records):
+    """Makes one small picture per video (poster) and per audio file (waveform), cached by blob hash."""
+    site_files = os.path.join(SITE_ROOT, 'files')
+    have_ffmpeg = shutil.which('ffmpeg') is not None
+    jobs = {}  # relative output path -> (kind, src path, record)
+    for r in records:
+        folder = WAVE_DIR if r['kind'] == 'audio' else THUMB_DIR
+        rel = '%s/%s.webp' % (folder, r[INTERNAL_PREFIX + 'sha'])
+        r[INTERNAL_PREFIX + 'art'] = rel
+        out = os.path.join(SITE_ROOT, rel)
+        if os.path.isfile(out) and os.path.getsize(out) > 0:
+            continue
+        if rel not in jobs:
+            jobs[rel] = (r['kind'], os.path.join(site_files, r['file']), r)
+
+    made = failed = 0
+    have_already = sum(1 for r in records if os.path.isfile(os.path.join(SITE_ROOT, r[INTERNAL_PREFIX + 'art'])))
+    if jobs and not have_ffmpeg:
+        warn('ffmpeg not found: %d poster/waveform picture(s) not made; existing ones are kept' % len(jobs))
+    elif jobs:
+        for folder in (THUMB_DIR, WAVE_DIR):
+            os.makedirs(os.path.join(SITE_ROOT, folder), exist_ok=True)
+
+        def work(item):
+            rel, (kind, src, rec) = item
+            out = os.path.join(SITE_ROOT, rel)
+            ok = make_wave(src, out) if kind == 'audio' else make_poster(src, rec, out)
+            return rel, ok
+
+        with ThreadPoolExecutor(max_workers=FFMPEG_WORKERS) as pool:
+            for rel, ok in pool.map(work, jobs.items()):
+                if ok:
+                    made += 1
+                else:
+                    failed += 1
+                    warn('could not make a picture for %s' % rel)
+
+    keep = {r[INTERNAL_PREFIX + 'art'] for r in records}
+    for r in records:
+        out = os.path.join(SITE_ROOT, r[INTERNAL_PREFIX + 'art'])
+        if os.path.isfile(out) and os.path.getsize(out) > 0:
+            r['thumb'] = r[INTERNAL_PREFIX + 'art']
+    for folder in (THUMB_DIR, WAVE_DIR):
+        d = os.path.join(SITE_ROOT, folder)
+        if not os.path.isdir(d):
+            continue
+        for name in os.listdir(d):
+            rel = '%s/%s' % (folder, name)
+            if rel not in keep:
+                os.remove(os.path.join(d, name))
+    print('Pictures: %d made, %d failed, %d already there' % (made, failed, have_already))
+
+
+# ---------- page data ----------
+
+def write_data(records, themes, raw_branch, sha, owner, repo, ref):
+    data_dir = os.path.join(SITE_ROOT, DATA_DIR)
+    os.makedirs(data_dir, exist_ok=True)
+    keys = sorted({r['category'] for r in records},
+                  key=lambda k: (ORDER.index(k) if k in ORDER else len(ORDER), k))
+    cats, written = [], set()
     for k in keys:
-        cats.append({'key': k, 'label': category_label(k), 'count': sum(1 for r in records if r['category'] == k)})
+        items = [public_fields(r) for r in records if r['category'] == k]
+        body = json.dumps({'category': k, 'items': items}, ensure_ascii=False, separators=(',', ':')) + '\n'
+        slug = re.sub(r'[^a-z0-9]+', '-', k.lower()).strip('-') or 'files'
+        name = '%s.%s.json' % (slug, short_hash(body))
+        write_text(os.path.join(data_dir, name), body)
+        written.add(name)
+        cats.append({'key': k, 'label': category_label(k), 'count': len(items), 'file': DATA_DIR + '/' + name})
+
     used_themes = []
     for t in themes:
         if any(r.get('theme') == t for r in records) and t not in used_themes:
@@ -299,30 +440,84 @@ def write_catalog(path, ref, sha, records, themes, owner, repo):
     for r in records:
         if r.get('theme') and r['theme'] not in used_themes:
             used_themes.append(r['theme'])
+
     doc = {
         'generated_utc': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
-        'source_branch': ref,
+        'owner': owner,
+        'repo': repo,
+        'source_branch': raw_branch,
         'source_commit': sha,
         'repo_url': 'https://github.com/%s/%s' % (owner, repo),
         'total': len(records),
         'categories': cats,
         'themes': used_themes,
-        'items': records,
     }
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    tmp = path + '.tmp'
-    with open(tmp, 'w', encoding='utf-8') as f:
-        json.dump(doc, f, ensure_ascii=False, indent=1)
-        f.write('\n')
-    os.replace(tmp, path)
+    write_text(os.path.join(data_dir, 'index.json'), json.dumps(doc, ensure_ascii=False, separators=(',', ':')) + '\n')
+    for name in os.listdir(data_dir):
+        if name.endswith('.json') and name != 'index.json' and name not in written:
+            os.remove(os.path.join(data_dir, name))
     return doc
+
+
+# ---------- page render ----------
+
+def minify_css(text):
+    parts = re.split(r'("(?:\\.|[^"\\])*"|\'(?:\\.|[^\'\\])*\')', text)
+    out = []
+    for i, p in enumerate(parts):
+        if i % 2 == 1:  # a quoted string: keep as is
+            out.append(p)
+            continue
+        p = re.sub(r'/\*.*?\*/', '', p, flags=re.S)
+        p = re.sub(r'\s+', ' ', p)
+        p = re.sub(r'\s*([{};:,>])\s*', r'\1', p)
+        out.append(p)
+    return ''.join(out).strip() + '\n'
+
+
+def minify_js(text):
+    """Drops comment-only lines, indentation and blank lines. Line breaks are kept (no joins)."""
+    out = []
+    for line in text.split('\n'):
+        s = line.strip()
+        if not s or s.startswith('//') or (s.startswith('/*') and s.endswith('*/')):
+            continue
+        out.append(s)
+    return '\n'.join(out) + '\n'
+
+
+def render_page():
+    css = minify_css(read_template('style.css'))
+    js = minify_js(read_template('app.js'))
+    html_t = read_template('index.html')
+    if '{{CSS}}' not in html_t or '{{JS}}' not in html_t:
+        die('tools/templates/index.html must contain {{CSS}} and {{JS}}')
+    css_name = 'style.%s.css' % short_hash(css)
+    js_name = 'app.%s.js' % short_hash(js)
+    html = html_t.replace('{{CSS}}', css_name).replace('{{JS}}', js_name)
+
+    assets = os.path.join(SITE_ROOT, ASSET_DIR)
+    write_text(os.path.join(assets, css_name), css)
+    write_text(os.path.join(assets, js_name), js)
+    for name in os.listdir(assets):
+        if name.endswith(('.css', '.js')) and name not in (css_name, js_name):
+            os.remove(os.path.join(assets, name))
+    write_text(os.path.join(SITE_ROOT, 'index.html'), html)
+    write_text(os.path.join(SITE_ROOT, 'README.md'), read_template('README.md'))
+    return css_name, js_name
+
+
+def remove_old_catalog():
+    old = os.path.join(SITE_ROOT, DATA_DIR, 'catalog.json')
+    if os.path.isfile(old):
+        os.remove(old)
 
 
 def publish(sha, total):
     branch = (git('branch', '--show-current') or '').strip()
     if branch != PUBLISH_BRANCH:
         die('--publish must run on the %s branch (this folder is on %s)' % (PUBLISH_BRANCH, branch or 'no branch'))
-    paths = [p for p in ('data', 'files', 'tools', 'assets', 'index.html', 'README.md', '.nojekyll')
+    paths = [p for p in ('data', 'files', 'thumbs', 'waves', 'tools', 'assets', 'index.html', 'README.md', '.nojekyll')
              if os.path.exists(os.path.join(SITE_ROOT, p))]
     git('add', '-A', '--', *paths)
     if not (git('diff', '--cached', '--name-only') or '').strip():
@@ -353,6 +548,9 @@ def main():
     sha = (git('rev-parse', '--verify', '%s^{commit}' % ref) or '').strip()
     if not sha:
         die('cannot find %s' % ref)
+    raw_branch = ref[len('origin/'):] if ref.startswith('origin/') else ref
+    if raw_branch != SOURCE_BRANCH:
+        warn('building from %s: the download links point at the %s branch on GitHub' % (ref, SOURCE_BRANCH))
     print('Building from %s (%s)' % (ref, sha[:7]))
 
     index = load_index(ref)
@@ -361,17 +559,21 @@ def main():
     chosen = collect_items(ref, index, tree)
     if not chosen:
         die('no media items found on %s' % ref)
-    records = build_records(ref, chosen, tree, themes, owner, repo)
+    records = build_records(ref, chosen, tree, themes)
     total_bytes = sum(r['bytes'] for r in records)
     if total_bytes > SIZE_WARN_BYTES:
         warn('site media is %.0f MB; GitHub Pages sites should stay under 1 GB' % (total_bytes / 1048576.0))
 
     copy_media(ref, records, os.path.join(SITE_ROOT, 'files'))
-    doc = write_catalog(os.path.join(SITE_ROOT, 'data', 'catalog.json'), ref, sha, records, themes, owner, repo)
+    build_art(records)
+    remove_old_catalog()
+    doc = write_data(records, themes, raw_branch, sha, owner, repo, ref)
+    css_name, js_name = render_page()
 
     print('Items: %d, media size: %.1f MB' % (doc['total'], total_bytes / 1048576.0))
     for c in doc['categories']:
         print('  %-14s %3d' % (c['label'], c['count']))
+    print('Page: index.html, assets/%s, assets/%s' % (css_name, js_name))
     if args.publish:
         publish(sha, doc['total'])
         print('Live site: https://%s.github.io/%s/' % (owner, repo))

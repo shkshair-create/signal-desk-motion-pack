@@ -6,7 +6,8 @@
   <meta name="theme-color" content="#03101A">
   <meta name="description" content="Live preview of the Signal Desk Motion Pack: watch every graphic, play every sound, search and download.">
   <title>Signal Desk Motion Pack - Live Preview</title>
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/style.b9012fb7.css">
 </head>
 <body data-bg="dark">
   <header class="topbar">
@@ -43,9 +44,19 @@
     <div class="chip-row" id="tag-chips" role="group" aria-label="Filter by tag"></div>
   </section>
 
-  <main id="sections">
-    <p class="notice" id="notice">Loading the gallery...</p>
+  <main id="sections" aria-busy="true">
+    <div class="grid" aria-hidden="true">
+      <div class="sk-card"><div class="sk-media"></div><div class="sk-line"></div><div class="sk-line short"></div></div>
+      <div class="sk-card"><div class="sk-media"></div><div class="sk-line"></div><div class="sk-line short"></div></div>
+      <div class="sk-card"><div class="sk-media"></div><div class="sk-line"></div><div class="sk-line short"></div></div>
+      <div class="sk-card"><div class="sk-media"></div><div class="sk-line"></div><div class="sk-line short"></div></div>
+      <div class="sk-card"><div class="sk-media"></div><div class="sk-line"></div><div class="sk-line short"></div></div>
+      <div class="sk-card"><div class="sk-media"></div><div class="sk-line"></div><div class="sk-line short"></div></div>
+    </div>
   </main>
+  <div class="more hidden" id="more">
+    <button type="button" class="more-btn" id="more-btn">Show more files</button>
+  </div>
 
   <p class="notice hidden" id="empty">
     Nothing matches that search. <button type="button" class="link-btn" id="clear">Clear search and filters</button>
@@ -53,10 +64,10 @@
 
   <footer class="footer">
     <p id="source-line">Gallery built from the main branch of the repo.</p>
-    <p>Files are the originals from the repo, MIT licensed. Videos play muted; audio files have sound.</p>
+    <p>Files are the originals from the repo, MIT licensed. Previews play muted when you tap them; audio files have sound.</p>
     <p class="tiny">Maintainers: after each new batch, run <code>python3 tools/build_site.py --publish</code> in this branch (see README.md here).</p>
   </footer>
 
-  <script src="assets/app.js"></script>
+  <script src="assets/app.0278fb2c.js" defer></script>
 </body>
 </html>
