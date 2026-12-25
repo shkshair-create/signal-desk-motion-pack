@@ -58,8 +58,18 @@ def qa_table():
     return rows
 
 
+def load_release_map():
+    """Download links written by tools/publish_assets.py (empty until the originals are uploaded)."""
+    path = os.path.join(REPO, 'catalog', 'release-map.json')
+    if not os.path.exists(path):
+        return {}
+    with open(path) as f:
+        return json.load(f).get('files', {})
+
+
 def main():
     qa = qa_table()
+    releases = load_release_map()
     items = []
     seen = set()
     for key, (label, pats) in CATS.items():
@@ -85,6 +95,10 @@ def main():
                                 rec['params'] = g['params']
                 else:
                     rec.update(probe(f))
+                link = releases.get(rel)
+                if link and link.get('bytes') == rec['bytes'] and link.get('url'):
+                    rec['download'] = link['url']
+                    rec['download_name'] = link.get('asset', os.path.basename(rel))
                 items.append(rec)
     by_cat = {}
     for it in items:
@@ -99,11 +113,14 @@ def main():
     for k, (label, _) in CATS.items():
         lines.append(f"| {label} | {by_cat.get(k, 0)} |")
     lines += ['', 'Every visual file is listed once. Transparent clips say "alpha: yes" and are WebM (VP9 with alpha).', '']
+    if releases:
+        lines += ['Each file links to its full-quality original on a GitHub release (the "Original" column).', '']
     for k, (label, _) in CATS.items():
         sub = [i for i in items if i['category'] == k]
         if not sub:
             continue
-        lines += [f'## {label} ({len(sub)})', '', '| File | Size | Length | Details |', '|---|---|---|---|']
+        head = '| File | Size | Length | Details |' + (' Original |' if releases else '')
+        lines += [f'## {label} ({len(sub)})', '', head, '|' + '---|' * (head.count('|') - 1)]
         for it in sub:
             if k == 'audio':
                 det = f"{it['sample_rate']} Hz mono"
@@ -113,7 +130,10 @@ def main():
                     det += f", too short for loudness reading, peak {it['true_peak_dbtp']} dBTP"
             else:
                 det = f"{it.get('width')}x{it.get('height')}, {it.get('fps')} fps, alpha: {'yes' if it.get('has_alpha') else 'no'}"
-            lines.append(f"| `{it['file']}` | {it['bytes'] // 1024} KB | {it.get('seconds')} s | {det} |")
+            row = f"| `{it['file']}` | {it['bytes'] // 1024} KB | {it.get('seconds')} s | {det} |"
+            if releases:
+                row += f" [original]({it['download']}) |" if it.get('download') else ' |'
+            lines.append(row)
         lines.append('')
     with open(os.path.join(REPO, 'catalog', 'CATALOG.md'), 'w') as f:
         f.write('\n'.join(lines))

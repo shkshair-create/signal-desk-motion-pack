@@ -216,29 +216,36 @@ python3 catalog/build_catalog.py
 
 There are two copies of every file, and only one of them is ever changed:
 
-- **Originals** (this repo, `main`, and the release files): full quality, byte for byte what the
-  render produced. They are never re-encoded, moved or deleted by the website steps.
+- **Originals** (this repo, `main`, and the GitHub release files): full quality, byte for byte what the
+  render produced. They are never re-encoded, moved or deleted by the website steps. Each category has
+  one release (`originals-templates`, `originals-typography`, `originals-backgrounds`,
+  `originals-elements`, `originals-audio`), each with a `SHA256SUMS.txt` for checking a download.
+  Files that share a name inside a category are published under their full path (`/` becomes `__`).
 - **Previews** (website only): smaller copies the gallery plays. They are made from the originals
   by `tools/build_site.py` on the `gh-pages` branch: video at 540 px on the short side (H.264 MP4,
   or VP9 WebM where the picture has transparency), audio as 96 kbit/s mono MP3. Each preview is
   cached by the original's file hash, so a rebuild only encodes new or changed files.
 
-Each batch is published in two steps, run from the repo root:
+### Adding a batch
+
+Run these from the root of this repo, in order, after the new files are rendered:
 
 ```
-python3 tools/publish_assets.py          # upload the originals to their GitHub release (per category)
-python3 catalog/build_catalog.py         # rebuild the catalog with the download links
+python3 catalog/build_catalog.py         # 1. list the new files in the catalog
+python3 tools/publish_assets.py          # 2. upload the originals to their releases, write catalog/release-map.json
+python3 catalog/build_catalog.py         # 3. rebuild the catalog so it has the download links
+git add catalog tools README.md && git commit -m "..." && git push origin main
 ```
-
-`tools/publish_assets.py` uploads one release per category (`originals-templates`,
-`originals-typography`, `originals-backgrounds`, `originals-elements`, `originals-audio`), with a
-`SHA256SUMS.txt` for checking. It skips files already uploaded with the same size and checksum,
-so it can be run again. It writes `catalog/release-map.json`, which the website build reads. Options:
-`--dry-run` (plan only), `--verify N` (download N random files and compare checksums).
 
 Then, in the `gh-pages` checkout, run `python3 tools/build_site.py --publish`. That fetches `main`,
-makes the previews, and pushes the site. Without a release map, the download buttons link to the
-originals on `main` instead, so the site still works.
+reads the release map, makes the previews (only for new files), and pushes the site.
+
+`tools/publish_assets.py` options: `--dry-run` (print the plan, no network writes), `--verify N`
+(download N random originals and compare checksums), `--category NAME` (one category only).
+It skips files already on a release with the same size and checksum, so it can be run again after
+an interruption. It needs write access to GitHub Releases (the uploads connection). If that access is
+missing, it stops with a message and the site keeps working: the download buttons then point at the
+originals on `main`.
 
 ## License
 

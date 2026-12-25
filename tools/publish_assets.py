@@ -159,16 +159,31 @@ def list_assets(owner, repo, rel_id):
         page += 1
 
 
+def delete_asset(owner, repo, asset_id):
+    call('DELETE', '%s/repos/%s/%s/releases/assets/%d' % (API, owner, repo, asset_id), allow=(404,))
+
+
 def upload(owner, repo, rel, name, path, existing):
-    """Uploads one file; replaces a same-name asset whose size or checksum differs."""
+    """Uploads one file; replaces a same-name asset that is already on the release.
+
+    A retry after a dropped connection can find the file already there (HTTP 422); in that case the
+    asset is kept when its size matches, otherwise it is replaced.
+    """
     if name in existing:
-        del_id = existing[name]['id']
-        call('DELETE', '%s/repos/%s/%s/releases/assets/%d' % (API, owner, repo, del_id), allow=(404,))
+        delete_asset(owner, repo, existing[name]['id'])
     with open(path, 'rb') as f:
         data = f.read()
     url = '%s/repos/%s/%s/releases/%d/assets?name=%s' % (UPLOADS, owner, repo, rel['id'], urllib.parse.quote(name))
-    st, row = call('POST', url, data=data, ctype='application/octet-stream')
-    return row
+    for _ in range(3):
+        st, row = call('POST', url, data=data, ctype='application/octet-stream', allow=(422,))
+        if st != 422:
+            return row
+        cur = list_assets(owner, repo, rel['id']).get(name)
+        if cur and cur.get('size') == len(data):
+            return cur
+        if cur:
+            delete_asset(owner, repo, cur['id'])
+    die('could not upload %s: the release keeps refusing it' % name)
 
 
 def verify_download(url, want_sha, want_bytes):
