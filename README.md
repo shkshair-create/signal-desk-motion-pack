@@ -28,6 +28,42 @@ Start here: [docs/QUICK-START.md](docs/QUICK-START.md)
 - Batch 6: `templates/explainer-b6/scene.js` (23 explainer layouts), `typography/typo6.js`, `elements/element6.js`, `audio/generate6.py`.
 - Batch 5: `tools/bokeh_glow.py` draws the bokeh-orb loops with numpy and pipes them to ffmpeg (`python3 -I tools/bokeh_glow.py --out DIR --all --jobs 3`). `templates/broadcast-kit/scene.js` holds the nine broadcast kinds. `audio/generate5.py` makes the batch 5 sounds.
 
+## Counts (batch 8, verified)
+
+Counted from the files on disk by `catalog/build_catalog.py` (1,697 files in the catalog). Every new file was checked with ffprobe (vp9 with alpha for typography, 8 s for the explainers and broadcast clips, 48 kHz WAV for audio). Batch 8 added 216 new files. The 400 target was not reached.
+
+| Category | Files |
+| --- | --- |
+| Templates | 362 (340 before + 22 new explainer-b7 MP4s) |
+| Typography | 256 (176 before + 80 new) |
+| Backgrounds | 326 (unchanged) |
+| Elements | 300 (unchanged) |
+| Audio | 453 WAV (339 before + 114 new) |
+| **Total** | **1697** of 3000 |
+
+The count-up re-renders replaced existing files and are not counted as new: `typography/number-countup/` (4 clips in condensed, display, mono and poster) and `templates/broadcast-kit/out/` (6 clips: bar-count, rank-bars and donut-share, each in breaking-red and signal-teal).
+
+## Batch 8 (what changed)
+
+- Explainer gaps filled: 22 of the batch 7 explainer-b7 renders that were missing or broken now exist and pass ffprobe (for example steps, timeline-h, process-flow, map-callout, comparison-table, bar-chart, intro-title, ranking-top5, why-matters square, and others). Run with `templates/explainer-b7/scene.js`.
+- Count-up fix on the broadcast kit: bar-count (breaking-red, signal-teal), rank-bars (breaking-red, signal-teal) and donut-share (breaking-red, signal-teal) now start at 0 for the first second. The donut-share signal-teal clip was re-rendered last, so it is the newest.
+- Count-up fix on typography: `typography/number-countup/` (4 files) re-rendered with the same start-at-zero timing.
+- 80 new typography clips in `typography/`: eight effects (lower-third-slide, question-hook, takeaway-line, count-dial, key-phrase-stagger, myth-strike, orb-glow-reveal, chip-slide) in four fonts (condensed, display, mono, poster), with plain and orb looks, portrait and landscape sizes, 3 s each, transparent WebM. Drawn by `typography/typo7.js`.
+- 114 new sound files in `audio/files/`: 108 short sound effects (whoosh, rise, impact, tick, click, chime, glass, notify, sting, pop, toggle, swipe, error) and 6 music beds (pad-soft, pulse-light, drone-deep, arp-clean, tension-low, glow-warm). All are 48 kHz, peaks at -3 dBFS or lower (no clipping). Made by `audio/generate7.py` with settings in `audio/params-batch8.json`.
+- Preview: `previews/preview-batch8.mp4` (51 s, 9:16 at 720 x 1280, 1.4 MB, no sound, because no audio was added to the preview) and `previews/contact-sheet-batch8.png` (14 frames).
+
+## Batch 8 weak spots
+
+- No transparent elements (connectors, arrows, call-outs, badges, pictograms, step indicators) were made in this batch. The elements count is unchanged at 300.
+- Four landscape orb explainers stalled in the renderer on every try (two or three tries each) and were stopped by the watchdog. They are missing: why-matters (orb land, breaking-red), glossary (orb land, paper-light), pros-cons (orb land, signal-teal), outro-recap (orb land, paper-light). Plain landscape cause-effect (night-gold) hangs deterministically, so it is also missing. The outro-recap orb land finance-green file was deleted (it was empty after a timeout) and not re-rendered.
+- Renders were slow in parallel, so the lanes ran two at a time. Some clips that stalled were re-queued and then passed.
+- Typography and audio were checked with ffprobe, levels and a few stills. Every clip was not checked by eye. The process-flow orb square night-gold explainer is valid but small (66 KB); it was not checked by eye.
+- The 400 target was not reached (216 new files). Quality was checked on stills and by ffprobe, not by eye on every clip.
+
+## Batches left (estimate)
+
+About 4 more batches to reach 3000 at the current pace (1,303 files still to make). Batch 9 should add the transparent elements that were skipped here, then fix the four landscape orb explainers (try them one at a time), then add more typography and sound. This is a plan only and not started.
+
 ## Counts (batch 7, verified)
 
 Counted from the files on disk by `catalog/build_catalog.py` (1,481 files in the catalog). Every new MP4 was checked with ffprobe (dimensions, length of 8 s, and no truncated files). Batch 7 added 165 files. The 400 target was not reached.

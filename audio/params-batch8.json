@@ -1,0 +1,1608 @@
+[
+ {
+  "file": "sfx8-whoosh-01.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.42,
+   "f0": 600,
+   "f1": 3000,
+   "hp": 200,
+   "up": true,
+   "pow": 1.8
+  }
+ },
+ {
+  "file": "sfx8-whoosh-02.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.6,
+   "f0": 2600,
+   "f1": 320,
+   "hp": 170,
+   "up": false,
+   "pow": 1.7
+  }
+ },
+ {
+  "file": "sfx8-whoosh-03.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.7,
+   "f0": 240,
+   "f1": 2400,
+   "hp": 150,
+   "up": true,
+   "pow": 2.0
+  }
+ },
+ {
+  "file": "sfx8-whoosh-04.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.38,
+   "f0": 3200,
+   "f1": 500,
+   "hp": 210,
+   "up": false,
+   "pow": 1.9
+  }
+ },
+ {
+  "file": "sfx8-whoosh-05.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.5,
+   "f0": 900,
+   "f1": 4800,
+   "hp": 260,
+   "up": true,
+   "pow": 1.6
+  }
+ },
+ {
+  "file": "sfx8-whoosh-06.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.46,
+   "f0": 2000,
+   "f1": 420,
+   "hp": 190,
+   "up": false,
+   "pow": 1.8
+  }
+ },
+ {
+  "file": "sfx8-whoosh-07.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.65,
+   "f0": 400,
+   "f1": 3600,
+   "hp": 230,
+   "up": true,
+   "pow": 2.1
+  }
+ },
+ {
+  "file": "sfx8-whoosh-08.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.33,
+   "f0": 3800,
+   "f1": 700,
+   "hp": 180,
+   "up": false,
+   "pow": 1.5
+  }
+ },
+ {
+  "file": "sfx8-whoosh-09.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.55,
+   "f0": 700,
+   "f1": 2800,
+   "hp": 140,
+   "up": true,
+   "pow": 1.9
+  }
+ },
+ {
+  "file": "sfx8-whoosh-10.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.48,
+   "f0": 2200,
+   "f1": 260,
+   "hp": 160,
+   "up": false,
+   "pow": 1.7
+  }
+ },
+ {
+  "file": "sfx8-whoosh-11.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.4,
+   "f0": 1100,
+   "f1": 5400,
+   "hp": 280,
+   "up": true,
+   "pow": 1.8
+  }
+ },
+ {
+  "file": "sfx8-whoosh-12.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.62,
+   "f0": 3000,
+   "f1": 900,
+   "hp": 200,
+   "up": false,
+   "pow": 2.0
+  }
+ },
+ {
+  "file": "sfx8-whoosh-13.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.36,
+   "f0": 500,
+   "f1": 2200,
+   "hp": 170,
+   "up": true,
+   "pow": 1.6
+  }
+ },
+ {
+  "file": "sfx8-whoosh-14.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.52,
+   "f0": 2700,
+   "f1": 600,
+   "hp": 220,
+   "up": false,
+   "pow": 1.8
+  }
+ },
+ {
+  "file": "sfx8-whoosh-15.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.44,
+   "f0": 800,
+   "f1": 3900,
+   "hp": 190,
+   "up": true,
+   "pow": 1.7
+  }
+ },
+ {
+  "file": "sfx8-whoosh-16.wav",
+  "family": "whoosh",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.58,
+   "f0": 3400,
+   "f1": 380,
+   "hp": 150,
+   "up": false,
+   "pow": 2.0
+  }
+ },
+ {
+  "file": "sfx8-rise-01.wav",
+  "family": "rise",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 1.1,
+   "f0": 200,
+   "f1": 1500,
+   "noise": 0.22,
+   "harm": 0.45
+  }
+ },
+ {
+  "file": "sfx8-rise-02.wav",
+  "family": "rise",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 1.8,
+   "f0": 260,
+   "f1": 2200,
+   "noise": 0.28,
+   "harm": 0.38
+  }
+ },
+ {
+  "file": "sfx8-rise-03.wav",
+  "family": "rise",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 2.2,
+   "f0": 150,
+   "f1": 1200,
+   "noise": 0.18,
+   "harm": 0.5
+  }
+ },
+ {
+  "file": "sfx8-rise-04.wav",
+  "family": "rise",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 1.5,
+   "f0": 310,
+   "f1": 2480,
+   "noise": 0.3,
+   "harm": 0.33
+  }
+ },
+ {
+  "file": "sfx8-rise-05.wav",
+  "family": "rise",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 2.8,
+   "f0": 196,
+   "f1": 1568,
+   "noise": 0.25,
+   "harm": 0.42
+  }
+ },
+ {
+  "file": "sfx8-rise-06.wav",
+  "family": "rise",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 1.3,
+   "f0": 240,
+   "f1": 1920,
+   "noise": 0.2,
+   "harm": 0.46
+  }
+ },
+ {
+  "file": "sfx8-rise-07.wav",
+  "family": "rise",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 2.0,
+   "f0": 170,
+   "f1": 1360,
+   "noise": 0.32,
+   "harm": 0.36
+  }
+ },
+ {
+  "file": "sfx8-rise-08.wav",
+  "family": "rise",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 1.7,
+   "f0": 280,
+   "f1": 1680,
+   "noise": 0.24,
+   "harm": 0.4
+  }
+ },
+ {
+  "file": "sfx8-impact-01.wav",
+  "family": "impact",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 190,
+   "f1": 58,
+   "d": 0.3,
+   "dec": 0.1,
+   "click": 0.22,
+   "sub": 0.55
+  }
+ },
+ {
+  "file": "sfx8-impact-02.wav",
+  "family": "impact",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 150,
+   "f1": 46,
+   "d": 0.45,
+   "dec": 0.16,
+   "click": 0.14,
+   "sub": 0.75
+  }
+ },
+ {
+  "file": "sfx8-impact-03.wav",
+  "family": "impact",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 240,
+   "f1": 72,
+   "d": 0.25,
+   "dec": 0.09,
+   "click": 0.28,
+   "sub": 0.45
+  }
+ },
+ {
+  "file": "sfx8-impact-04.wav",
+  "family": "impact",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 210,
+   "f1": 64,
+   "d": 0.34,
+   "dec": 0.12,
+   "click": 0.18,
+   "sub": 0.6
+  }
+ },
+ {
+  "file": "sfx8-impact-05.wav",
+  "family": "impact",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 170,
+   "f1": 50,
+   "d": 0.4,
+   "dec": 0.13,
+   "click": 0.2,
+   "sub": 0.7
+  }
+ },
+ {
+  "file": "sfx8-impact-06.wav",
+  "family": "impact",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 260,
+   "f1": 80,
+   "d": 0.22,
+   "dec": 0.08,
+   "click": 0.3,
+   "sub": 0.4
+  }
+ },
+ {
+  "file": "sfx8-impact-07.wav",
+  "family": "impact",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 200,
+   "f1": 55,
+   "d": 0.36,
+   "dec": 0.11,
+   "click": 0.16,
+   "sub": 0.65
+  }
+ },
+ {
+  "file": "sfx8-impact-08.wav",
+  "family": "impact",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 230,
+   "f1": 68,
+   "d": 0.28,
+   "dec": 0.1,
+   "click": 0.24,
+   "sub": 0.5
+  }
+ },
+ {
+  "file": "sfx8-tick-01.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1040,
+   "d": 0.045,
+   "dec": 0.017,
+   "tap": 0.2
+  }
+ },
+ {
+  "file": "sfx8-tick-02.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1260,
+   "d": 0.05,
+   "dec": 0.019,
+   "tap": 0.21
+  }
+ },
+ {
+  "file": "sfx8-tick-03.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 880,
+   "d": 0.06,
+   "dec": 0.024,
+   "tap": 0.19
+  }
+ },
+ {
+  "file": "sfx8-tick-04.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1380,
+   "d": 0.04,
+   "dec": 0.015,
+   "tap": 0.23
+  }
+ },
+ {
+  "file": "sfx8-tick-05.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1180,
+   "d": 0.05,
+   "dec": 0.02,
+   "tap": 0.22
+  }
+ },
+ {
+  "file": "sfx8-tick-06.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1560,
+   "d": 0.038,
+   "dec": 0.013,
+   "tap": 0.18
+  }
+ },
+ {
+  "file": "sfx8-tick-07.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 960,
+   "d": 0.055,
+   "dec": 0.022,
+   "tap": 0.2
+  }
+ },
+ {
+  "file": "sfx8-tick-08.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1320,
+   "d": 0.048,
+   "dec": 0.018,
+   "tap": 0.21
+  }
+ },
+ {
+  "file": "sfx8-tick-09.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1460,
+   "d": 0.042,
+   "dec": 0.015,
+   "tap": 0.24
+  }
+ },
+ {
+  "file": "sfx8-tick-10.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1100,
+   "d": 0.052,
+   "dec": 0.02,
+   "tap": 0.19
+  }
+ },
+ {
+  "file": "sfx8-tick-11.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1700,
+   "d": 0.036,
+   "dec": 0.012,
+   "tap": 0.17
+  }
+ },
+ {
+  "file": "sfx8-tick-12.wav",
+  "family": "tick",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 840,
+   "d": 0.065,
+   "dec": 0.026,
+   "tap": 0.22
+  }
+ },
+ {
+  "file": "sfx8-click-01.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1800,
+   "d": 0.03,
+   "dec": 0.009,
+   "click": 0.28
+  }
+ },
+ {
+  "file": "sfx8-click-02.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1500,
+   "d": 0.035,
+   "dec": 0.01,
+   "click": 0.3
+  }
+ },
+ {
+  "file": "sfx8-click-03.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 2100,
+   "d": 0.028,
+   "dec": 0.008,
+   "click": 0.26
+  }
+ },
+ {
+  "file": "sfx8-click-04.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1650,
+   "d": 0.032,
+   "dec": 0.011,
+   "click": 0.27
+  }
+ },
+ {
+  "file": "sfx8-click-05.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1950,
+   "d": 0.03,
+   "dec": 0.009,
+   "click": 0.25
+  }
+ },
+ {
+  "file": "sfx8-click-06.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1350,
+   "d": 0.04,
+   "dec": 0.012,
+   "click": 0.31
+  }
+ },
+ {
+  "file": "sfx8-click-07.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 2250,
+   "d": 0.026,
+   "dec": 0.007,
+   "click": 0.24
+  }
+ },
+ {
+  "file": "sfx8-click-08.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1720,
+   "d": 0.034,
+   "dec": 0.01,
+   "click": 0.29
+  }
+ },
+ {
+  "file": "sfx8-click-09.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1420,
+   "d": 0.038,
+   "dec": 0.011,
+   "click": 0.28
+  }
+ },
+ {
+  "file": "sfx8-click-10.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 2000,
+   "d": 0.03,
+   "dec": 0.008,
+   "click": 0.27
+  }
+ },
+ {
+  "file": "sfx8-click-11.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1600,
+   "d": 0.033,
+   "dec": 0.01,
+   "click": 0.26
+  }
+ },
+ {
+  "file": "sfx8-click-12.wav",
+  "family": "click",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1880,
+   "d": 0.029,
+   "dec": 0.009,
+   "click": 0.3
+  }
+ },
+ {
+  "file": "sfx8-chime-01.wav",
+  "family": "chime",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 698,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.0,
+     0.38
+    ],
+    [
+     3.0,
+     0.18
+    ]
+   ],
+   "dec": 0.95
+  }
+ },
+ {
+  "file": "sfx8-chime-02.wav",
+  "family": "chime",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 784,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.5,
+     0.3
+    ],
+    [
+     4.0,
+     0.15
+    ]
+   ],
+   "dec": 0.8
+  }
+ },
+ {
+  "file": "sfx8-chime-03.wav",
+  "family": "chime",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 587,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.0,
+     0.42
+    ],
+    [
+     2.76,
+     0.22
+    ]
+   ],
+   "dec": 1.05
+  }
+ },
+ {
+  "file": "sfx8-chime-04.wav",
+  "family": "chime",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 932,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     1.5,
+     0.3
+    ],
+    [
+     3.0,
+     0.2
+    ]
+   ],
+   "dec": 0.7
+  }
+ },
+ {
+  "file": "sfx8-chime-05.wav",
+  "family": "chime",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 494,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.0,
+     0.35
+    ],
+    [
+     4.0,
+     0.12
+    ]
+   ],
+   "dec": 1.15
+  }
+ },
+ {
+  "file": "sfx8-chime-06.wav",
+  "family": "chime",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1046,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.0,
+     0.28
+    ],
+    [
+     3.0,
+     0.22
+    ]
+   ],
+   "dec": 0.6
+  }
+ },
+ {
+  "file": "sfx8-chime-07.wav",
+  "family": "chime",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 740,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     1.25,
+     0.32
+    ],
+    [
+     2.5,
+     0.2
+    ]
+   ],
+   "dec": 0.9
+  }
+ },
+ {
+  "file": "sfx8-chime-08.wav",
+  "family": "chime",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 622,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.0,
+     0.4
+    ],
+    [
+     3.0,
+     0.25
+    ]
+   ],
+   "dec": 1.0
+  }
+ },
+ {
+  "file": "sfx8-chime-09.wav",
+  "family": "chime",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 831,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     2.0,
+     0.3
+    ],
+    [
+     5.0,
+     0.1
+    ]
+   ],
+   "dec": 0.75
+  }
+ },
+ {
+  "file": "sfx8-chime-10.wav",
+  "family": "chime",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 554,
+   "partials": [
+    [
+     1,
+     1
+    ],
+    [
+     1.5,
+     0.36
+    ],
+    [
+     2.0,
+     0.24
+    ]
+   ],
+   "dec": 1.1
+  }
+ },
+ {
+  "file": "sfx8-glass-01.wav",
+  "family": "glass",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1568,
+   "d": 0.7,
+   "dec": 0.42,
+   "ratios": [
+    [
+     1,
+     1
+    ],
+    [
+     2.4,
+     0.45
+    ],
+    [
+     4.9,
+     0.2
+    ]
+   ]
+  }
+ },
+ {
+  "file": "sfx8-glass-02.wav",
+  "family": "glass",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1244,
+   "d": 0.6,
+   "dec": 0.3,
+   "ratios": [
+    [
+     1,
+     1
+    ],
+    [
+     3.0,
+     0.3
+    ],
+    [
+     5.6,
+     0.1
+    ]
+   ]
+  }
+ },
+ {
+  "file": "sfx8-glass-03.wav",
+  "family": "glass",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1975,
+   "d": 0.5,
+   "dec": 0.22,
+   "ratios": [
+    [
+     1,
+     1
+    ],
+    [
+     2.1,
+     0.35
+    ],
+    [
+     4.2,
+     0.18
+    ]
+   ]
+  }
+ },
+ {
+  "file": "sfx8-glass-04.wav",
+  "family": "glass",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1396,
+   "d": 0.65,
+   "dec": 0.35,
+   "ratios": [
+    [
+     1,
+     1
+    ],
+    [
+     2.7,
+     0.4
+    ],
+    [
+     5.1,
+     0.14
+    ]
+   ]
+  }
+ },
+ {
+  "file": "sfx8-glass-05.wav",
+  "family": "glass",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1661,
+   "d": 0.55,
+   "dec": 0.26,
+   "ratios": [
+    [
+     1,
+     1
+    ],
+    [
+     1.9,
+     0.38
+    ],
+    [
+     3.8,
+     0.2
+    ]
+   ]
+  }
+ },
+ {
+  "file": "sfx8-glass-06.wav",
+  "family": "glass",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1108,
+   "d": 0.8,
+   "dec": 0.5,
+   "ratios": [
+    [
+     1,
+     1
+    ],
+    [
+     2.5,
+     0.32
+    ],
+    [
+     4.6,
+     0.16
+    ]
+   ]
+  }
+ },
+ {
+  "file": "sfx8-glass-07.wav",
+  "family": "glass",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1865,
+   "d": 0.45,
+   "dec": 0.2,
+   "ratios": [
+    [
+     1,
+     1
+    ],
+    [
+     2.2,
+     0.42
+    ],
+    [
+     4.4,
+     0.22
+    ]
+   ]
+  }
+ },
+ {
+  "file": "sfx8-glass-08.wav",
+  "family": "glass",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 1318,
+   "d": 0.7,
+   "dec": 0.38,
+   "ratios": [
+    [
+     1,
+     1
+    ],
+    [
+     2.8,
+     0.28
+    ],
+    [
+     5.3,
+     0.12
+    ]
+   ]
+  }
+ },
+ {
+  "file": "sfx8-notify-01.wav",
+  "family": "notify",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    880,
+    1174
+   ],
+   "step": 0.1,
+   "dec": 0.28
+  }
+ },
+ {
+  "file": "sfx8-notify-02.wav",
+  "family": "notify",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    784,
+    987,
+    1318
+   ],
+   "step": 0.085,
+   "dec": 0.24
+  }
+ },
+ {
+  "file": "sfx8-notify-03.wav",
+  "family": "notify",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    1046,
+    784
+   ],
+   "step": 0.11,
+   "dec": 0.26
+  }
+ },
+ {
+  "file": "sfx8-notify-04.wav",
+  "family": "notify",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    698,
+    880,
+    1174
+   ],
+   "step": 0.09,
+   "dec": 0.25
+  }
+ },
+ {
+  "file": "sfx8-notify-05.wav",
+  "family": "notify",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    932,
+    1244
+   ],
+   "step": 0.1,
+   "dec": 0.27
+  }
+ },
+ {
+  "file": "sfx8-notify-06.wav",
+  "family": "notify",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    587,
+    784,
+    988
+   ],
+   "step": 0.095,
+   "dec": 0.23
+  }
+ },
+ {
+  "file": "sfx8-sting-01.wav",
+  "family": "sting",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    392,
+    523,
+    659,
+    784
+   ],
+   "step": 0.12,
+   "dec": 0.52,
+   "bass": 0.22
+  }
+ },
+ {
+  "file": "sfx8-sting-02.wav",
+  "family": "sting",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    330,
+    440,
+    554,
+    740
+   ],
+   "step": 0.11,
+   "dec": 0.5,
+   "bass": 0.26
+  }
+ },
+ {
+  "file": "sfx8-sting-03.wav",
+  "family": "sting",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    523,
+    698,
+    880,
+    1046
+   ],
+   "step": 0.1,
+   "dec": 0.46,
+   "bass": 0.23
+  }
+ },
+ {
+  "file": "sfx8-sting-04.wav",
+  "family": "sting",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    440,
+    587,
+    740,
+    880
+   ],
+   "step": 0.13,
+   "dec": 0.55,
+   "bass": 0.2
+  }
+ },
+ {
+  "file": "sfx8-sting-05.wav",
+  "family": "sting",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    494,
+    659,
+    784,
+    988
+   ],
+   "step": 0.11,
+   "dec": 0.48,
+   "bass": 0.25
+  }
+ },
+ {
+  "file": "sfx8-sting-06.wav",
+  "family": "sting",
+  "peak_dbfs": -3.0,
+  "params": {
+   "notes": [
+    349,
+    523,
+    659,
+    880
+   ],
+   "step": 0.12,
+   "dec": 0.58,
+   "bass": 0.21
+  }
+ },
+ {
+  "file": "sfx8-pop-01.wav",
+  "family": "pop",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 450,
+   "f1": 1010,
+   "d": 0.11,
+   "dec": 0.045
+  }
+ },
+ {
+  "file": "sfx8-pop-02.wav",
+  "family": "pop",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 390,
+   "f1": 910,
+   "d": 0.13,
+   "dec": 0.05
+  }
+ },
+ {
+  "file": "sfx8-pop-03.wav",
+  "family": "pop",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 520,
+   "f1": 1150,
+   "d": 0.095,
+   "dec": 0.04
+  }
+ },
+ {
+  "file": "sfx8-pop-04.wav",
+  "family": "pop",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 480,
+   "f1": 1060,
+   "d": 0.12,
+   "dec": 0.048
+  }
+ },
+ {
+  "file": "sfx8-pop-05.wav",
+  "family": "pop",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 410,
+   "f1": 960,
+   "d": 0.125,
+   "dec": 0.052
+  }
+ },
+ {
+  "file": "sfx8-pop-06.wav",
+  "family": "pop",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 560,
+   "f1": 1200,
+   "d": 0.09,
+   "dec": 0.038
+  }
+ },
+ {
+  "file": "sfx8-pop-07.wav",
+  "family": "pop",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 440,
+   "f1": 1000,
+   "d": 0.115,
+   "dec": 0.046
+  }
+ },
+ {
+  "file": "sfx8-pop-08.wav",
+  "family": "pop",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f0": 500,
+   "f1": 1120,
+   "d": 0.1,
+   "dec": 0.042
+  }
+ },
+ {
+  "file": "sfx8-toggle-01.wav",
+  "family": "toggle",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f_a": 880,
+   "f_b": 1320,
+   "gap": 0.04,
+   "dec": 0.035
+  }
+ },
+ {
+  "file": "sfx8-toggle-02.wav",
+  "family": "toggle",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f_a": 740,
+   "f_b": 1110,
+   "gap": 0.05,
+   "dec": 0.03
+  }
+ },
+ {
+  "file": "sfx8-toggle-03.wav",
+  "family": "toggle",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f_a": 1046,
+   "f_b": 1568,
+   "gap": 0.03,
+   "dec": 0.04
+  }
+ },
+ {
+  "file": "sfx8-toggle-04.wav",
+  "family": "toggle",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f_a": 660,
+   "f_b": 990,
+   "gap": 0.06,
+   "dec": 0.028
+  }
+ },
+ {
+  "file": "sfx8-toggle-05.wav",
+  "family": "toggle",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f_a": 988,
+   "f_b": 1480,
+   "gap": 0.045,
+   "dec": 0.032
+  }
+ },
+ {
+  "file": "sfx8-toggle-06.wav",
+  "family": "toggle",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f_a": 784,
+   "f_b": 1176,
+   "gap": 0.05,
+   "dec": 0.034
+  }
+ },
+ {
+  "file": "sfx8-swipe-01.wav",
+  "family": "swipe",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.22,
+   "f0": 1800,
+   "f1": 300,
+   "hp": 180,
+   "pow": 1.8,
+   "dir": -1
+  }
+ },
+ {
+  "file": "sfx8-swipe-02.wav",
+  "family": "swipe",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.24,
+   "f0": 300,
+   "f1": 1800,
+   "hp": 170,
+   "pow": 1.7,
+   "dir": 1
+  }
+ },
+ {
+  "file": "sfx8-swipe-03.wav",
+  "family": "swipe",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.2,
+   "f0": 2000,
+   "f1": 500,
+   "hp": 200,
+   "pow": 1.9,
+   "dir": -1
+  }
+ },
+ {
+  "file": "sfx8-swipe-04.wav",
+  "family": "swipe",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.26,
+   "f0": 400,
+   "f1": 2100,
+   "hp": 160,
+   "pow": 1.6,
+   "dir": 1
+  }
+ },
+ {
+  "file": "sfx8-swipe-05.wav",
+  "family": "swipe",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.21,
+   "f0": 2400,
+   "f1": 600,
+   "hp": 190,
+   "pow": 1.8,
+   "dir": -1
+  }
+ },
+ {
+  "file": "sfx8-swipe-06.wav",
+  "family": "swipe",
+  "peak_dbfs": -3.0,
+  "params": {
+   "d": 0.23,
+   "f0": 500,
+   "f1": 2000,
+   "hp": 210,
+   "pow": 1.7,
+   "dir": 1
+  }
+ },
+ {
+  "file": "sfx8-error-01.wav",
+  "family": "error",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 220,
+   "d": 0.28,
+   "dec": 0.12
+  }
+ },
+ {
+  "file": "sfx8-error-02.wav",
+  "family": "error",
+  "peak_dbfs": -3.0,
+  "params": {
+   "f": 196,
+   "d": 0.34,
+   "dec": 0.14
+  }
+ },
+ {
+  "file": "bed8-pad-soft.wav",
+  "family": "bed",
+  "peak_dbfs": -11.32,
+  "params": {
+   "kind": "pad",
+   "loop_seconds": 11.429,
+   "root": 174.6,
+   "bpm": 84,
+   "bars": 4,
+   "chord_ratios": [
+    1.0,
+    1.2,
+    1.5
+   ],
+   "shimmer": 0.1
+  }
+ },
+ {
+  "file": "bed8-pulse-light.wav",
+  "family": "bed",
+  "peak_dbfs": -8.05,
+  "params": {
+   "kind": "pulse",
+   "loop_seconds": 9.231,
+   "bpm": 104,
+   "bars": 4,
+   "f_kick": 52.0,
+   "hat_amt": 0.1
+  }
+ },
+ {
+  "file": "bed8-drone-deep.wav",
+  "family": "bed",
+  "peak_dbfs": -14.91,
+  "params": {
+   "kind": "drone",
+   "loop_seconds": 12.632,
+   "root": 98.0,
+   "bpm": 76,
+   "bars": 4,
+   "fifth": 1.5
+  }
+ },
+ {
+  "file": "bed8-arp-clean.wav",
+  "family": "bed",
+  "peak_dbfs": -13.61,
+  "params": {
+   "kind": "arp",
+   "loop_seconds": 8.571,
+   "root": 293.7,
+   "bpm": 112,
+   "bars": 4,
+   "steps": 8
+  }
+ },
+ {
+  "file": "bed8-tension-low.wav",
+  "family": "bed",
+  "peak_dbfs": -15.33,
+  "params": {
+   "kind": "tension",
+   "loop_seconds": 10.909,
+   "root": 65.4,
+   "bpm": 88,
+   "bars": 4,
+   "grit": 0.1
+  }
+ },
+ {
+  "file": "bed8-glow-warm.wav",
+  "family": "bed",
+  "peak_dbfs": -13.12,
+  "params": {
+   "kind": "glow",
+   "loop_seconds": 10.435,
+   "root": 233.1,
+   "bpm": 92,
+   "bars": 4,
+   "trem": 0.18
+  }
+ }
+]
